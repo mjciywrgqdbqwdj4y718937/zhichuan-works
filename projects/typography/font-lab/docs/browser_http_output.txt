@@ -1,0 +1,25 @@
+URL: http://127.0.0.1:8781/specimen/index.html
+data-verify: ok
+live log:
+document.fonts.status = loaded
+
+[Xiaomian Display] check=true · face=loaded · per-char differs from fallback 100/100
+
+[Xiaomian Display Color] check=true · face=loaded · per-char differs from fallback 100/100
+
+[Kele Display] check=true · face=loaded · per-char differs from fallback 100/100
+
+[negative · Xiaomian Display] 未包含字符 永 & @ 汉 州 € → 6/6 回退到后备字体 ✓
+
+[negative · Xiaomian Display Color] 未包含字符 永 & @ 汉 州 € → 6/6 回退到后备字体 ✓
+
+[negative · Kele Display] 未包含字符 笑 永 & @ 汉 € → 6/6 回退到后备字体 ✓
+
+[width] "笑面 SMILE FACE" @80px → 字体 590.4 px / 后备 600.0 px
+
+[css] .hero .glyphs computed font-family = "Xiaomian Display", "Noto Sans SC", "Microsoft YaHei", system-ui, sans-serif
+
+page scrollHeight = 6505 px
+
+RESULT: ALL OK
+RESULT: ALL OK

@@ -233,20 +233,21 @@ export const PROJECTS = [
     categories: ['brand'],
     year: '2026',
     role: '字体系统 · 品牌调性 · 版式 · 手册设计',
-    status: 'DESIGN DELIVERABLE',
+    status: 'TYPE SYSTEMS / DISPLAY FONTS',
     tagline: '先定调子，再定字。',
     description:
       '两套 A4 字体系统设计手册：可口可乐「经典 × 亲和 × 手写」，以及汉州面具「笑面」——从品牌调性、情绪板到笔画推演与版式落地，把「字」当成品牌性格的一部分来设计。',
     facts: [
-      ['交付', '2 套 A4 手册 · 可口可乐 8 页 · 汉州面具「笑面」7 页'],
-      ['内容', '品牌调性 · 情绪板 · 字形推演 · 中英文字体搭配 · 版式应用'],
-      ['边界', '自绘 2 个「笑面」字形，不是完整 .otf 字库'],
-      ['产出', 'PDF 手册 + 字形 / 版式过程稿'],
+      ['交付', '2 套 A4 手册（8 页 / 7 页）+ 3 个可安装展示字体 + 样张'],
+      ['字库', '笑面 Regular / Color（COLR v0 + CPAL）· 可乐 · 101 码位 / 字体'],
+      ['覆盖', '2 个自绘汉字 + 完整 ASCII（26 大写 / 26 小写 / 10 数字 / 37 标点）'],
+      ['验证', 'fontTools 静态校验 + Windows GDI / GDI+ + Edge @font-face 实测通过'],
+      ['边界', '展示用子集，不是完整中文字库；OFL 1.1；所有轮廓自绘'],
     ],
     tags: ['Typography', 'Brand System', 'Editorial', 'Chinese Type', 'Layout'],
-    media: { card: '/media/card-typography.jpg', case: '/media/case-typography.jpg', alt: '可口可乐字体系统设计手册', gallery: ['/media/gallery-typography.jpg'] },
+    media: { card: '/media/card-typography.jpg', case: '/media/case-typography.jpg', alt: '可口可乐字体系统设计手册', gallery: ['/media/gallery-typography.jpg', '/media/gallery-typography-specimen.jpg'] },
     links: [],
-    note: '课程 / 自选设计交付 · 字体系统手册',
+    note: '可安装展示字体子集（101 码位 / 字体）+ 两本手册；不是完整 CJK 字库',
   },
 ];
 

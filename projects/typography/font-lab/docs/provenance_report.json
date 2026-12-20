@@ -1,0 +1,148 @@
+{
+  "sun": {
+    "笑_fill.svg": {
+      "path": "C:\\Users\\MN\\Documents\\deepseek-harness\\default-workspace\\hw_font\\glyph\\笑_fill.svg",
+      "svg_paths": 1,
+      "simsun_upm": 256,
+      "simsun_advance": 256,
+      "exact_match": true,
+      "matched_path_index": [
+        0
+      ],
+      "svg_viewbox": "0 0 1000 1000"
+    },
+    "面_fill.svg": {
+      "path": "C:\\Users\\MN\\Documents\\deepseek-harness\\default-workspace\\hw_font\\glyph\\面_fill.svg",
+      "svg_paths": 1,
+      "simsun_upm": 256,
+      "simsun_advance": 256,
+      "exact_match": true,
+      "matched_path_index": [
+        0
+      ],
+      "svg_viewbox": "0 0 1000 1000"
+    }
+  },
+  "simhei": {
+    "可": {
+      "file": "svg/gen_red.svg",
+      "svg_path_index": 0,
+      "simhei_upm": 256,
+      "simhei_advance": 256,
+      "exact_match": true,
+      "matched_path_index": [
+        0
+      ]
+    },
+    "乐": {
+      "file": "svg/gen_red.svg",
+      "svg_path_index": 1,
+      "simhei_upm": 256,
+      "simhei_advance": 256,
+      "exact_match": true,
+      "matched_path_index": [
+        1
+      ]
+    },
+    "_viewBox": "0 0 1000 520"
+  },
+  "snapshots": {
+    "src/hw_font/geo_final.svg": {
+      "sha256": "9dfbc46c1cc0b6a43fd3a44d1ebd682ce17eb8d6629e457072d272db08dced19",
+      "original": "C:\\Users\\MN\\Documents\\deepseek-harness\\default-workspace\\hw_font\\glyph\\geo_final.svg",
+      "matches_original": true
+    },
+    "src/hw_font/geo_a.svg": {
+      "sha256": "d11797db259acf6fc46f222ce0e5aca2b1e5a1928a80a5b70253523777bfe729",
+      "original": "C:\\Users\\MN\\Documents\\deepseek-harness\\default-workspace\\hw_font\\glyph\\geo_a.svg",
+      "matches_original": true
+    },
+    "src/coke_font/gen_red.svg": {
+      "sha256": "212c881526386fdb68f7c3c3ea101fe8d9444f2eea9040108c204f621310230b",
+      "original": "C:\\Users\\MN\\Documents\\deepseek-harness\\default-workspace\\coke_font\\glyph\\gen_red.svg",
+      "matches_original": true
+    },
+    "src/coke_font/gen_white.svg": {
+      "sha256": "53c1eaea64550c9c71beeceac22c20c3dd896fdc46da1644653fa4a68ed0c5c8",
+      "original": "C:\\Users\\MN\\Documents\\deepseek-harness\\default-workspace\\coke_font\\glyph\\gen_white.svg",
+      "matches_original": true
+    },
+    "src/coke_font/gen_skeleton.svg": {
+      "sha256": "76299a925d25518e80b4f8449e6ed853f3bdb88de534d37d2c9f2e1bb9f3b8cf",
+      "original": "C:\\Users\\MN\\Documents\\deepseek-harness\\default-workspace\\coke_font\\glyph\\gen_skeleton.svg",
+      "matches_original": true
+    }
+  },
+  "scripts": {
+    "hw_font/glyph_bold.py": [
+      "simsun.ttc"
+    ],
+    "hw_font/glyph_dual.py": [
+      "simsun.ttc"
+    ],
+    "hw_font/glyph_plan1.py": [
+      "simsun.ttc"
+    ],
+    "hw_font/glyph_v2.py": [
+      "simsun.ttc"
+    ],
+    "hw_font/glyph_wire.py": [
+      "simsun.ttc"
+    ],
+    "hw_font/glyph_wire2.py": [
+      "simsun.ttc"
+    ],
+    "hw_font/grid_xiao.py": [
+      "simsun.ttc"
+    ],
+    "coke_font/compare_fonts.py": [
+      "STXINGKA.TTF",
+      "simkai.ttf"
+    ],
+    "coke_font/deai.py": [
+      "Noto"
+    ],
+    "coke_font/fix_text.py": [
+      "Noto"
+    ],
+    "coke_font/gen_glyph2.py": [
+      "simhei.ttf"
+    ],
+    "coke_font/make_art.py": [
+      "MaShanZheng.ttf"
+    ],
+    "coke_font/make_art2.py": [
+      "MaShanZheng.ttf"
+    ],
+    "coke_font/make_final2.py": [
+      "MaShanZheng.ttf"
+    ],
+    "coke_font/make_final_brush.py": [
+      "STXINGKA.TTF"
+    ],
+    "coke_font/make_handwrite.py": [
+      "STXINGKA.TTF"
+    ],
+    "coke_font/make_poster.py": [
+      "MaShanZheng.ttf"
+    ],
+    "coke_font/patch_brush.py": [
+      "Noto"
+    ]
+  },
+  "coke_glyph_monoline": {
+    "file": "glyph/gen_red.svg",
+    "viewBox": "0 0 1000 500",
+    "paths": 6,
+    "contains_simhei_outline": false,
+    "stroke_width": [
+      "34",
+      "34",
+      "34",
+      "34",
+      "34",
+      "34"
+    ],
+    "note": "monoline 34-unit strokes + rounded rect + circles; self-drawn by gen_glyph.py"
+  }
+}

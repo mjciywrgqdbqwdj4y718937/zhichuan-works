@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 500" width="1000" height="500">
+  <rect width="1000" height="500" fill="#E4002B"/>
+  <g color="#FFFFFF">
+    
+  <!-- 可：横（上拱） -->
+  <path d="M96 196 Q262 168 436 196" fill="none" stroke="currentColor"
+        stroke-width="34" stroke-linecap="round"/>
+  <!-- 可：口（圆角方框） -->
+  <rect x="150" y="246" width="196" height="150" rx="26" ry="26"
+        fill="none" stroke="currentColor" stroke-width="34"/>
+  <!-- 可：竖钩 -->
+  <path d="M414 196 L414 404 Q414 436 378 436" fill="none" stroke="currentColor"
+        stroke-width="34" stroke-linecap="round"/>
+
+    
+  <!-- 乐：撇（弧） -->
+  <path d="M726 118 Q690 190 610 246" fill="none" stroke="currentColor"
+        stroke-width="34" stroke-linecap="round"/>
+  <!-- 乐：横 -->
+  <path d="M596 246 Q708 238 824 246" fill="none" stroke="currentColor"
+        stroke-width="34" stroke-linecap="round"/>
+  <!-- 乐：竖钩 -->
+  <path d="M722 246 L722 404 Q722 436 684 436" fill="none" stroke="currentColor"
+        stroke-width="34" stroke-linecap="round"/>
+  <!-- 乐：左点 / 右点（气泡圆） -->
+  <circle cx="628" cy="330" r="17" fill="currentColor"/>
+  <circle cx="812" cy="330" r="17" fill="currentColor"/>
+
+  </g>
+  <!-- 飘带托底 -->
+  <path d="M90 462 C260 430 320 486 500 468 C680 450 740 500 910 470"
+        fill="none" stroke="#FFFFFF" stroke-width="16" stroke-linecap="round" opacity="0.92"/>
+  <!-- 气泡 -->
+  <circle cx="196" cy="96" r="10" fill="#FFFFFF" opacity="0.85"/>
+  <circle cx="240" cy="68" r="6" fill="#FFFFFF" opacity="0.65"/>
+  <circle cx="836" cy="96" r="8" fill="#FFFFFF" opacity="0.8"/>
+</svg>

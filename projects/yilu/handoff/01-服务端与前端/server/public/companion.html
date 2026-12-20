@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e1013"><link rel="manifest" href="/companion-manifest.webmanifest">
+<title>聊天陪伴</title>
+<style>
+:root{color-scheme:dark;font:15px/1.6 -apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",sans-serif;background:#0e1013;color:#e8ebef}
+*{box-sizing:border-box}body{margin:0;min-height:100dvh;background:linear-gradient(180deg,#0e1013,#101419);padding:18px 14px 36px}.wrap{max-width:680px;margin:auto;display:grid;gap:14px}header,.card{background:#171b21;border:1px solid #252c34;border-radius:18px;padding:16px;box-shadow:0 14px 36px #0005}header{display:flex;justify-content:space-between;align-items:center;gap:12px}h1,h2,p{margin:0}h1{font-size:21px}h2{font-size:16px;margin-bottom:8px}.muted,small{color:#8b95a1;font-size:12px}.actions{display:flex;gap:8px;flex-wrap:wrap}button,select,input,textarea{border:1px solid #303945;border-radius:11px;background:#0f1216;color:#e8ebef;font:inherit;padding:9px 10px}button{background:#95ec69;color:#0b130d;border:0;font-weight:700;cursor:pointer}button.secondary{background:#252d36;color:#dce4eb}select{min-width:100px}.row{border-top:1px solid #252c34;padding:11px 0}.row:first-child{border-top:0}.row p{white-space:pre-wrap}.row.unread{border-left:3px solid #95ec69;padding-left:9px}.grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}.grid>*{min-width:0}textarea{width:100%;min-height:92px;resize:vertical}.field{display:grid;gap:5px}.toast{min-height:22px;color:#95ec69}.danger{color:#ff958e}@media(max-width:520px){.grid{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}}
+</style>
+</head>
+<body><main class="wrap">
+<header><div><h1>聊天陪伴</h1><p class="muted">主动消息、签到和日记会进入独立的陪伴记录。</p></div><div class="actions"><a href="/" style="color:#95ec69">聊天</a><button class="secondary" id="refresh">刷新</button></div></header>
+<section class="card"><h2>主动消息</h2><p id="status" class="muted">正在读取…</p><div id="messages"></div></section>
+<section class="card"><h2>节奏与免打扰</h2><div class="grid"><label class="field">频率<select id="mode"><option value="light">轻</option><option value="middle">中</option><option value="high">高</option></select></label><label class="field">暂停主动消息<select id="paused"><option value="false">不暂停</option><option value="true">暂停</option></select></label><label class="field">免打扰开始<input id="quietStart" type="time"></label><label class="field">免打扰结束<input id="quietEnd" type="time"></label></div><p id="toast" class="toast"></p><button id="save" style="margin-top:10px">保存设置</button></section>
+<section class="card"><h2>今日签到</h2><div class="grid"><input id="checkinTitle" value="今日签到" placeholder="标题"><input id="checkinNote" placeholder="今天完成了什么？"></div><button id="checkin" style="margin-top:10px">记下来</button></section>
+<section class="card"><h2>随手记</h2><input id="journalTitle" placeholder="标题"><textarea id="journalContent" placeholder="写下今天想留下的事"></textarea><button id="journal">保存日记</button></section>
+<section class="card"><h2>最近留下的记录</h2><div id="journalList" class="muted">还没有记录。</div></section>
+</main>
+<script>
+(()=>{
+const qs=s=>document.querySelector(s);
+async function api(p,o={}){const h=Object.assign({},o.headers||{});if(o.body)h['Content-Type']='application/json';const r=await fetch(p,{...o,headers:h,cache:'no-store'});const d=await r.json().catch(()=>({}));if(r.status===401){location.reload();throw Error('请重新登录')}if(!r.ok)throw Error(d.error||'请求失败');return d}
+function esc(x){const e=document.createElement('span');e.textContent=x;return e.innerHTML}
+function render(d){const s=d.settings||{},a=d.activity||{};qs('#mode').value=s.mode;qs('#paused').value=String(Boolean(s.paused));qs('#quietStart').value=s.quietStart;qs('#quietEnd').value=s.quietEnd;qs('#status').textContent=`今天已主动 ${a.sentToday||0} 次 · ${s.paused?'已暂停':'正常运行'} · ${s.quietStart}-${s.quietEnd} 免打扰`;
+qs('#messages').innerHTML=(d.messages||[]).map(m=>`<article class="row ${m.readAt?'':'unread'}" data-id="${esc(m.id)}"><p>${esc(m.text)}</p><small>${new Date(m.createdAt).toLocaleString('zh-CN')} · ${m.readAt?'已读':'未读'}</small></article>`).join('')||'<p class="muted">她还没有主动消息。</p>';
+qs('#journalList').innerHTML=(d.journal||[]).map(j=>`<article class="row"><strong>${esc(j.title)}</strong><p>${esc(j.content)}</p><small>${j.kind==='checkin'?'签到':'日记'} · ${new Date(j.createdAt).toLocaleString('zh-CN')}</small></article>`).join('')||'还没有记录。';
+document.querySelectorAll('[data-id]').forEach(x=>x.onclick=async()=>{try{await api('/api/companion/read',{method:'POST',body:JSON.stringify({id:x.dataset.id})});await refresh()}catch(e){toast(e.message,true)}})}
+async function refresh(){try{render(await api('/api/companion'))}catch(e){toast(e.message,true)}}
+function toast(t,bad=false){qs('#toast').textContent=t;qs('#toast').className='toast'+(bad?' danger':'');setTimeout(()=>{qs('#toast').textContent=''},3000)}
+qs('#refresh').onclick=refresh;qs('#save').onclick=async()=>{try{await api('/api/companion/settings',{method:'POST',body:JSON.stringify({mode:qs('#mode').value,paused:qs('#paused').value==='true',quietStart:qs('#quietStart').value,quietEnd:qs('#quietEnd').value})});toast('设置已保存');await refresh()}catch(e){toast(e.message,true)}};
+qs('#checkin').onclick=async()=>{const note=qs('#checkinNote').value.trim();if(!note)return toast('先写一句今天完成了什么',true);try{await api('/api/companion/checkin',{method:'POST',body:JSON.stringify({title:qs('#checkinTitle').value,note})});qs('#checkinNote').value='';toast('签到记下了');await refresh()}catch(e){toast(e.message,true)}};
+qs('#journal').onclick=async()=>{const content=qs('#journalContent').value.trim();if(!content)return toast('先写点内容',true);try{await api('/api/companion/journal',{method:'POST',body:JSON.stringify({title:qs('#journalTitle').value,content})});qs('#journalTitle').value='';qs('#journalContent').value='';toast('日记保存了');await refresh()}catch(e){toast(e.message,true)}};
+refresh();
+})();
+</script></body></html>

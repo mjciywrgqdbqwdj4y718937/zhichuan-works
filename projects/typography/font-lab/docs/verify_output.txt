@@ -1,0 +1,33 @@
+==============================================================================
+FONT LAB VERIFICATION REPORT
+==============================================================================
+
+[OK] XiaomianDisplay-Regular.ttf  (36768 bytes)
+  tables: GlyphOrder, OS/2, cmap, glyf, head, hhea, hmtx, loca, ltag, maxp, name, post
+  upm=1000  glyphs=102  cmap=101  bbox=[24, -202, 960, 762]
+  family='Xiaomian Display'  style='Regular'  ps='XiaomianDisplay-Regular'  version='Version 1.000'
+  OS/2: weight=400 fsType=0x0 fsSelection=0xc0 typo=(900,-240,60) win=(900,240) xH=480 capH=680
+  checksum=0xB1B0AFBA ok=True  roundtrip=True  empty_non_space=0  winding_issues=0  problems=0
+  GDI AddFontResourceExW: {'AddFontResourceExW(FR_PRIVATE)': 2, 'RemoveFontResourceExW': 1}
+  GDI+ PrivateFontCollection families: ['Xiaomian Display']
+
+[OK] XiaomianDisplay-Color.ttf  (38708 bytes)
+  tables: COLR, CPAL, GlyphOrder, OS/2, cmap, glyf, head, hhea, hmtx, loca, ltag, maxp, name, post
+  upm=1000  glyphs=106  cmap=101  bbox=[24, -202, 960, 762]
+  family='Xiaomian Display Color'  style='Regular'  ps='XiaomianDisplayColor-Regular'  version='Version 1.000'
+  OS/2: weight=400 fsType=0x0 fsSelection=0xc0 typo=(900,-240,60) win=(900,240) xH=480 capH=680
+  checksum=0xB1B0AFBA ok=True  roundtrip=True  empty_non_space=0  winding_issues=0  problems=0
+  COLR v0 bases=2  CPAL palettes=1 colors=[['#F5F1E8', '#D8322A']]
+  GDI AddFontResourceExW: {'AddFontResourceExW(FR_PRIVATE)': 2, 'RemoveFontResourceExW': 1}
+  GDI+ PrivateFontCollection families: ['Xiaomian Display Color']
+
+[OK] KeleDisplay-Regular.ttf  (36708 bytes)
+  tables: GlyphOrder, OS/2, cmap, glyf, head, hhea, hmtx, loca, ltag, maxp, name, post
+  upm=1000  glyphs=102  cmap=101  bbox=[19, -211, 960, 782]
+  family='Kele Display'  style='Regular'  ps='KeleDisplay-Regular'  version='Version 1.000'
+  OS/2: weight=400 fsType=0x0 fsSelection=0xc0 typo=(900,-240,60) win=(900,240) xH=480 capH=680
+  checksum=0xB1B0AFBA ok=True  roundtrip=True  empty_non_space=0  winding_issues=0  problems=0
+  GDI AddFontResourceExW: {'AddFontResourceExW(FR_PRIVATE)': 2, 'RemoveFontResourceExW': 1}
+  GDI+ PrivateFontCollection families: ['Kele Display']
+
+RESULT: ALL OK

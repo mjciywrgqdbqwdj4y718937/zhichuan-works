@@ -1,0 +1,103 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="72%">
+      <stop offset="0%" stop-color="#10241a"/>
+      <stop offset="48%" stop-color="#0a1410"/>
+      <stop offset="100%" stop-color="#050807"/>
+    </radialGradient>
+
+    <linearGradient id="petalA" x1="0.5" y1="1" x2="0.5" y2="0">
+      <stop offset="0%" stop-color="#2f9a63"/>
+      <stop offset="45%" stop-color="#7ce0a0"/>
+      <stop offset="100%" stop-color="#e6ffd4"/>
+    </linearGradient>
+
+    <linearGradient id="petalB" x1="0.5" y1="1" x2="0.5" y2="0">
+      <stop offset="0%" stop-color="#1f7a4d"/>
+      <stop offset="55%" stop-color="#5fd08a"/>
+      <stop offset="100%" stop-color="#b9f79a"/>
+    </linearGradient>
+
+    <radialGradient id="core" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="35%" stop-color="#eaffd6"/>
+      <stop offset="100%" stop-color="#95ec69" stop-opacity="0"/>
+    </radialGradient>
+
+    <filter id="glow" x="-70%" y="-70%" width="240%" height="240%">
+      <feGaussianBlur stdDeviation="26" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="12" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <!-- 深色圆角底 -->
+  <rect width="1024" height="1024" rx="236" fill="url(#bg)"/>
+
+  <!-- 背景光晕 -->
+  <circle cx="512" cy="500" r="340" fill="#95ec69" opacity="0.05"/>
+  <circle cx="512" cy="500" r="200" fill="#95ec69" opacity="0.06"/>
+
+  <!-- 底层花瓣（5 片，旋转分布，深色） -->
+  <g filter="url(#soft)" opacity="0.95">
+    <g transform="rotate(0 512 500)">
+      <path d="M512 500 C 470 400, 458 300, 512 170 C 585 290, 558 410, 512 500 Z" fill="url(#petalB)"/>
+    </g>
+    <g transform="rotate(72 512 500)">
+      <path d="M512 500 C 470 400, 458 300, 512 170 C 585 290, 558 410, 512 500 Z" fill="url(#petalB)"/>
+    </g>
+    <g transform="rotate(144 512 500)">
+      <path d="M512 500 C 470 400, 458 300, 512 170 C 585 290, 558 410, 512 500 Z" fill="url(#petalB)"/>
+    </g>
+    <g transform="rotate(216 512 500)">
+      <path d="M512 500 C 470 400, 458 300, 512 170 C 585 290, 558 410, 512 500 Z" fill="url(#petalB)"/>
+    </g>
+    <g transform="rotate(288 512 500)">
+      <path d="M512 500 C 470 400, 458 300, 512 170 C 585 290, 558 410, 512 500 Z" fill="url(#petalB)"/>
+    </g>
+  </g>
+
+  <!-- 上层花瓣（5 片，错开 36 度，亮色） -->
+  <g filter="url(#glow)" opacity="0.98">
+    <g transform="rotate(36 512 500)">
+      <path d="M512 500 C 478 414, 470 330, 512 212 C 568 300, 552 420, 512 500 Z" fill="url(#petalA)"/>
+    </g>
+    <g transform="rotate(108 512 500)">
+      <path d="M512 500 C 478 414, 470 330, 512 212 C 568 300, 552 420, 512 500 Z" fill="url(#petalA)"/>
+    </g>
+    <g transform="rotate(180 512 500)">
+      <path d="M512 500 C 478 414, 470 330, 512 212 C 568 300, 552 420, 512 500 Z" fill="url(#petalA)"/>
+    </g>
+    <g transform="rotate(252 512 500)">
+      <path d="M512 500 C 478 414, 470 330, 512 212 C 568 300, 552 420, 512 500 Z" fill="url(#petalA)"/>
+    </g>
+    <g transform="rotate(324 512 500)">
+      <path d="M512 500 C 478 414, 470 330, 512 212 C 568 300, 552 420, 512 500 Z" fill="url(#petalA)"/>
+    </g>
+  </g>
+
+  <!-- 花蕊光核 -->
+  <circle cx="512" cy="500" r="86" fill="url(#core)" opacity="0.95"/>
+  <circle cx="512" cy="500" r="34" fill="#0a1410" opacity="0.85"/>
+  <circle cx="512" cy="500" r="22" fill="#95ec69" filter="url(#soft)"/>
+  <circle cx="512" cy="500" r="9" fill="#ffffff"/>
+
+  <!-- 花瓣高光弧 -->
+  <g stroke="#ffffff" stroke-width="5" fill="none" opacity="0.18" stroke-linecap="round">
+    <path d="M470 420 Q 512 340 554 420"/>
+    <path d="M512 700 Q 470 640 456 560" transform="rotate(72 512 500)"/>
+  </g>
+
+  <!-- 底部露珠 / 光点 -->
+  <g fill="#c8ffa8" opacity="0.8" filter="url(#soft)">
+    <circle cx="300" cy="300" r="7"/>
+    <circle cx="742" cy="330" r="6"/>
+    <circle cx="280" cy="700" r="5"/>
+    <circle cx="760" cy="680" r="7"/>
+    <circle cx="512" cy="850" r="5"/>
+  </g>
+</svg>

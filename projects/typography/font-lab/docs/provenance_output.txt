@@ -1,0 +1,38 @@
+============================================================================
+PROVENANCE AUDIT (read-only on originals)
+============================================================================
+[SimSun] 笑_fill.svg   exact=True  UPM=256 advance=256  viewBox=0 0 1000 1000
+[SimSun] 面_fill.svg   exact=True  UPM=256 advance=256  viewBox=0 0 1000 1000
+[SimHei]  可 in svg/gen_red.svg exact=True  UPM=256 advance=256 (path index [0])
+[SimHei]  乐 in svg/gen_red.svg exact=True  UPM=256 advance=256 (path index [1])
+[SimHei]  svg/gen_red.svg viewBox=0 0 1000 520
+[self-drawn] glyph/gen_red.svg viewBox=0 0 1000 500 paths=6 contains_simhei_outline=False stroke-widths=['34', '34', '34', '34', '34', '34']
+
+Snapshots:
+  src/hw_font/geo_final.svg        9dfbc46c1cc0b6a4  matches_original=True
+  src/hw_font/geo_a.svg            d11797db259acf6f  matches_original=True
+  src/coke_font/gen_red.svg        212c881526386fdb  matches_original=True
+  src/coke_font/gen_white.svg      53c1eaea64550c9c  matches_original=True
+  src/coke_font/gen_skeleton.svg   76299a925d25518e  matches_original=True
+
+Scripts referencing fonts:
+  hw_font/glyph_bold.py      simsun.ttc
+  hw_font/glyph_dual.py      simsun.ttc
+  hw_font/glyph_plan1.py     simsun.ttc
+  hw_font/glyph_v2.py        simsun.ttc
+  hw_font/glyph_wire.py      simsun.ttc
+  hw_font/glyph_wire2.py     simsun.ttc
+  hw_font/grid_xiao.py       simsun.ttc
+  coke_font/compare_fonts.py STXINGKA.TTF, simkai.ttf
+  coke_font/deai.py          Noto
+  coke_font/fix_text.py      Noto
+  coke_font/gen_glyph2.py    simhei.ttf
+  coke_font/make_art.py      MaShanZheng.ttf
+  coke_font/make_art2.py     MaShanZheng.ttf
+  coke_font/make_final2.py   MaShanZheng.ttf
+  coke_font/make_final_brush.py STXINGKA.TTF
+  coke_font/make_handwrite.py STXINGKA.TTF
+  coke_font/make_poster.py   MaShanZheng.ttf
+  coke_font/patch_brush.py   Noto
+
+RESULT: AUDIT CONSISTENT

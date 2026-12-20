@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" width="900" height="540">
+<rect width="900" height="540" fill="#111111"/>
+<g stroke="#F5F1E8" fill="none" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter">
+
+<!-- 竹字头：两个「小屋顶」∧ + 各自短横 -->
+<path d="M105 192 L140 112 L175 192"/>
+<path d="M98 206 L182 206"/>
+<path d="M247 192 L282 112 L317 192"/>
+<path d="M240 206 L324 206"/>
+<!-- 竹头长横 -->
+<path d="M85 250 L352 250"/>
+<!-- 夭：横 -->
+<path d="M85 310 L352 310"/>
+<!-- 夭：撇 -->
+<path d="M242 310 L108 436"/>
+
+<path d="M500 130 L836 130"/>
+<path d="M520 130 L520 438"/>
+<path d="M816 130 L816 438"/>
+<path d="M520 438 L816 438"/>
+
+<circle cx="592" cy="262" r="40"/>
+<circle cx="744" cy="262" r="40"/>
+<path d="M668 214 L668 396"/>
+</g><g fill="none" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M242 310 L356 416" stroke="#D8322A"/>
+<path d="M356 416 L390 382" stroke="#D8322A"/>
+</g>
+<circle cx="592" cy="262" r="13" fill="#D8322A" stroke="none"/>
+<circle cx="744" cy="262" r="13" fill="#D8322A" stroke="none"/>
+</svg>

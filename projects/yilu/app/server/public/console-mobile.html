@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0e1013">
+<meta name="color-scheme" content="dark">
+<title>控制台</title>
+<style>
+:root{
+  --bg:#0b0e11; --panel:#15191e; --panel2:#1b2027; --line:#242b33;
+  --text:#eef2f6; --muted:#8b95a1; --accent:#95ec69; --accent2:#4bc47a;
+  --danger:#ff7b72; --warn:#f0b429; --blue:#5aa9ff;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);
+  font:15px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+  padding-bottom:calc(78px + env(safe-area-inset-bottom));
+  background-image:radial-gradient(600px 320px at 80% -5%,rgba(149,236,105,.10),transparent 60%),
+                   radial-gradient(500px 300px at 10% 10%,rgba(90,169,255,.06),transparent 60%);
+  background-attachment:fixed;}
+header{
+  padding:calc(18px + env(safe-area-inset-top)) 18px 14px;
+  display:flex;align-items:center;justify-content:space-between;
+  position:sticky;top:0;z-index:9;
+  background:linear-gradient(180deg,rgba(11,14,17,.96),rgba(11,14,17,.80));
+  backdrop-filter:blur(18px);border-bottom:1px solid rgba(255,255,255,.05);
+}
+header .title{display:flex;flex-direction:column;gap:2px}
+header h1{margin:0;font-size:19px;font-weight:700;letter-spacing:.3px}
+header .sub{font-size:11px;color:var(--muted);letter-spacing:.4px}
+header .pill{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;
+  border:1px solid var(--line);font-size:11.5px;color:var(--muted);background:rgba(255,255,255,.03)}
+header .pill.on{color:var(--accent);border-color:rgba(149,236,105,.35)}
+header .dot{width:7px;height:7px;border-radius:50%;background:#5d6875}
+header .pill.on .dot{background:var(--accent);box-shadow:0 0 10px rgba(149,236,105,.8)}
+main{padding:16px 14px 20px}
+.card{
+  background:linear-gradient(165deg,rgba(27,32,39,.92),rgba(21,25,30,.96));
+  border:1px solid rgba(255,255,255,.055);border-radius:20px;
+  padding:18px;margin-bottom:13px;
+  box-shadow:0 10px 30px rgba(0,0,0,.35), inset 0 1px 0 rgba(255,255,255,.04);
+}
+.card h2{font-size:12.5px;margin:0 0 14px;color:#c8d2dd;font-weight:600;letter-spacing:.5px;
+  display:flex;justify-content:space-between;align-items:center}
+.card h2 em{font-style:normal;color:#66717e;font-size:10.5px;font-weight:400}
+/* KPI 网格 */
+.kpi{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.kpi .it{
+  background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.05);
+  border-radius:14px;padding:13px 14px;position:relative;overflow:hidden;
+}
+.kpi .it::after{content:"";position:absolute;right:-18px;top:-18px;width:52px;height:52px;border-radius:50%;
+  background:radial-gradient(circle,rgba(149,236,105,.16),transparent 70%)}
+.kpi .it b{display:block;font-size:22px;font-weight:700;color:#f4f8fb;letter-spacing:-.3px;
+  white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.kpi .it span{font-size:10.5px;color:var(--muted);letter-spacing:.3px}
+.kpi .it small{font-size:12px;color:#66717e;font-weight:500}
+/* 行 */
+.row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;
+  border-bottom:1px solid rgba(255,255,255,.045);font-size:13.5px}
+.row:last-child{border-bottom:0}
+.row .k{color:#9aa5b1;display:flex;align-items:center;gap:8px}
+.row .v{font-weight:600;color:#e6edf3}
+.tag{display:inline-block;padding:2px 9px;border-radius:7px;font-size:10.5px;background:#1f262e;color:#9aa5b1}
+.tag.ok{background:rgba(149,236,105,.12);color:var(--accent)}
+.tag.bad{background:rgba(255,123,114,.12);color:var(--danger)}
+.tag.warn{background:rgba(240,180,41,.12);color:var(--warn)}
+/* 档位 */
+.modes{display:flex;gap:9px}
+.mode{flex:1;text-align:center;padding:12px 4px 10px;border-radius:14px;
+  border:1px solid rgba(255,255,255,.07);font-size:13px;color:#9aa5b1;cursor:pointer;
+  transition:all .18s;background:rgba(255,255,255,.02)}
+.mode small{display:block;font-size:9.5px;color:#66717e;margin-top:3px}
+.mode.on{background:linear-gradient(160deg,rgba(149,236,105,.18),rgba(75,196,122,.08));
+  border-color:rgba(149,236,105,.45);color:var(--accent);font-weight:700;
+  box-shadow:0 0 20px rgba(149,236,105,.18)}
+.mode.on small{color:rgba(149,236,105,.75)}
+/* 进度 */
+.bar{height:7px;border-radius:7px;background:rgba(255,255,255,.06);overflow:hidden;margin-top:10px}
+.bar i{display:block;height:100%;border-radius:7px;
+  background:linear-gradient(90deg,#3fae6a,#95ec69);transition:width .5s ease}
+/* 消息 */
+.msg{background:rgba(255,255,255,.035);border:1px solid rgba(255,255,255,.045);
+  border-radius:14px;padding:12px 14px;font-size:13.5px;margin-bottom:9px;line-height:1.5}
+.msg .meta{display:flex;justify-content:space-between;font-size:10.5px;color:#66717e;margin-bottom:5px}
+/* 按钮 */
+.btns{display:flex;gap:10px;margin-top:16px}
+.btn{flex:1;padding:13px;border-radius:14px;border:0;font-size:14px;font-weight:700;
+  background:linear-gradient(135deg,#95ec69,#4bc47a);color:#0c130d;font-family:inherit;
+  cursor:pointer;box-shadow:0 6px 20px rgba(75,196,122,.28);transition:transform .12s}
+.btn:active{transform:scale(.97)}
+.btn.ghost{background:rgba(255,255,255,.05);color:#c8d2dd;border:1px solid rgba(255,255,255,.09);
+  box-shadow:none;font-weight:600}
+.btn.danger{background:rgba(255,123,114,.14);color:#ff9b93;border:1px solid rgba(255,123,114,.28);box-shadow:none;font-weight:600}
+.empty{padding:22px;text-align:center;color:#66717e;font-size:12.5px}
+#toast{position:fixed;left:50%;bottom:calc(96px + env(safe-area-inset-bottom));transform:translateX(-50%) translateY(6px);
+  background:rgba(27,32,39,.98);border:1px solid rgba(255,255,255,.1);color:#fff;
+  padding:11px 20px;border-radius:14px;font-size:13px;opacity:0;transition:.22s;
+  pointer-events:none;z-index:99;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.skeleton{height:64px;border-radius:14px;background:linear-gradient(90deg,rgba(255,255,255,.04),rgba(255,255,255,.08),rgba(255,255,255,.04));
+  background-size:200% 100%;animation:sh 1.4s infinite;margin-bottom:10px}
+@keyframes sh{0%{background-position:200% 0}100%{background-position:-200% 0}}
+</style>
+</head>
+<body>
+<header>
+  <div class="title">
+    <h1>控制台</h1>
+    <div class="sub" id="sub">正在连接…</div>
+  </div>
+  <div class="pill" id="pill"><span class="dot"></span><span id="pillText">检测中</span></div>
+</header>
+<main>
+  <div class="card">
+    <h2>运行状态 <em id="ver"></em></h2>
+    <div class="kpi">
+      <div class="it"><b id="kModel">—</b><span>模型</span></div>
+      <div class="it"><b id="kMem">—</b><span>长期记忆</span></div>
+      <div class="it"><b id="kToday">—</b><span>今日主动</span></div>
+      <div class="it"><b id="kUnread">—</b><span>未读消息</span></div>
+    </div>
+    <div style="margin-top:12px">
+      <div class="row"><span class="k">人设</span><span class="v" id="vPersona">—</span></div>
+      <div class="row"><span class="k">记忆开关</span><span class="v" id="vMemEn">—</span></div>
+      <div class="row"><span class="k">免打扰</span><span class="v" id="vQuiet">—</span></div>
+      <div class="row"><span class="k">上次主动</span><span class="v" id="vLast">—</span></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>陪伴档位 <em>点击切换</em></h2>
+    <div class="modes">
+      <div class="mode" data-mode="light">轻<small>180分钟 / 3条</small></div>
+      <div class="mode" data-mode="middle">中<small>90分钟 / 6条</small></div>
+      <div class="mode" data-mode="high">高<small>45分钟 / 12条</small></div>
+    </div>
+    <div style="margin-top:14px">
+      <div class="row"><span class="k">今日已发</span><span class="v" id="vSent">—</span></div>
+      <div class="bar"><i id="barSent" style="width:0%"></i></div>
+      <div class="row" style="margin-top:8px"><span class="k">状态</span><span class="v" id="vPaused">—</span></div>
+    </div>
+    <div class="btns">
+      <button class="btn ghost" id="btnPause">暂停</button>
+      <button class="btn" id="btnSave">保存设置</button>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>最近主动消息 <em id="msgCount"></em></h2>
+    <div id="msgs"><div class="skeleton"></div><div class="skeleton"></div></div>
+  </div>
+
+  <div class="card">
+    <h2>日记与签到 <em id="jrCount"></em></h2>
+    <div id="journal"><div class="skeleton"></div></div>
+  </div>
+
+  <div class="card">
+    <h2>快捷操作</h2>
+    <div class="btns" style="margin-top:4px">
+      <button class="btn ghost" id="btnRefresh">刷新数据</button>
+      <button class="btn danger" id="btnReset">清空上下文</button>
+    </div>
+  </div>
+</main>
+<div id="toast"></div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = t => { if(!t) return '—'; const d=new Date(t); if(isNaN(d)) return String(t);
+  return d.toLocaleString('zh-CN',{hour12:false,month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit'}); };
+let pending=null;
+
+function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('show');clearTimeout(t._h);t._h=setTimeout(()=>t.classList.remove('show'),1900);}
+
+async function jget(u){
+  const r=await fetch(u,{cache:'no-store',credentials:'same-origin'});
+  if(r.status===401) throw new Error('需要登录');
+  if(!r.ok) throw new Error('HTTP '+r.status);
+  return r.json();
+}
+async function jpost(u,b){
+  const r=await fetch(u,{method:'POST',credentials:'same-origin',
+    headers:{'content-type':'application/json'},body:JSON.stringify(b)});
+  if(r.status===401) throw new Error('需要登录');
+  if(!r.ok) throw new Error('HTTP '+r.status);
+  return r.json();
+}
+
+async function load(){
+  try{
+    const [ver,st,comp]=await Promise.all([jget('/api/version'),jget('/api/status'),jget('/api/companion')]);
+    const s=comp.settings, a=comp.activity;
+    $('#pill').className='pill on'; $('#pillText').textContent='在线';
+    $('#sub').textContent='已连接 · 每 15 秒刷新';
+    $('#ver').textContent='v'+(ver.version||'?')+' · '+Math.round((ver.uptime||0)/60)+'分钟';
+    $('#kModel').textContent=st.model||'—';
+    $('#kMem').textContent=(st.memoryCount??0);
+    $('#kToday').innerHTML=(a.sentToday||0)+'<small> / '+s.dailyLimit+'</small>';
+    $('#kUnread').textContent=(comp.messages||[]).filter(m=>!m.readAt).length;
+    $('#vPersona').textContent=st.persona||'未设置';
+    $('#vMemEn').innerHTML=st.memoryEnabled?'<span class="tag ok">开启</span>':'<span class="tag bad">关闭</span>';
+    $('#vQuiet').textContent=s.quietStart+' – '+s.quietEnd;
+    $('#vLast').textContent=fmt(a.lastProactiveAt);
+    $('#vSent').textContent=a.sentToday+' / '+s.dailyLimit;
+    $('#barSent').style.width=Math.min(100,Math.round((a.sentToday/Math.max(1,s.dailyLimit))*100))+'%';
+    $('#vPaused').innerHTML=s.paused?'<span class="tag warn">已暂停</span>':'<span class="tag ok">运行中</span>';
+    $('#btnPause').textContent=s.paused?'恢复':'暂停';
+    document.querySelectorAll('.mode').forEach(m=>m.classList.toggle('on',m.dataset.mode===s.mode));
+    pending={mode:s.mode,paused:s.paused};
+
+    const ms=(comp.messages||[]).slice().reverse().slice(0,6);
+    $('#msgCount').textContent=(comp.messages||[]).length+' 条';
+    $('#msgs').innerHTML=ms.length?ms.map(m=>`
+      <div class="msg"><div class="meta"><span>${fmt(m.createdAt)}</span><span>${esc(m.push&&m.push.status||'')}</span></div>${esc(m.text)}</div>`).join('')
+      :'<div class="empty">还没有主动消息</div>';
+
+    const js=(comp.journal||[]).slice().reverse().slice(0,8);
+    $('#jrCount').textContent=(comp.journal||[]).length+' 条';
+    $('#journal').innerHTML=js.length?js.map(j=>`
+      <div class="row"><span class="k">${j.kind==='checkin'?'签到':'日记'} · ${esc(j.title)}</span><span class="v" style="font-size:12px;font-weight:400">${fmt(j.createdAt)}</span></div>`).join('')
+      :'<div class="empty">还没有日记或签到</div>';
+  }catch(e){
+    $('#pill').className='pill'; $('#pillText').textContent='未登录';
+    $('#sub').textContent='请先在「聊天」里登录';
+    $('#msgs').innerHTML='<div class="empty">登录后这里会显示数据</div>';
+    $('#journal').innerHTML='<div class="empty">—</div>';
+  }
+}
+
+document.querySelectorAll('.mode').forEach(m=>{
+  m.onclick=()=>{pending=pending||{};pending.mode=m.dataset.mode;
+    document.querySelectorAll('.mode').forEach(x=>x.classList.toggle('on',x===m));};
+});
+$('#btnPause').onclick=()=>{pending=pending||{};pending.paused=!pending.paused;
+  $('#btnPause').textContent=pending.paused?'恢复':'暂停';
+  $('#vPaused').innerHTML=pending.paused?'<span class="tag warn">已暂停（待保存）</span>':'<span class="tag ok">运行中（待保存）</span>';};
+$('#btnSave').onclick=async()=>{try{await jpost('/api/companion/settings',pending||{});
+  toast('已保存');await load();}catch(e){toast('保存失败：'+e.message);}};
+$('#btnRefresh').onclick=()=>{load();toast('刷新中…');};
+$('#btnReset').onclick=async()=>{
+  if(!confirm('确定清空短期上下文吗？长期记忆不会删除。')) return;
+  try{await jpost('/api/reset',{});toast('上下文已清空');}catch(e){toast('失败：'+e.message);}
+};
+
+load();
+setInterval(load,15000);
+</script>
+</body>
+</html>

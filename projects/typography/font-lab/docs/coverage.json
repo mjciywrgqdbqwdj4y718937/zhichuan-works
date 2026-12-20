@@ -1,0 +1,2804 @@
+{
+  "xiaomian": {
+    "file": "XiaomianDisplay-Regular.ttf",
+    "total": 101,
+    "counts": {
+      "cjk": 2,
+      "upper": 26,
+      "lower": 26,
+      "digits": 10,
+      "punct": 37
+    },
+    "items": [
+      {
+        "cp": 32,
+        "hex": "U+0020",
+        "char": " ",
+        "name": "SPACE",
+        "glyph": "space",
+        "advance": 260
+      },
+      {
+        "cp": 33,
+        "hex": "U+0021",
+        "char": "!",
+        "name": "EXCLAMATION MARK",
+        "glyph": "exclam",
+        "advance": 200
+      },
+      {
+        "cp": 34,
+        "hex": "U+0022",
+        "char": "\"",
+        "name": "QUOTATION MARK",
+        "glyph": "quotedbl",
+        "advance": 250
+      },
+      {
+        "cp": 35,
+        "hex": "U+0023",
+        "char": "#",
+        "name": "NUMBER SIGN",
+        "glyph": "numbersign",
+        "advance": 600
+      },
+      {
+        "cp": 37,
+        "hex": "U+0025",
+        "char": "%",
+        "name": "PERCENT SIGN",
+        "glyph": "percent",
+        "advance": 600
+      },
+      {
+        "cp": 39,
+        "hex": "U+0027",
+        "char": "'",
+        "name": "APOSTROPHE",
+        "glyph": "quotesingle",
+        "advance": 180
+      },
+      {
+        "cp": 40,
+        "hex": "U+0028",
+        "char": "(",
+        "name": "LEFT PARENTHESIS",
+        "glyph": "parenleft",
+        "advance": 280
+      },
+      {
+        "cp": 41,
+        "hex": "U+0029",
+        "char": ")",
+        "name": "RIGHT PARENTHESIS",
+        "glyph": "parenright",
+        "advance": 280
+      },
+      {
+        "cp": 42,
+        "hex": "U+002A",
+        "char": "*",
+        "name": "ASTERISK",
+        "glyph": "asterisk",
+        "advance": 600
+      },
+      {
+        "cp": 43,
+        "hex": "U+002B",
+        "char": "+",
+        "name": "PLUS SIGN",
+        "glyph": "plus",
+        "advance": 600
+      },
+      {
+        "cp": 44,
+        "hex": "U+002C",
+        "char": ",",
+        "name": "COMMA",
+        "glyph": "comma",
+        "advance": 190
+      },
+      {
+        "cp": 45,
+        "hex": "U+002D",
+        "char": "-",
+        "name": "HYPHEN-MINUS",
+        "glyph": "hyphen",
+        "advance": 360
+      },
+      {
+        "cp": 46,
+        "hex": "U+002E",
+        "char": ".",
+        "name": "FULL STOP",
+        "glyph": "period",
+        "advance": 180
+      },
+      {
+        "cp": 47,
+        "hex": "U+002F",
+        "char": "/",
+        "name": "SOLIDUS",
+        "glyph": "slash",
+        "advance": 560
+      },
+      {
+        "cp": 48,
+        "hex": "U+0030",
+        "char": "0",
+        "name": "DIGIT ZERO",
+        "glyph": "zero",
+        "advance": 600
+      },
+      {
+        "cp": 49,
+        "hex": "U+0031",
+        "char": "1",
+        "name": "DIGIT ONE",
+        "glyph": "one",
+        "advance": 600
+      },
+      {
+        "cp": 50,
+        "hex": "U+0032",
+        "char": "2",
+        "name": "DIGIT TWO",
+        "glyph": "two",
+        "advance": 600
+      },
+      {
+        "cp": 51,
+        "hex": "U+0033",
+        "char": "3",
+        "name": "DIGIT THREE",
+        "glyph": "three",
+        "advance": 600
+      },
+      {
+        "cp": 52,
+        "hex": "U+0034",
+        "char": "4",
+        "name": "DIGIT FOUR",
+        "glyph": "four",
+        "advance": 600
+      },
+      {
+        "cp": 53,
+        "hex": "U+0035",
+        "char": "5",
+        "name": "DIGIT FIVE",
+        "glyph": "five",
+        "advance": 600
+      },
+      {
+        "cp": 54,
+        "hex": "U+0036",
+        "char": "6",
+        "name": "DIGIT SIX",
+        "glyph": "six",
+        "advance": 600
+      },
+      {
+        "cp": 55,
+        "hex": "U+0037",
+        "char": "7",
+        "name": "DIGIT SEVEN",
+        "glyph": "seven",
+        "advance": 600
+      },
+      {
+        "cp": 56,
+        "hex": "U+0038",
+        "char": "8",
+        "name": "DIGIT EIGHT",
+        "glyph": "eight",
+        "advance": 600
+      },
+      {
+        "cp": 57,
+        "hex": "U+0039",
+        "char": "9",
+        "name": "DIGIT NINE",
+        "glyph": "nine",
+        "advance": 600
+      },
+      {
+        "cp": 58,
+        "hex": "U+003A",
+        "char": ":",
+        "name": "COLON",
+        "glyph": "colon",
+        "advance": 180
+      },
+      {
+        "cp": 59,
+        "hex": "U+003B",
+        "char": ";",
+        "name": "SEMICOLON",
+        "glyph": "semicolon",
+        "advance": 190
+      },
+      {
+        "cp": 60,
+        "hex": "U+003C",
+        "char": "<",
+        "name": "LESS-THAN SIGN",
+        "glyph": "less",
+        "advance": 560
+      },
+      {
+        "cp": 61,
+        "hex": "U+003D",
+        "char": "=",
+        "name": "EQUALS SIGN",
+        "glyph": "equal",
+        "advance": 600
+      },
+      {
+        "cp": 62,
+        "hex": "U+003E",
+        "char": ">",
+        "name": "GREATER-THAN SIGN",
+        "glyph": "greater",
+        "advance": 560
+      },
+      {
+        "cp": 63,
+        "hex": "U+003F",
+        "char": "?",
+        "name": "QUESTION MARK",
+        "glyph": "question",
+        "advance": 600
+      },
+      {
+        "cp": 65,
+        "hex": "U+0041",
+        "char": "A",
+        "name": "LATIN CAPITAL LETTER A",
+        "glyph": "A",
+        "advance": 680
+      },
+      {
+        "cp": 66,
+        "hex": "U+0042",
+        "char": "B",
+        "name": "LATIN CAPITAL LETTER B",
+        "glyph": "B",
+        "advance": 610
+      },
+      {
+        "cp": 67,
+        "hex": "U+0043",
+        "char": "C",
+        "name": "LATIN CAPITAL LETTER C",
+        "glyph": "C",
+        "advance": 640
+      },
+      {
+        "cp": 68,
+        "hex": "U+0044",
+        "char": "D",
+        "name": "LATIN CAPITAL LETTER D",
+        "glyph": "D",
+        "advance": 680
+      },
+      {
+        "cp": 69,
+        "hex": "U+0045",
+        "char": "E",
+        "name": "LATIN CAPITAL LETTER E",
+        "glyph": "E",
+        "advance": 600
+      },
+      {
+        "cp": 70,
+        "hex": "U+0046",
+        "char": "F",
+        "name": "LATIN CAPITAL LETTER F",
+        "glyph": "F",
+        "advance": 580
+      },
+      {
+        "cp": 71,
+        "hex": "U+0047",
+        "char": "G",
+        "name": "LATIN CAPITAL LETTER G",
+        "glyph": "G",
+        "advance": 760
+      },
+      {
+        "cp": 72,
+        "hex": "U+0048",
+        "char": "H",
+        "name": "LATIN CAPITAL LETTER H",
+        "glyph": "H",
+        "advance": 680
+      },
+      {
+        "cp": 73,
+        "hex": "U+0049",
+        "char": "I",
+        "name": "LATIN CAPITAL LETTER I",
+        "glyph": "I",
+        "advance": 160
+      },
+      {
+        "cp": 74,
+        "hex": "U+004A",
+        "char": "J",
+        "name": "LATIN CAPITAL LETTER J",
+        "glyph": "J",
+        "advance": 460
+      },
+      {
+        "cp": 75,
+        "hex": "U+004B",
+        "char": "K",
+        "name": "LATIN CAPITAL LETTER K",
+        "glyph": "K",
+        "advance": 660
+      },
+      {
+        "cp": 76,
+        "hex": "U+004C",
+        "char": "L",
+        "name": "LATIN CAPITAL LETTER L",
+        "glyph": "L",
+        "advance": 580
+      },
+      {
+        "cp": 77,
+        "hex": "U+004D",
+        "char": "M",
+        "name": "LATIN CAPITAL LETTER M",
+        "glyph": "M",
+        "advance": 880
+      },
+      {
+        "cp": 78,
+        "hex": "U+004E",
+        "char": "N",
+        "name": "LATIN CAPITAL LETTER N",
+        "glyph": "N",
+        "advance": 740
+      },
+      {
+        "cp": 79,
+        "hex": "U+004F",
+        "char": "O",
+        "name": "LATIN CAPITAL LETTER O",
+        "glyph": "O",
+        "advance": 760
+      },
+      {
+        "cp": 80,
+        "hex": "U+0050",
+        "char": "P",
+        "name": "LATIN CAPITAL LETTER P",
+        "glyph": "P",
+        "advance": 520
+      },
+      {
+        "cp": 81,
+        "hex": "U+0051",
+        "char": "Q",
+        "name": "LATIN CAPITAL LETTER Q",
+        "glyph": "Q",
+        "advance": 760
+      },
+      {
+        "cp": 82,
+        "hex": "U+0052",
+        "char": "R",
+        "name": "LATIN CAPITAL LETTER R",
+        "glyph": "R",
+        "advance": 640
+      },
+      {
+        "cp": 83,
+        "hex": "U+0053",
+        "char": "S",
+        "name": "LATIN CAPITAL LETTER S",
+        "glyph": "S",
+        "advance": 620
+      },
+      {
+        "cp": 84,
+        "hex": "U+0054",
+        "char": "T",
+        "name": "LATIN CAPITAL LETTER T",
+        "glyph": "T",
+        "advance": 640
+      },
+      {
+        "cp": 85,
+        "hex": "U+0055",
+        "char": "U",
+        "name": "LATIN CAPITAL LETTER U",
+        "glyph": "U",
+        "advance": 700
+      },
+      {
+        "cp": 86,
+        "hex": "U+0056",
+        "char": "V",
+        "name": "LATIN CAPITAL LETTER V",
+        "glyph": "V",
+        "advance": 680
+      },
+      {
+        "cp": 87,
+        "hex": "U+0057",
+        "char": "W",
+        "name": "LATIN CAPITAL LETTER W",
+        "glyph": "W",
+        "advance": 980
+      },
+      {
+        "cp": 88,
+        "hex": "U+0058",
+        "char": "X",
+        "name": "LATIN CAPITAL LETTER X",
+        "glyph": "X",
+        "advance": 680
+      },
+      {
+        "cp": 89,
+        "hex": "U+0059",
+        "char": "Y",
+        "name": "LATIN CAPITAL LETTER Y",
+        "glyph": "Y",
+        "advance": 660
+      },
+      {
+        "cp": 90,
+        "hex": "U+005A",
+        "char": "Z",
+        "name": "LATIN CAPITAL LETTER Z",
+        "glyph": "Z",
+        "advance": 640
+      },
+      {
+        "cp": 91,
+        "hex": "U+005B",
+        "char": "[",
+        "name": "LEFT SQUARE BRACKET",
+        "glyph": "bracketleft",
+        "advance": 220
+      },
+      {
+        "cp": 92,
+        "hex": "U+005C",
+        "char": "\\",
+        "name": "REVERSE SOLIDUS",
+        "glyph": "backslash",
+        "advance": 560
+      },
+      {
+        "cp": 93,
+        "hex": "U+005D",
+        "char": "]",
+        "name": "RIGHT SQUARE BRACKET",
+        "glyph": "bracketright",
+        "advance": 220
+      },
+      {
+        "cp": 94,
+        "hex": "U+005E",
+        "char": "^",
+        "name": "CIRCUMFLEX ACCENT",
+        "glyph": "asciicircum",
+        "advance": 600
+      },
+      {
+        "cp": 95,
+        "hex": "U+005F",
+        "char": "_",
+        "name": "LOW LINE",
+        "glyph": "underscore",
+        "advance": 560
+      },
+      {
+        "cp": 97,
+        "hex": "U+0061",
+        "char": "a",
+        "name": "LATIN SMALL LETTER A",
+        "glyph": "a",
+        "advance": 560
+      },
+      {
+        "cp": 98,
+        "hex": "U+0062",
+        "char": "b",
+        "name": "LATIN SMALL LETTER B",
+        "glyph": "b",
+        "advance": 580
+      },
+      {
+        "cp": 99,
+        "hex": "U+0063",
+        "char": "c",
+        "name": "LATIN SMALL LETTER C",
+        "glyph": "c",
+        "advance": 500
+      },
+      {
+        "cp": 100,
+        "hex": "U+0064",
+        "char": "d",
+        "name": "LATIN SMALL LETTER D",
+        "glyph": "d",
+        "advance": 580
+      },
+      {
+        "cp": 101,
+        "hex": "U+0065",
+        "char": "e",
+        "name": "LATIN SMALL LETTER E",
+        "glyph": "e",
+        "advance": 560
+      },
+      {
+        "cp": 102,
+        "hex": "U+0066",
+        "char": "f",
+        "name": "LATIN SMALL LETTER F",
+        "glyph": "f",
+        "advance": 460
+      },
+      {
+        "cp": 103,
+        "hex": "U+0067",
+        "char": "g",
+        "name": "LATIN SMALL LETTER G",
+        "glyph": "g",
+        "advance": 560
+      },
+      {
+        "cp": 104,
+        "hex": "U+0068",
+        "char": "h",
+        "name": "LATIN SMALL LETTER H",
+        "glyph": "h",
+        "advance": 560
+      },
+      {
+        "cp": 105,
+        "hex": "U+0069",
+        "char": "i",
+        "name": "LATIN SMALL LETTER I",
+        "glyph": "i",
+        "advance": 160
+      },
+      {
+        "cp": 106,
+        "hex": "U+006A",
+        "char": "j",
+        "name": "LATIN SMALL LETTER J",
+        "glyph": "j",
+        "advance": 290
+      },
+      {
+        "cp": 107,
+        "hex": "U+006B",
+        "char": "k",
+        "name": "LATIN SMALL LETTER K",
+        "glyph": "k",
+        "advance": 540
+      },
+      {
+        "cp": 108,
+        "hex": "U+006C",
+        "char": "l",
+        "name": "LATIN SMALL LETTER L",
+        "glyph": "l",
+        "advance": 160
+      },
+      {
+        "cp": 109,
+        "hex": "U+006D",
+        "char": "m",
+        "name": "LATIN SMALL LETTER M",
+        "glyph": "m",
+        "advance": 700
+      },
+      {
+        "cp": 110,
+        "hex": "U+006E",
+        "char": "n",
+        "name": "LATIN SMALL LETTER N",
+        "glyph": "n",
+        "advance": 560
+      },
+      {
+        "cp": 111,
+        "hex": "U+006F",
+        "char": "o",
+        "name": "LATIN SMALL LETTER O",
+        "glyph": "o",
+        "advance": 580
+      },
+      {
+        "cp": 112,
+        "hex": "U+0070",
+        "char": "p",
+        "name": "LATIN SMALL LETTER P",
+        "glyph": "p",
+        "advance": 580
+      },
+      {
+        "cp": 113,
+        "hex": "U+0071",
+        "char": "q",
+        "name": "LATIN SMALL LETTER Q",
+        "glyph": "q",
+        "advance": 580
+      },
+      {
+        "cp": 114,
+        "hex": "U+0072",
+        "char": "r",
+        "name": "LATIN SMALL LETTER R",
+        "glyph": "r",
+        "advance": 360
+      },
+      {
+        "cp": 115,
+        "hex": "U+0073",
+        "char": "s",
+        "name": "LATIN SMALL LETTER S",
+        "glyph": "s",
+        "advance": 490
+      },
+      {
+        "cp": 116,
+        "hex": "U+0074",
+        "char": "t",
+        "name": "LATIN SMALL LETTER T",
+        "glyph": "t",
+        "advance": 350
+      },
+      {
+        "cp": 117,
+        "hex": "U+0075",
+        "char": "u",
+        "name": "LATIN SMALL LETTER U",
+        "glyph": "u",
+        "advance": 560
+      },
+      {
+        "cp": 118,
+        "hex": "U+0076",
+        "char": "v",
+        "name": "LATIN SMALL LETTER V",
+        "glyph": "v",
+        "advance": 520
+      },
+      {
+        "cp": 119,
+        "hex": "U+0077",
+        "char": "w",
+        "name": "LATIN SMALL LETTER W",
+        "glyph": "w",
+        "advance": 820
+      },
+      {
+        "cp": 120,
+        "hex": "U+0078",
+        "char": "x",
+        "name": "LATIN SMALL LETTER X",
+        "glyph": "x",
+        "advance": 520
+      },
+      {
+        "cp": 121,
+        "hex": "U+0079",
+        "char": "y",
+        "name": "LATIN SMALL LETTER Y",
+        "glyph": "y",
+        "advance": 540
+      },
+      {
+        "cp": 122,
+        "hex": "U+007A",
+        "char": "z",
+        "name": "LATIN SMALL LETTER Z",
+        "glyph": "z",
+        "advance": 520
+      },
+      {
+        "cp": 124,
+        "hex": "U+007C",
+        "char": "|",
+        "name": "VERTICAL LINE",
+        "glyph": "bar",
+        "advance": 200
+      },
+      {
+        "cp": 126,
+        "hex": "U+007E",
+        "char": "~",
+        "name": "TILDE",
+        "glyph": "asciitilde",
+        "advance": 600
+      },
+      {
+        "cp": 165,
+        "hex": "U+00A5",
+        "char": "¥",
+        "name": "YEN SIGN",
+        "glyph": "yen",
+        "advance": 600
+      },
+      {
+        "cp": 183,
+        "hex": "U+00B7",
+        "char": "·",
+        "name": "MIDDLE DOT",
+        "glyph": "periodcentered",
+        "advance": 220
+      },
+      {
+        "cp": 8211,
+        "hex": "U+2013",
+        "char": "–",
+        "name": "EN DASH",
+        "glyph": "endash",
+        "advance": 500
+      },
+      {
+        "cp": 8212,
+        "hex": "U+2014",
+        "char": "—",
+        "name": "EM DASH",
+        "glyph": "emdash",
+        "advance": 1000
+      },
+      {
+        "cp": 8216,
+        "hex": "U+2018",
+        "char": "‘",
+        "name": "LEFT SINGLE QUOTATION MARK",
+        "glyph": "quoteleft",
+        "advance": 180
+      },
+      {
+        "cp": 8217,
+        "hex": "U+2019",
+        "char": "’",
+        "name": "RIGHT SINGLE QUOTATION MARK",
+        "glyph": "quoteright",
+        "advance": 180
+      },
+      {
+        "cp": 8220,
+        "hex": "U+201C",
+        "char": "“",
+        "name": "LEFT DOUBLE QUOTATION MARK",
+        "glyph": "quotedblleft",
+        "advance": 250
+      },
+      {
+        "cp": 8221,
+        "hex": "U+201D",
+        "char": "”",
+        "name": "RIGHT DOUBLE QUOTATION MARK",
+        "glyph": "quotedblright",
+        "advance": 250
+      },
+      {
+        "cp": 8226,
+        "hex": "U+2022",
+        "char": "•",
+        "name": "BULLET",
+        "glyph": "bullet",
+        "advance": 260
+      },
+      {
+        "cp": 8230,
+        "hex": "U+2026",
+        "char": "…",
+        "name": "HORIZONTAL ELLIPSIS",
+        "glyph": "ellipsis",
+        "advance": 520
+      },
+      {
+        "cp": 31505,
+        "hex": "U+7B11",
+        "char": "笑",
+        "name": "CJK UNIFIED IDEOGRAPH-7B11",
+        "glyph": "uni7B11",
+        "advance": 640
+      },
+      {
+        "cp": 38754,
+        "hex": "U+9762",
+        "char": "面",
+        "name": "CJK UNIFIED IDEOGRAPH-9762",
+        "glyph": "uni9762",
+        "advance": 880
+      }
+    ],
+    "categories": {
+      "cjk": [
+        "笑",
+        "面"
+      ],
+      "upper": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "lower": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "digits": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "punct": [
+        " ",
+        "!",
+        "\"",
+        "#",
+        "%",
+        "'",
+        "(",
+        ")",
+        "*",
+        "+",
+        ",",
+        "-",
+        ".",
+        "/",
+        ":",
+        ";",
+        "<",
+        "=",
+        ">",
+        "?",
+        "[",
+        "\\",
+        "]",
+        "^",
+        "_",
+        "|",
+        "~",
+        "¥",
+        "·",
+        "–",
+        "—",
+        "‘",
+        "’",
+        "“",
+        "”",
+        "•",
+        "…"
+      ]
+    }
+  },
+  "xiaomian_color": {
+    "file": "XiaomianDisplay-Color.ttf",
+    "total": 101,
+    "counts": {
+      "cjk": 2,
+      "upper": 26,
+      "lower": 26,
+      "digits": 10,
+      "punct": 37
+    },
+    "items": [
+      {
+        "cp": 32,
+        "hex": "U+0020",
+        "char": " ",
+        "name": "SPACE",
+        "glyph": "space",
+        "advance": 260
+      },
+      {
+        "cp": 33,
+        "hex": "U+0021",
+        "char": "!",
+        "name": "EXCLAMATION MARK",
+        "glyph": "exclam",
+        "advance": 200
+      },
+      {
+        "cp": 34,
+        "hex": "U+0022",
+        "char": "\"",
+        "name": "QUOTATION MARK",
+        "glyph": "quotedbl",
+        "advance": 250
+      },
+      {
+        "cp": 35,
+        "hex": "U+0023",
+        "char": "#",
+        "name": "NUMBER SIGN",
+        "glyph": "numbersign",
+        "advance": 600
+      },
+      {
+        "cp": 37,
+        "hex": "U+0025",
+        "char": "%",
+        "name": "PERCENT SIGN",
+        "glyph": "percent",
+        "advance": 600
+      },
+      {
+        "cp": 39,
+        "hex": "U+0027",
+        "char": "'",
+        "name": "APOSTROPHE",
+        "glyph": "quotesingle",
+        "advance": 180
+      },
+      {
+        "cp": 40,
+        "hex": "U+0028",
+        "char": "(",
+        "name": "LEFT PARENTHESIS",
+        "glyph": "parenleft",
+        "advance": 280
+      },
+      {
+        "cp": 41,
+        "hex": "U+0029",
+        "char": ")",
+        "name": "RIGHT PARENTHESIS",
+        "glyph": "parenright",
+        "advance": 280
+      },
+      {
+        "cp": 42,
+        "hex": "U+002A",
+        "char": "*",
+        "name": "ASTERISK",
+        "glyph": "asterisk",
+        "advance": 600
+      },
+      {
+        "cp": 43,
+        "hex": "U+002B",
+        "char": "+",
+        "name": "PLUS SIGN",
+        "glyph": "plus",
+        "advance": 600
+      },
+      {
+        "cp": 44,
+        "hex": "U+002C",
+        "char": ",",
+        "name": "COMMA",
+        "glyph": "comma",
+        "advance": 190
+      },
+      {
+        "cp": 45,
+        "hex": "U+002D",
+        "char": "-",
+        "name": "HYPHEN-MINUS",
+        "glyph": "hyphen",
+        "advance": 360
+      },
+      {
+        "cp": 46,
+        "hex": "U+002E",
+        "char": ".",
+        "name": "FULL STOP",
+        "glyph": "period",
+        "advance": 180
+      },
+      {
+        "cp": 47,
+        "hex": "U+002F",
+        "char": "/",
+        "name": "SOLIDUS",
+        "glyph": "slash",
+        "advance": 560
+      },
+      {
+        "cp": 48,
+        "hex": "U+0030",
+        "char": "0",
+        "name": "DIGIT ZERO",
+        "glyph": "zero",
+        "advance": 600
+      },
+      {
+        "cp": 49,
+        "hex": "U+0031",
+        "char": "1",
+        "name": "DIGIT ONE",
+        "glyph": "one",
+        "advance": 600
+      },
+      {
+        "cp": 50,
+        "hex": "U+0032",
+        "char": "2",
+        "name": "DIGIT TWO",
+        "glyph": "two",
+        "advance": 600
+      },
+      {
+        "cp": 51,
+        "hex": "U+0033",
+        "char": "3",
+        "name": "DIGIT THREE",
+        "glyph": "three",
+        "advance": 600
+      },
+      {
+        "cp": 52,
+        "hex": "U+0034",
+        "char": "4",
+        "name": "DIGIT FOUR",
+        "glyph": "four",
+        "advance": 600
+      },
+      {
+        "cp": 53,
+        "hex": "U+0035",
+        "char": "5",
+        "name": "DIGIT FIVE",
+        "glyph": "five",
+        "advance": 600
+      },
+      {
+        "cp": 54,
+        "hex": "U+0036",
+        "char": "6",
+        "name": "DIGIT SIX",
+        "glyph": "six",
+        "advance": 600
+      },
+      {
+        "cp": 55,
+        "hex": "U+0037",
+        "char": "7",
+        "name": "DIGIT SEVEN",
+        "glyph": "seven",
+        "advance": 600
+      },
+      {
+        "cp": 56,
+        "hex": "U+0038",
+        "char": "8",
+        "name": "DIGIT EIGHT",
+        "glyph": "eight",
+        "advance": 600
+      },
+      {
+        "cp": 57,
+        "hex": "U+0039",
+        "char": "9",
+        "name": "DIGIT NINE",
+        "glyph": "nine",
+        "advance": 600
+      },
+      {
+        "cp": 58,
+        "hex": "U+003A",
+        "char": ":",
+        "name": "COLON",
+        "glyph": "colon",
+        "advance": 180
+      },
+      {
+        "cp": 59,
+        "hex": "U+003B",
+        "char": ";",
+        "name": "SEMICOLON",
+        "glyph": "semicolon",
+        "advance": 190
+      },
+      {
+        "cp": 60,
+        "hex": "U+003C",
+        "char": "<",
+        "name": "LESS-THAN SIGN",
+        "glyph": "less",
+        "advance": 560
+      },
+      {
+        "cp": 61,
+        "hex": "U+003D",
+        "char": "=",
+        "name": "EQUALS SIGN",
+        "glyph": "equal",
+        "advance": 600
+      },
+      {
+        "cp": 62,
+        "hex": "U+003E",
+        "char": ">",
+        "name": "GREATER-THAN SIGN",
+        "glyph": "greater",
+        "advance": 560
+      },
+      {
+        "cp": 63,
+        "hex": "U+003F",
+        "char": "?",
+        "name": "QUESTION MARK",
+        "glyph": "question",
+        "advance": 600
+      },
+      {
+        "cp": 65,
+        "hex": "U+0041",
+        "char": "A",
+        "name": "LATIN CAPITAL LETTER A",
+        "glyph": "A",
+        "advance": 680
+      },
+      {
+        "cp": 66,
+        "hex": "U+0042",
+        "char": "B",
+        "name": "LATIN CAPITAL LETTER B",
+        "glyph": "B",
+        "advance": 610
+      },
+      {
+        "cp": 67,
+        "hex": "U+0043",
+        "char": "C",
+        "name": "LATIN CAPITAL LETTER C",
+        "glyph": "C",
+        "advance": 640
+      },
+      {
+        "cp": 68,
+        "hex": "U+0044",
+        "char": "D",
+        "name": "LATIN CAPITAL LETTER D",
+        "glyph": "D",
+        "advance": 680
+      },
+      {
+        "cp": 69,
+        "hex": "U+0045",
+        "char": "E",
+        "name": "LATIN CAPITAL LETTER E",
+        "glyph": "E",
+        "advance": 600
+      },
+      {
+        "cp": 70,
+        "hex": "U+0046",
+        "char": "F",
+        "name": "LATIN CAPITAL LETTER F",
+        "glyph": "F",
+        "advance": 580
+      },
+      {
+        "cp": 71,
+        "hex": "U+0047",
+        "char": "G",
+        "name": "LATIN CAPITAL LETTER G",
+        "glyph": "G",
+        "advance": 760
+      },
+      {
+        "cp": 72,
+        "hex": "U+0048",
+        "char": "H",
+        "name": "LATIN CAPITAL LETTER H",
+        "glyph": "H",
+        "advance": 680
+      },
+      {
+        "cp": 73,
+        "hex": "U+0049",
+        "char": "I",
+        "name": "LATIN CAPITAL LETTER I",
+        "glyph": "I",
+        "advance": 160
+      },
+      {
+        "cp": 74,
+        "hex": "U+004A",
+        "char": "J",
+        "name": "LATIN CAPITAL LETTER J",
+        "glyph": "J",
+        "advance": 460
+      },
+      {
+        "cp": 75,
+        "hex": "U+004B",
+        "char": "K",
+        "name": "LATIN CAPITAL LETTER K",
+        "glyph": "K",
+        "advance": 660
+      },
+      {
+        "cp": 76,
+        "hex": "U+004C",
+        "char": "L",
+        "name": "LATIN CAPITAL LETTER L",
+        "glyph": "L",
+        "advance": 580
+      },
+      {
+        "cp": 77,
+        "hex": "U+004D",
+        "char": "M",
+        "name": "LATIN CAPITAL LETTER M",
+        "glyph": "M",
+        "advance": 880
+      },
+      {
+        "cp": 78,
+        "hex": "U+004E",
+        "char": "N",
+        "name": "LATIN CAPITAL LETTER N",
+        "glyph": "N",
+        "advance": 740
+      },
+      {
+        "cp": 79,
+        "hex": "U+004F",
+        "char": "O",
+        "name": "LATIN CAPITAL LETTER O",
+        "glyph": "O",
+        "advance": 760
+      },
+      {
+        "cp": 80,
+        "hex": "U+0050",
+        "char": "P",
+        "name": "LATIN CAPITAL LETTER P",
+        "glyph": "P",
+        "advance": 520
+      },
+      {
+        "cp": 81,
+        "hex": "U+0051",
+        "char": "Q",
+        "name": "LATIN CAPITAL LETTER Q",
+        "glyph": "Q",
+        "advance": 760
+      },
+      {
+        "cp": 82,
+        "hex": "U+0052",
+        "char": "R",
+        "name": "LATIN CAPITAL LETTER R",
+        "glyph": "R",
+        "advance": 640
+      },
+      {
+        "cp": 83,
+        "hex": "U+0053",
+        "char": "S",
+        "name": "LATIN CAPITAL LETTER S",
+        "glyph": "S",
+        "advance": 620
+      },
+      {
+        "cp": 84,
+        "hex": "U+0054",
+        "char": "T",
+        "name": "LATIN CAPITAL LETTER T",
+        "glyph": "T",
+        "advance": 640
+      },
+      {
+        "cp": 85,
+        "hex": "U+0055",
+        "char": "U",
+        "name": "LATIN CAPITAL LETTER U",
+        "glyph": "U",
+        "advance": 700
+      },
+      {
+        "cp": 86,
+        "hex": "U+0056",
+        "char": "V",
+        "name": "LATIN CAPITAL LETTER V",
+        "glyph": "V",
+        "advance": 680
+      },
+      {
+        "cp": 87,
+        "hex": "U+0057",
+        "char": "W",
+        "name": "LATIN CAPITAL LETTER W",
+        "glyph": "W",
+        "advance": 980
+      },
+      {
+        "cp": 88,
+        "hex": "U+0058",
+        "char": "X",
+        "name": "LATIN CAPITAL LETTER X",
+        "glyph": "X",
+        "advance": 680
+      },
+      {
+        "cp": 89,
+        "hex": "U+0059",
+        "char": "Y",
+        "name": "LATIN CAPITAL LETTER Y",
+        "glyph": "Y",
+        "advance": 660
+      },
+      {
+        "cp": 90,
+        "hex": "U+005A",
+        "char": "Z",
+        "name": "LATIN CAPITAL LETTER Z",
+        "glyph": "Z",
+        "advance": 640
+      },
+      {
+        "cp": 91,
+        "hex": "U+005B",
+        "char": "[",
+        "name": "LEFT SQUARE BRACKET",
+        "glyph": "bracketleft",
+        "advance": 220
+      },
+      {
+        "cp": 92,
+        "hex": "U+005C",
+        "char": "\\",
+        "name": "REVERSE SOLIDUS",
+        "glyph": "backslash",
+        "advance": 560
+      },
+      {
+        "cp": 93,
+        "hex": "U+005D",
+        "char": "]",
+        "name": "RIGHT SQUARE BRACKET",
+        "glyph": "bracketright",
+        "advance": 220
+      },
+      {
+        "cp": 94,
+        "hex": "U+005E",
+        "char": "^",
+        "name": "CIRCUMFLEX ACCENT",
+        "glyph": "asciicircum",
+        "advance": 600
+      },
+      {
+        "cp": 95,
+        "hex": "U+005F",
+        "char": "_",
+        "name": "LOW LINE",
+        "glyph": "underscore",
+        "advance": 560
+      },
+      {
+        "cp": 97,
+        "hex": "U+0061",
+        "char": "a",
+        "name": "LATIN SMALL LETTER A",
+        "glyph": "a",
+        "advance": 560
+      },
+      {
+        "cp": 98,
+        "hex": "U+0062",
+        "char": "b",
+        "name": "LATIN SMALL LETTER B",
+        "glyph": "b",
+        "advance": 580
+      },
+      {
+        "cp": 99,
+        "hex": "U+0063",
+        "char": "c",
+        "name": "LATIN SMALL LETTER C",
+        "glyph": "c",
+        "advance": 500
+      },
+      {
+        "cp": 100,
+        "hex": "U+0064",
+        "char": "d",
+        "name": "LATIN SMALL LETTER D",
+        "glyph": "d",
+        "advance": 580
+      },
+      {
+        "cp": 101,
+        "hex": "U+0065",
+        "char": "e",
+        "name": "LATIN SMALL LETTER E",
+        "glyph": "e",
+        "advance": 560
+      },
+      {
+        "cp": 102,
+        "hex": "U+0066",
+        "char": "f",
+        "name": "LATIN SMALL LETTER F",
+        "glyph": "f",
+        "advance": 460
+      },
+      {
+        "cp": 103,
+        "hex": "U+0067",
+        "char": "g",
+        "name": "LATIN SMALL LETTER G",
+        "glyph": "g",
+        "advance": 560
+      },
+      {
+        "cp": 104,
+        "hex": "U+0068",
+        "char": "h",
+        "name": "LATIN SMALL LETTER H",
+        "glyph": "h",
+        "advance": 560
+      },
+      {
+        "cp": 105,
+        "hex": "U+0069",
+        "char": "i",
+        "name": "LATIN SMALL LETTER I",
+        "glyph": "i",
+        "advance": 160
+      },
+      {
+        "cp": 106,
+        "hex": "U+006A",
+        "char": "j",
+        "name": "LATIN SMALL LETTER J",
+        "glyph": "j",
+        "advance": 290
+      },
+      {
+        "cp": 107,
+        "hex": "U+006B",
+        "char": "k",
+        "name": "LATIN SMALL LETTER K",
+        "glyph": "k",
+        "advance": 540
+      },
+      {
+        "cp": 108,
+        "hex": "U+006C",
+        "char": "l",
+        "name": "LATIN SMALL LETTER L",
+        "glyph": "l",
+        "advance": 160
+      },
+      {
+        "cp": 109,
+        "hex": "U+006D",
+        "char": "m",
+        "name": "LATIN SMALL LETTER M",
+        "glyph": "m",
+        "advance": 700
+      },
+      {
+        "cp": 110,
+        "hex": "U+006E",
+        "char": "n",
+        "name": "LATIN SMALL LETTER N",
+        "glyph": "n",
+        "advance": 560
+      },
+      {
+        "cp": 111,
+        "hex": "U+006F",
+        "char": "o",
+        "name": "LATIN SMALL LETTER O",
+        "glyph": "o",
+        "advance": 580
+      },
+      {
+        "cp": 112,
+        "hex": "U+0070",
+        "char": "p",
+        "name": "LATIN SMALL LETTER P",
+        "glyph": "p",
+        "advance": 580
+      },
+      {
+        "cp": 113,
+        "hex": "U+0071",
+        "char": "q",
+        "name": "LATIN SMALL LETTER Q",
+        "glyph": "q",
+        "advance": 580
+      },
+      {
+        "cp": 114,
+        "hex": "U+0072",
+        "char": "r",
+        "name": "LATIN SMALL LETTER R",
+        "glyph": "r",
+        "advance": 360
+      },
+      {
+        "cp": 115,
+        "hex": "U+0073",
+        "char": "s",
+        "name": "LATIN SMALL LETTER S",
+        "glyph": "s",
+        "advance": 490
+      },
+      {
+        "cp": 116,
+        "hex": "U+0074",
+        "char": "t",
+        "name": "LATIN SMALL LETTER T",
+        "glyph": "t",
+        "advance": 350
+      },
+      {
+        "cp": 117,
+        "hex": "U+0075",
+        "char": "u",
+        "name": "LATIN SMALL LETTER U",
+        "glyph": "u",
+        "advance": 560
+      },
+      {
+        "cp": 118,
+        "hex": "U+0076",
+        "char": "v",
+        "name": "LATIN SMALL LETTER V",
+        "glyph": "v",
+        "advance": 520
+      },
+      {
+        "cp": 119,
+        "hex": "U+0077",
+        "char": "w",
+        "name": "LATIN SMALL LETTER W",
+        "glyph": "w",
+        "advance": 820
+      },
+      {
+        "cp": 120,
+        "hex": "U+0078",
+        "char": "x",
+        "name": "LATIN SMALL LETTER X",
+        "glyph": "x",
+        "advance": 520
+      },
+      {
+        "cp": 121,
+        "hex": "U+0079",
+        "char": "y",
+        "name": "LATIN SMALL LETTER Y",
+        "glyph": "y",
+        "advance": 540
+      },
+      {
+        "cp": 122,
+        "hex": "U+007A",
+        "char": "z",
+        "name": "LATIN SMALL LETTER Z",
+        "glyph": "z",
+        "advance": 520
+      },
+      {
+        "cp": 124,
+        "hex": "U+007C",
+        "char": "|",
+        "name": "VERTICAL LINE",
+        "glyph": "bar",
+        "advance": 200
+      },
+      {
+        "cp": 126,
+        "hex": "U+007E",
+        "char": "~",
+        "name": "TILDE",
+        "glyph": "asciitilde",
+        "advance": 600
+      },
+      {
+        "cp": 165,
+        "hex": "U+00A5",
+        "char": "¥",
+        "name": "YEN SIGN",
+        "glyph": "yen",
+        "advance": 600
+      },
+      {
+        "cp": 183,
+        "hex": "U+00B7",
+        "char": "·",
+        "name": "MIDDLE DOT",
+        "glyph": "periodcentered",
+        "advance": 220
+      },
+      {
+        "cp": 8211,
+        "hex": "U+2013",
+        "char": "–",
+        "name": "EN DASH",
+        "glyph": "endash",
+        "advance": 500
+      },
+      {
+        "cp": 8212,
+        "hex": "U+2014",
+        "char": "—",
+        "name": "EM DASH",
+        "glyph": "emdash",
+        "advance": 1000
+      },
+      {
+        "cp": 8216,
+        "hex": "U+2018",
+        "char": "‘",
+        "name": "LEFT SINGLE QUOTATION MARK",
+        "glyph": "quoteleft",
+        "advance": 180
+      },
+      {
+        "cp": 8217,
+        "hex": "U+2019",
+        "char": "’",
+        "name": "RIGHT SINGLE QUOTATION MARK",
+        "glyph": "quoteright",
+        "advance": 180
+      },
+      {
+        "cp": 8220,
+        "hex": "U+201C",
+        "char": "“",
+        "name": "LEFT DOUBLE QUOTATION MARK",
+        "glyph": "quotedblleft",
+        "advance": 250
+      },
+      {
+        "cp": 8221,
+        "hex": "U+201D",
+        "char": "”",
+        "name": "RIGHT DOUBLE QUOTATION MARK",
+        "glyph": "quotedblright",
+        "advance": 250
+      },
+      {
+        "cp": 8226,
+        "hex": "U+2022",
+        "char": "•",
+        "name": "BULLET",
+        "glyph": "bullet",
+        "advance": 260
+      },
+      {
+        "cp": 8230,
+        "hex": "U+2026",
+        "char": "…",
+        "name": "HORIZONTAL ELLIPSIS",
+        "glyph": "ellipsis",
+        "advance": 520
+      },
+      {
+        "cp": 31505,
+        "hex": "U+7B11",
+        "char": "笑",
+        "name": "CJK UNIFIED IDEOGRAPH-7B11",
+        "glyph": "uni7B11",
+        "advance": 640
+      },
+      {
+        "cp": 38754,
+        "hex": "U+9762",
+        "char": "面",
+        "name": "CJK UNIFIED IDEOGRAPH-9762",
+        "glyph": "uni9762",
+        "advance": 880
+      }
+    ],
+    "categories": {
+      "cjk": [
+        "笑",
+        "面"
+      ],
+      "upper": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "lower": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "digits": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "punct": [
+        " ",
+        "!",
+        "\"",
+        "#",
+        "%",
+        "'",
+        "(",
+        ")",
+        "*",
+        "+",
+        ",",
+        "-",
+        ".",
+        "/",
+        ":",
+        ";",
+        "<",
+        "=",
+        ">",
+        "?",
+        "[",
+        "\\",
+        "]",
+        "^",
+        "_",
+        "|",
+        "~",
+        "¥",
+        "·",
+        "–",
+        "—",
+        "‘",
+        "’",
+        "“",
+        "”",
+        "•",
+        "…"
+      ]
+    }
+  },
+  "kele": {
+    "file": "KeleDisplay-Regular.ttf",
+    "total": 101,
+    "counts": {
+      "cjk": 2,
+      "upper": 26,
+      "lower": 26,
+      "digits": 10,
+      "punct": 37
+    },
+    "items": [
+      {
+        "cp": 32,
+        "hex": "U+0020",
+        "char": " ",
+        "name": "SPACE",
+        "glyph": "space",
+        "advance": 260
+      },
+      {
+        "cp": 33,
+        "hex": "U+0021",
+        "char": "!",
+        "name": "EXCLAMATION MARK",
+        "glyph": "exclam",
+        "advance": 200
+      },
+      {
+        "cp": 34,
+        "hex": "U+0022",
+        "char": "\"",
+        "name": "QUOTATION MARK",
+        "glyph": "quotedbl",
+        "advance": 250
+      },
+      {
+        "cp": 35,
+        "hex": "U+0023",
+        "char": "#",
+        "name": "NUMBER SIGN",
+        "glyph": "numbersign",
+        "advance": 600
+      },
+      {
+        "cp": 37,
+        "hex": "U+0025",
+        "char": "%",
+        "name": "PERCENT SIGN",
+        "glyph": "percent",
+        "advance": 600
+      },
+      {
+        "cp": 39,
+        "hex": "U+0027",
+        "char": "'",
+        "name": "APOSTROPHE",
+        "glyph": "quotesingle",
+        "advance": 180
+      },
+      {
+        "cp": 40,
+        "hex": "U+0028",
+        "char": "(",
+        "name": "LEFT PARENTHESIS",
+        "glyph": "parenleft",
+        "advance": 280
+      },
+      {
+        "cp": 41,
+        "hex": "U+0029",
+        "char": ")",
+        "name": "RIGHT PARENTHESIS",
+        "glyph": "parenright",
+        "advance": 280
+      },
+      {
+        "cp": 42,
+        "hex": "U+002A",
+        "char": "*",
+        "name": "ASTERISK",
+        "glyph": "asterisk",
+        "advance": 600
+      },
+      {
+        "cp": 43,
+        "hex": "U+002B",
+        "char": "+",
+        "name": "PLUS SIGN",
+        "glyph": "plus",
+        "advance": 600
+      },
+      {
+        "cp": 44,
+        "hex": "U+002C",
+        "char": ",",
+        "name": "COMMA",
+        "glyph": "comma",
+        "advance": 190
+      },
+      {
+        "cp": 45,
+        "hex": "U+002D",
+        "char": "-",
+        "name": "HYPHEN-MINUS",
+        "glyph": "hyphen",
+        "advance": 360
+      },
+      {
+        "cp": 46,
+        "hex": "U+002E",
+        "char": ".",
+        "name": "FULL STOP",
+        "glyph": "period",
+        "advance": 180
+      },
+      {
+        "cp": 47,
+        "hex": "U+002F",
+        "char": "/",
+        "name": "SOLIDUS",
+        "glyph": "slash",
+        "advance": 560
+      },
+      {
+        "cp": 48,
+        "hex": "U+0030",
+        "char": "0",
+        "name": "DIGIT ZERO",
+        "glyph": "zero",
+        "advance": 600
+      },
+      {
+        "cp": 49,
+        "hex": "U+0031",
+        "char": "1",
+        "name": "DIGIT ONE",
+        "glyph": "one",
+        "advance": 600
+      },
+      {
+        "cp": 50,
+        "hex": "U+0032",
+        "char": "2",
+        "name": "DIGIT TWO",
+        "glyph": "two",
+        "advance": 600
+      },
+      {
+        "cp": 51,
+        "hex": "U+0033",
+        "char": "3",
+        "name": "DIGIT THREE",
+        "glyph": "three",
+        "advance": 600
+      },
+      {
+        "cp": 52,
+        "hex": "U+0034",
+        "char": "4",
+        "name": "DIGIT FOUR",
+        "glyph": "four",
+        "advance": 600
+      },
+      {
+        "cp": 53,
+        "hex": "U+0035",
+        "char": "5",
+        "name": "DIGIT FIVE",
+        "glyph": "five",
+        "advance": 600
+      },
+      {
+        "cp": 54,
+        "hex": "U+0036",
+        "char": "6",
+        "name": "DIGIT SIX",
+        "glyph": "six",
+        "advance": 600
+      },
+      {
+        "cp": 55,
+        "hex": "U+0037",
+        "char": "7",
+        "name": "DIGIT SEVEN",
+        "glyph": "seven",
+        "advance": 600
+      },
+      {
+        "cp": 56,
+        "hex": "U+0038",
+        "char": "8",
+        "name": "DIGIT EIGHT",
+        "glyph": "eight",
+        "advance": 600
+      },
+      {
+        "cp": 57,
+        "hex": "U+0039",
+        "char": "9",
+        "name": "DIGIT NINE",
+        "glyph": "nine",
+        "advance": 600
+      },
+      {
+        "cp": 58,
+        "hex": "U+003A",
+        "char": ":",
+        "name": "COLON",
+        "glyph": "colon",
+        "advance": 180
+      },
+      {
+        "cp": 59,
+        "hex": "U+003B",
+        "char": ";",
+        "name": "SEMICOLON",
+        "glyph": "semicolon",
+        "advance": 190
+      },
+      {
+        "cp": 60,
+        "hex": "U+003C",
+        "char": "<",
+        "name": "LESS-THAN SIGN",
+        "glyph": "less",
+        "advance": 560
+      },
+      {
+        "cp": 61,
+        "hex": "U+003D",
+        "char": "=",
+        "name": "EQUALS SIGN",
+        "glyph": "equal",
+        "advance": 600
+      },
+      {
+        "cp": 62,
+        "hex": "U+003E",
+        "char": ">",
+        "name": "GREATER-THAN SIGN",
+        "glyph": "greater",
+        "advance": 560
+      },
+      {
+        "cp": 63,
+        "hex": "U+003F",
+        "char": "?",
+        "name": "QUESTION MARK",
+        "glyph": "question",
+        "advance": 600
+      },
+      {
+        "cp": 65,
+        "hex": "U+0041",
+        "char": "A",
+        "name": "LATIN CAPITAL LETTER A",
+        "glyph": "A",
+        "advance": 680
+      },
+      {
+        "cp": 66,
+        "hex": "U+0042",
+        "char": "B",
+        "name": "LATIN CAPITAL LETTER B",
+        "glyph": "B",
+        "advance": 610
+      },
+      {
+        "cp": 67,
+        "hex": "U+0043",
+        "char": "C",
+        "name": "LATIN CAPITAL LETTER C",
+        "glyph": "C",
+        "advance": 640
+      },
+      {
+        "cp": 68,
+        "hex": "U+0044",
+        "char": "D",
+        "name": "LATIN CAPITAL LETTER D",
+        "glyph": "D",
+        "advance": 680
+      },
+      {
+        "cp": 69,
+        "hex": "U+0045",
+        "char": "E",
+        "name": "LATIN CAPITAL LETTER E",
+        "glyph": "E",
+        "advance": 600
+      },
+      {
+        "cp": 70,
+        "hex": "U+0046",
+        "char": "F",
+        "name": "LATIN CAPITAL LETTER F",
+        "glyph": "F",
+        "advance": 580
+      },
+      {
+        "cp": 71,
+        "hex": "U+0047",
+        "char": "G",
+        "name": "LATIN CAPITAL LETTER G",
+        "glyph": "G",
+        "advance": 760
+      },
+      {
+        "cp": 72,
+        "hex": "U+0048",
+        "char": "H",
+        "name": "LATIN CAPITAL LETTER H",
+        "glyph": "H",
+        "advance": 680
+      },
+      {
+        "cp": 73,
+        "hex": "U+0049",
+        "char": "I",
+        "name": "LATIN CAPITAL LETTER I",
+        "glyph": "I",
+        "advance": 160
+      },
+      {
+        "cp": 74,
+        "hex": "U+004A",
+        "char": "J",
+        "name": "LATIN CAPITAL LETTER J",
+        "glyph": "J",
+        "advance": 460
+      },
+      {
+        "cp": 75,
+        "hex": "U+004B",
+        "char": "K",
+        "name": "LATIN CAPITAL LETTER K",
+        "glyph": "K",
+        "advance": 660
+      },
+      {
+        "cp": 76,
+        "hex": "U+004C",
+        "char": "L",
+        "name": "LATIN CAPITAL LETTER L",
+        "glyph": "L",
+        "advance": 580
+      },
+      {
+        "cp": 77,
+        "hex": "U+004D",
+        "char": "M",
+        "name": "LATIN CAPITAL LETTER M",
+        "glyph": "M",
+        "advance": 880
+      },
+      {
+        "cp": 78,
+        "hex": "U+004E",
+        "char": "N",
+        "name": "LATIN CAPITAL LETTER N",
+        "glyph": "N",
+        "advance": 740
+      },
+      {
+        "cp": 79,
+        "hex": "U+004F",
+        "char": "O",
+        "name": "LATIN CAPITAL LETTER O",
+        "glyph": "O",
+        "advance": 760
+      },
+      {
+        "cp": 80,
+        "hex": "U+0050",
+        "char": "P",
+        "name": "LATIN CAPITAL LETTER P",
+        "glyph": "P",
+        "advance": 520
+      },
+      {
+        "cp": 81,
+        "hex": "U+0051",
+        "char": "Q",
+        "name": "LATIN CAPITAL LETTER Q",
+        "glyph": "Q",
+        "advance": 760
+      },
+      {
+        "cp": 82,
+        "hex": "U+0052",
+        "char": "R",
+        "name": "LATIN CAPITAL LETTER R",
+        "glyph": "R",
+        "advance": 640
+      },
+      {
+        "cp": 83,
+        "hex": "U+0053",
+        "char": "S",
+        "name": "LATIN CAPITAL LETTER S",
+        "glyph": "S",
+        "advance": 620
+      },
+      {
+        "cp": 84,
+        "hex": "U+0054",
+        "char": "T",
+        "name": "LATIN CAPITAL LETTER T",
+        "glyph": "T",
+        "advance": 640
+      },
+      {
+        "cp": 85,
+        "hex": "U+0055",
+        "char": "U",
+        "name": "LATIN CAPITAL LETTER U",
+        "glyph": "U",
+        "advance": 700
+      },
+      {
+        "cp": 86,
+        "hex": "U+0056",
+        "char": "V",
+        "name": "LATIN CAPITAL LETTER V",
+        "glyph": "V",
+        "advance": 680
+      },
+      {
+        "cp": 87,
+        "hex": "U+0057",
+        "char": "W",
+        "name": "LATIN CAPITAL LETTER W",
+        "glyph": "W",
+        "advance": 980
+      },
+      {
+        "cp": 88,
+        "hex": "U+0058",
+        "char": "X",
+        "name": "LATIN CAPITAL LETTER X",
+        "glyph": "X",
+        "advance": 680
+      },
+      {
+        "cp": 89,
+        "hex": "U+0059",
+        "char": "Y",
+        "name": "LATIN CAPITAL LETTER Y",
+        "glyph": "Y",
+        "advance": 660
+      },
+      {
+        "cp": 90,
+        "hex": "U+005A",
+        "char": "Z",
+        "name": "LATIN CAPITAL LETTER Z",
+        "glyph": "Z",
+        "advance": 640
+      },
+      {
+        "cp": 91,
+        "hex": "U+005B",
+        "char": "[",
+        "name": "LEFT SQUARE BRACKET",
+        "glyph": "bracketleft",
+        "advance": 220
+      },
+      {
+        "cp": 92,
+        "hex": "U+005C",
+        "char": "\\",
+        "name": "REVERSE SOLIDUS",
+        "glyph": "backslash",
+        "advance": 560
+      },
+      {
+        "cp": 93,
+        "hex": "U+005D",
+        "char": "]",
+        "name": "RIGHT SQUARE BRACKET",
+        "glyph": "bracketright",
+        "advance": 220
+      },
+      {
+        "cp": 94,
+        "hex": "U+005E",
+        "char": "^",
+        "name": "CIRCUMFLEX ACCENT",
+        "glyph": "asciicircum",
+        "advance": 600
+      },
+      {
+        "cp": 95,
+        "hex": "U+005F",
+        "char": "_",
+        "name": "LOW LINE",
+        "glyph": "underscore",
+        "advance": 560
+      },
+      {
+        "cp": 97,
+        "hex": "U+0061",
+        "char": "a",
+        "name": "LATIN SMALL LETTER A",
+        "glyph": "a",
+        "advance": 560
+      },
+      {
+        "cp": 98,
+        "hex": "U+0062",
+        "char": "b",
+        "name": "LATIN SMALL LETTER B",
+        "glyph": "b",
+        "advance": 580
+      },
+      {
+        "cp": 99,
+        "hex": "U+0063",
+        "char": "c",
+        "name": "LATIN SMALL LETTER C",
+        "glyph": "c",
+        "advance": 500
+      },
+      {
+        "cp": 100,
+        "hex": "U+0064",
+        "char": "d",
+        "name": "LATIN SMALL LETTER D",
+        "glyph": "d",
+        "advance": 580
+      },
+      {
+        "cp": 101,
+        "hex": "U+0065",
+        "char": "e",
+        "name": "LATIN SMALL LETTER E",
+        "glyph": "e",
+        "advance": 560
+      },
+      {
+        "cp": 102,
+        "hex": "U+0066",
+        "char": "f",
+        "name": "LATIN SMALL LETTER F",
+        "glyph": "f",
+        "advance": 460
+      },
+      {
+        "cp": 103,
+        "hex": "U+0067",
+        "char": "g",
+        "name": "LATIN SMALL LETTER G",
+        "glyph": "g",
+        "advance": 560
+      },
+      {
+        "cp": 104,
+        "hex": "U+0068",
+        "char": "h",
+        "name": "LATIN SMALL LETTER H",
+        "glyph": "h",
+        "advance": 560
+      },
+      {
+        "cp": 105,
+        "hex": "U+0069",
+        "char": "i",
+        "name": "LATIN SMALL LETTER I",
+        "glyph": "i",
+        "advance": 160
+      },
+      {
+        "cp": 106,
+        "hex": "U+006A",
+        "char": "j",
+        "name": "LATIN SMALL LETTER J",
+        "glyph": "j",
+        "advance": 290
+      },
+      {
+        "cp": 107,
+        "hex": "U+006B",
+        "char": "k",
+        "name": "LATIN SMALL LETTER K",
+        "glyph": "k",
+        "advance": 540
+      },
+      {
+        "cp": 108,
+        "hex": "U+006C",
+        "char": "l",
+        "name": "LATIN SMALL LETTER L",
+        "glyph": "l",
+        "advance": 160
+      },
+      {
+        "cp": 109,
+        "hex": "U+006D",
+        "char": "m",
+        "name": "LATIN SMALL LETTER M",
+        "glyph": "m",
+        "advance": 700
+      },
+      {
+        "cp": 110,
+        "hex": "U+006E",
+        "char": "n",
+        "name": "LATIN SMALL LETTER N",
+        "glyph": "n",
+        "advance": 560
+      },
+      {
+        "cp": 111,
+        "hex": "U+006F",
+        "char": "o",
+        "name": "LATIN SMALL LETTER O",
+        "glyph": "o",
+        "advance": 580
+      },
+      {
+        "cp": 112,
+        "hex": "U+0070",
+        "char": "p",
+        "name": "LATIN SMALL LETTER P",
+        "glyph": "p",
+        "advance": 580
+      },
+      {
+        "cp": 113,
+        "hex": "U+0071",
+        "char": "q",
+        "name": "LATIN SMALL LETTER Q",
+        "glyph": "q",
+        "advance": 580
+      },
+      {
+        "cp": 114,
+        "hex": "U+0072",
+        "char": "r",
+        "name": "LATIN SMALL LETTER R",
+        "glyph": "r",
+        "advance": 360
+      },
+      {
+        "cp": 115,
+        "hex": "U+0073",
+        "char": "s",
+        "name": "LATIN SMALL LETTER S",
+        "glyph": "s",
+        "advance": 490
+      },
+      {
+        "cp": 116,
+        "hex": "U+0074",
+        "char": "t",
+        "name": "LATIN SMALL LETTER T",
+        "glyph": "t",
+        "advance": 350
+      },
+      {
+        "cp": 117,
+        "hex": "U+0075",
+        "char": "u",
+        "name": "LATIN SMALL LETTER U",
+        "glyph": "u",
+        "advance": 560
+      },
+      {
+        "cp": 118,
+        "hex": "U+0076",
+        "char": "v",
+        "name": "LATIN SMALL LETTER V",
+        "glyph": "v",
+        "advance": 520
+      },
+      {
+        "cp": 119,
+        "hex": "U+0077",
+        "char": "w",
+        "name": "LATIN SMALL LETTER W",
+        "glyph": "w",
+        "advance": 820
+      },
+      {
+        "cp": 120,
+        "hex": "U+0078",
+        "char": "x",
+        "name": "LATIN SMALL LETTER X",
+        "glyph": "x",
+        "advance": 520
+      },
+      {
+        "cp": 121,
+        "hex": "U+0079",
+        "char": "y",
+        "name": "LATIN SMALL LETTER Y",
+        "glyph": "y",
+        "advance": 540
+      },
+      {
+        "cp": 122,
+        "hex": "U+007A",
+        "char": "z",
+        "name": "LATIN SMALL LETTER Z",
+        "glyph": "z",
+        "advance": 520
+      },
+      {
+        "cp": 124,
+        "hex": "U+007C",
+        "char": "|",
+        "name": "VERTICAL LINE",
+        "glyph": "bar",
+        "advance": 200
+      },
+      {
+        "cp": 126,
+        "hex": "U+007E",
+        "char": "~",
+        "name": "TILDE",
+        "glyph": "asciitilde",
+        "advance": 600
+      },
+      {
+        "cp": 165,
+        "hex": "U+00A5",
+        "char": "¥",
+        "name": "YEN SIGN",
+        "glyph": "yen",
+        "advance": 600
+      },
+      {
+        "cp": 183,
+        "hex": "U+00B7",
+        "char": "·",
+        "name": "MIDDLE DOT",
+        "glyph": "periodcentered",
+        "advance": 220
+      },
+      {
+        "cp": 8211,
+        "hex": "U+2013",
+        "char": "–",
+        "name": "EN DASH",
+        "glyph": "endash",
+        "advance": 500
+      },
+      {
+        "cp": 8212,
+        "hex": "U+2014",
+        "char": "—",
+        "name": "EM DASH",
+        "glyph": "emdash",
+        "advance": 1000
+      },
+      {
+        "cp": 8216,
+        "hex": "U+2018",
+        "char": "‘",
+        "name": "LEFT SINGLE QUOTATION MARK",
+        "glyph": "quoteleft",
+        "advance": 180
+      },
+      {
+        "cp": 8217,
+        "hex": "U+2019",
+        "char": "’",
+        "name": "RIGHT SINGLE QUOTATION MARK",
+        "glyph": "quoteright",
+        "advance": 180
+      },
+      {
+        "cp": 8220,
+        "hex": "U+201C",
+        "char": "“",
+        "name": "LEFT DOUBLE QUOTATION MARK",
+        "glyph": "quotedblleft",
+        "advance": 250
+      },
+      {
+        "cp": 8221,
+        "hex": "U+201D",
+        "char": "”",
+        "name": "RIGHT DOUBLE QUOTATION MARK",
+        "glyph": "quotedblright",
+        "advance": 250
+      },
+      {
+        "cp": 8226,
+        "hex": "U+2022",
+        "char": "•",
+        "name": "BULLET",
+        "glyph": "bullet",
+        "advance": 260
+      },
+      {
+        "cp": 8230,
+        "hex": "U+2026",
+        "char": "…",
+        "name": "HORIZONTAL ELLIPSIS",
+        "glyph": "ellipsis",
+        "advance": 520
+      },
+      {
+        "cp": 20048,
+        "hex": "U+4E50",
+        "char": "乐",
+        "name": "CJK UNIFIED IDEOGRAPH-4E50",
+        "glyph": "uni4E50",
+        "advance": 780
+      },
+      {
+        "cp": 21487,
+        "hex": "U+53EF",
+        "char": "可",
+        "name": "CJK UNIFIED IDEOGRAPH-53EF",
+        "glyph": "uni53EF",
+        "advance": 900
+      }
+    ],
+    "categories": {
+      "cjk": [
+        "乐",
+        "可"
+      ],
+      "upper": [
+        "A",
+        "B",
+        "C",
+        "D",
+        "E",
+        "F",
+        "G",
+        "H",
+        "I",
+        "J",
+        "K",
+        "L",
+        "M",
+        "N",
+        "O",
+        "P",
+        "Q",
+        "R",
+        "S",
+        "T",
+        "U",
+        "V",
+        "W",
+        "X",
+        "Y",
+        "Z"
+      ],
+      "lower": [
+        "a",
+        "b",
+        "c",
+        "d",
+        "e",
+        "f",
+        "g",
+        "h",
+        "i",
+        "j",
+        "k",
+        "l",
+        "m",
+        "n",
+        "o",
+        "p",
+        "q",
+        "r",
+        "s",
+        "t",
+        "u",
+        "v",
+        "w",
+        "x",
+        "y",
+        "z"
+      ],
+      "digits": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "punct": [
+        " ",
+        "!",
+        "\"",
+        "#",
+        "%",
+        "'",
+        "(",
+        ")",
+        "*",
+        "+",
+        ",",
+        "-",
+        ".",
+        "/",
+        ":",
+        ";",
+        "<",
+        "=",
+        ">",
+        "?",
+        "[",
+        "\\",
+        "]",
+        "^",
+        "_",
+        "|",
+        "~",
+        "¥",
+        "·",
+        "–",
+        "—",
+        "‘",
+        "’",
+        "“",
+        "”",
+        "•",
+        "…"
+      ]
+    }
+  }
+}

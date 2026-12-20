@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0e1013">
+<meta name="color-scheme" content="dark">
+<title>陪伴控制台</title>
+<style>
+:root{
+  --bg:#0e1013; --bg-deep:#0b0d10; --panel:#14171c; --panel-2:#1a1e24;
+  --line:#23282f; --line-2:#2e353d;
+  --text:#e8ebef; --muted:#8b95a1;
+  --accent:#95ec69; --accent-ink:#0c130d; --accent-dim:rgba(149,236,105,.12);
+  --danger:#ff7b72; --warn:#f0b429; --radius:16px;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{height:100%}
+body{
+  margin:0;background:var(--bg);color:var(--text);overscroll-behavior:none;
+  font:15px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif;
+  background-image:radial-gradient(900px 500px at 100% -10%,rgba(149,236,105,.06),transparent 60%);
+}
+#app{display:flex;min-height:100dvh;max-width:1340px;margin:0 auto}
+#side{width:224px;flex:none;background:var(--bg-deep);border-right:1px solid var(--line);padding:18px 12px;position:sticky;top:0;height:100dvh;display:flex;flex-direction:column}
+.brand{display:flex;gap:10px;align-items:center;padding:0 8px 18px}
+.logo{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:linear-gradient(135deg,#95ec69,#4bc47a);color:#0c1a10;font-weight:800;font-size:18px;box-shadow:0 2px 12px rgba(149,236,105,.25)}
+.brand b{display:block;font-size:14.5px;line-height:1.3}
+.brand span{font-size:10px;color:var(--muted);letter-spacing:.8px}
+.group{font-size:10px;letter-spacing:1.4px;color:#5d6875;margin:14px 10px 6px}
+nav a{display:flex;align-items:center;gap:9px;padding:9px 11px;border-radius:10px;color:#aeb8c4;text-decoration:none;font-size:13.5px;margin-bottom:2px;transition:.15s}
+nav a:hover{background:#151a20;color:var(--text)}
+nav a.on{background:var(--accent-dim);color:var(--accent);font-weight:600}
+nav a.on::before{content:"";width:3px;height:14px;border-radius:2px;background:var(--accent);margin-left:-6px}
+.side-foot{margin-top:auto;padding:10px;font-size:11px;color:#5d6875;line-height:1.7;border-top:1px solid var(--line)}
+#main{flex:1;min-width:0;padding:26px 28px 48px}
+.top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:20px}
+h1{margin:0;font-size:22px;font-weight:700;letter-spacing:.3px}
+.sub{color:var(--muted);font-size:12px;margin-top:4px}
+.pill{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:11.5px;color:var(--muted)}
+.pill .dot{width:7px;height:7px;border-radius:50%;background:#5d6875}
+.pill.live .dot{background:var(--accent);box-shadow:0 0 8px rgba(149,236,105,.7)}
+.pill.live{color:var(--accent);border-color:rgba(149,236,105,.3)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:13px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px 20px;transition:border-color .15s}
+.card:hover{border-color:var(--line-2)}
+.card h3{margin:0 0 14px;font-size:12.5px;font-weight:600;color:#c8d2dd;display:flex;justify-content:space-between;align-items:center;letter-spacing:.4px}
+.card h3 em{font-style:normal;font-weight:400;font-size:11px;color:#66717e}
+.s3{grid-column:span 3}.s4{grid-column:span 4}.s6{grid-column:span 6}.s8{grid-column:span 8}.s12{grid-column:span 12}
+.kpi .num{font-size:30px;font-weight:700;line-height:1.1;color:#f2f6fa;letter-spacing:-.5px}
+.kpi .num small{font-size:15px;color:#66717e;font-weight:500}
+.kpi .cap{font-size:11.5px;color:var(--muted);margin-top:4px}
+.kpi .delta{font-size:11px;margin-top:6px}
+.kpi .delta.up{color:var(--accent)}.kpi .delta.down{color:var(--danger)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.045);font-size:13px}
+.row:last-child{border-bottom:0}
+.row .k{color:#9aa5b1}.row .v{font-weight:600;text-align:right}
+.tag{display:inline-block;padding:2px 9px;border-radius:8px;font-size:11px;background:#1f262e;color:#9aa5b1}
+.tag.ok{background:rgba(149,236,105,.12);color:var(--accent)}
+.tag.warn{background:rgba(240,180,41,.12);color:var(--warn)}
+.tag.bad{background:rgba(255,123,114,.12);color:var(--danger)}
+.bar{height:7px;border-radius:7px;background:#222830;overflow:hidden;margin-top:8px}
+.bar i{display:block;height:100%;border-radius:7px;background:linear-gradient(90deg,#4bc47a,#95ec69)}
+.muted{color:var(--muted);font-size:12px;line-height:1.75}
+.empty{padding:24px;text-align:center;color:#66717e;font-size:12.5px;border:1px dashed var(--line);border-radius:12px}
+.btn{display:inline-flex;align-items:center;gap:7px;margin:10px 8px 0 0;padding:9px 16px;border-radius:11px;border:0;cursor:pointer;background:var(--accent);color:var(--accent-ink);font-size:13px;font-weight:700;font-family:inherit;transition:.15s}
+.btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.98)}
+.btn.ghost{background:#1d232a;color:#c8d2dd;border:1px solid var(--line);font-weight:500}
+.btn.sm{padding:6px 12px;font-size:12px;margin:0}
+.btn[disabled]{opacity:.5;cursor:not-allowed}
+label{display:block;font-size:11.5px;color:#8b95a1;margin:13px 0 5px;letter-spacing:.2px}
+input,select{width:100%;padding:10px 12px;border-radius:11px;border:1px solid var(--line-2);background:#12161b;color:var(--text);font:inherit;font-size:13.5px;outline:none;transition:.15s}
+input:focus,select:focus{border-color:rgba(149,236,105,.55);box-shadow:0 0 0 3px rgba(149,236,105,.08)}
+.row2{display:flex;gap:12px}.row2>*{flex:1}
+.switch{display:flex;align-items:center;gap:10px;margin-top:12px;cursor:pointer}
+.switch input{width:0;height:0;opacity:0;position:absolute}
+.sw{width:44px;height:26px;border-radius:999px;background:#2a3138;position:relative;cursor:pointer;transition:.18s;flex:none}
+.sw::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#8b95a1;transition:.18s}
+.switch input:checked + .sw{background:rgba(149,236,105,.25)}
+.switch input:checked + .sw::after{transform:translateX(18px);background:var(--accent)}
+.msg{background:#12161b;border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px;line-height:1.65;margin-bottom:8px}
+.msg .meta{display:flex;justify-content:space-between;font-size:11px;color:#66717e;margin-bottom:5px}
+.chart{width:100%}
+.chart text{fill:#66717e;font-size:10px;font-family:inherit}
+.chart .bar-rect{fill:rgba(149,236,105,.35);transition:.15s}
+.chart .bar-rect:hover{fill:rgba(149,236,105,.6)}
+.chart .bar-rect.today{fill:var(--accent)}
+.chart .gridline{stroke:#222830;stroke-width:1}
+.mem-item{background:#12161b;border:1px solid var(--line);border-radius:12px;padding:12px 14px;margin-bottom:9px;transition:.15s}
+.mem-item:hover{border-color:var(--line-2)}
+.mem-item .txt{font-size:13.5px;line-height:1.55;margin-bottom:9px}
+.mem-item .strength{display:flex;align-items:center;gap:9px}
+.mem-item .strength .bar{flex:1;margin-top:0}
+.mem-item .foot{display:flex;justify-content:space-between;font-size:11px;color:#66717e;margin-top:7px}
+.filterbar{display:flex;gap:8px;margin-bottom:14px;flex-wrap:wrap}
+.filterbar .chip{padding:6px 13px;border-radius:999px;border:1px solid var(--line);font-size:12px;color:#9aa5b1;cursor:pointer;transition:.15s}
+.filterbar .chip.on{background:var(--accent-dim);color:var(--accent);border-color:rgba(149,236,105,.3)}
+.list{max-height:560px;overflow:auto;padding-right:4px}
+.list::-webkit-scrollbar{width:6px}.list::-webkit-scrollbar-thumb{background:#2a3138;border-radius:3px}
+#toast{position:fixed;left:50%;bottom:26px;transform:translateX(-50%) translateY(8px);background:#1d232a;border:1px solid var(--line-2);color:var(--text);padding:10px 18px;border-radius:12px;font-size:12.5px;opacity:0;transition:.2s;pointer-events:none;z-index:99}
+#toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+#toast.err{border-color:#4a2828;color:#ff9b93}
+@media(max-width:900px){
+  #app{flex-direction:column}
+  #side{width:100%;height:auto;position:static;flex-direction:row;overflow-x:auto;padding:10px;gap:4px}
+  .brand{padding:0 10px 0 4px}.group,.side-foot{display:none}
+  nav{display:flex;gap:2px}nav a{white-space:nowrap;padding:8px 10px;font-size:12.5px}
+  #main{padding:16px}
+  .s3,.s4,.s6,.s8{grid-column:span 6}
+}
+</style>
+</head>
+<body>
+<div id="app">
+  <aside id="side">
+    <div class="brand"><div class="logo">杉</div><div><b>陪伴控制台</b><span>CONSOLE 1.0</span></div></div>
+    <div class="group">应用</div>
+    <nav>
+      <a href="#" data-view="chat">聊天</a>
+      <a href="#" data-view="companionTab">陪伴</a>
+    </nav>
+    <div class="group">核心</div>
+    <nav>
+      <a href="#" data-view="overview" class="on">概览</a>
+      <a href="#" data-view="companion">陪伴状态</a>
+      <a href="#" data-view="memory">记忆库</a>
+      <a href="#" data-view="journal">日记签到</a>
+    </nav>
+    <div class="group">系统</div>
+    <nav>
+      <a href="#" data-view="persona">角色</a>
+      <a href="#" data-view="budget">预算安全</a>
+      <a href="#" data-view="logs">运行日志</a>
+    </nav>
+    <div class="side-foot">
+      <div id="upstreamState">服务检测中…</div>
+      <div style="margin-top:5px">记忆 <b id="footMem">-</b> · 消息 <b id="footMsg">-</b></div>
+    </div>
+  </aside>
+  <main id="main">
+    <div class="top">
+      <div><h1 id="title">概览</h1><div class="sub" id="sub">加载中…</div></div>
+      <div class="pill" id="livePill"><span class="dot"></span><span id="liveText">检测中</span></div>
+    </div>
+    <div class="grid" id="view"></div>
+  </main>
+</div>
+<div id="toast"></div>
+
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt = t => { if (!t) return '—'; const d = new Date(t); return isNaN(d) ? String(t) : d.toLocaleString('zh-CN', {hour12:false}); };
+const pct = (a,b) => b > 0 ? Math.min(100, Math.round(a/b*100)) : 0;
+const MODE_CN = { light:'轻 · 低打扰', middle:'中 · 日常陪伴', high:'高 · 高频互动' };
+const STR_CN = { strong:'强', medium:'中', weak:'弱', fading:'遗忘中' };
+const STR_COLOR = { strong:'ok', medium:'warn', weak:'', fading:'bad' };
+
+let DATA = null, VIEW = 'overview', memFilter = 'all', memSearch = '';
+
+function toast(msg, err){ const t=$('#toast'); t.textContent=msg; t.className='show'+(err?' err':''); clearTimeout(t._h); t._h=setTimeout(()=>t.className='',2000); }
+
+async function load(){
+  try{
+    const h = (location.hash||'').replace('#','');
+    if (h && VIEWS[h]) VIEW = h;
+    const r = await fetch('/api/overview', {cache:'no-store'});
+    DATA = await r.json();
+    $('#sub').textContent = '更新于 ' + fmt(DATA.generatedAt);
+    const live = DATA.upstream?.alive;
+    $('#livePill').className = 'pill' + (live ? ' live' : '');
+    $('#liveText').textContent = live ? '服务在线' : '服务未启动';
+    $('#upstreamState').textContent = live ? '聊天服务 · 在线' : '聊天服务 · 未启动';
+    $('#footMem').textContent = DATA.memory.total;
+    $('#footMsg').textContent = DATA.stats.messageTotal;
+    render();
+  }catch(e){ $('#sub').textContent = '读取失败：' + e.message; }
+}
+
+/* ---------- SVG 图表 ---------- */
+
+function barChart(days){
+  const W = 640, H = 180, padL = 30, padB = 24, padT = 12;
+  const max = Math.max(1, ...days.map(d => d.count));
+  const bw = (W - padL - 12) / days.length;
+  let bars = '', grid = '';
+  for (let g = 0; g <= 4; g++){
+    const y = padT + (H - padT - padB) * (1 - g/4);
+    grid += `<line class="gridline" x1="${padL}" y1="${y}" x2="${W-12}" y2="${y}"/>`;
+  }
+  days.forEach((d, i) => {
+    const h = (H - padT - padB) * (d.count / max);
+    const x = padL + i*bw + bw*0.18;
+    const y = H - padB - h;
+    const isToday = i === days.length-1;
+    bars += `<rect class="bar-rect${isToday?' today':''}" x="${x}" y="${y}" width="${bw*0.64}" height="${Math.max(h,2)}" rx="3"><title>${d.day.slice(5)} · ${d.count} 条</title></rect>`;
+  });
+  const labels = days.map((d,i) => i%2===0 ? `<text x="${padL+i*bw+bw*0.5}" y="${H-6}" text-anchor="middle">${d.day.slice(5)}</text>` : '').join('');
+  return `<svg class="chart" viewBox="0 0 ${W} ${H}">${grid}${bars}${labels}</svg>`;
+}
+
+function ringChart(used, limit){
+  const R = 42, C = 2*Math.PI*R;
+  const p = limit > 0 ? Math.min(1, used/limit) : 0;
+  const off = C * (1 - p);
+  const color = p >= 1 ? '#ff7b72' : '#95ec69';
+  return `<svg width="120" height="120" viewBox="0 0 120 120">
+    <circle cx="60" cy="60" r="${R}" fill="none" stroke="#222830" stroke-width="10"/>
+    <circle cx="60" cy="60" r="${R}" fill="none" stroke="${color}" stroke-width="10" stroke-linecap="round" stroke-dasharray="${C}" stroke-dashoffset="${off}" transform="rotate(-90 60 60)"/>
+    <text x="60" y="57" text-anchor="middle" fill="#e8ebef" font-size="22" font-weight="700">${used}</text>
+    <text x="60" y="76" text-anchor="middle" fill="#66717e" font-size="11">/ ${limit}</text>
+  </svg>`;
+}
+
+function strengthBars(b){
+  const total = b.strong + b.medium + b.weak + b.fading || 1;
+  const parts = [
+    ['strong','强', b.strong], ['medium','中', b.medium], ['weak','弱', b.weak], ['fading','遗忘', b.fading]
+  ];
+  const colors = { strong:'#95ec69', medium:'#f0b429', weak:'#8b95a1', fading:'#ff7b72' };
+  return parts.map(([k,label,v]) => `
+    <div style="margin-bottom:11px">
+      <div style="display:flex;justify-content:space-between;font-size:11.5px;color:#9aa5b1;margin-bottom:4px"><span>${label}</span><b style="color:#e8ebef">${v}</b></div>
+      <div class="bar" style="height:8px;margin-top:0"><i style="width:${Math.round(v/total*100)}%;background:${colors[k]}"></i></div>
+    </div>`).join('');
+}
+
+/* ---------- 视图 ---------- */
+
+function vOverview(){
+  const c = DATA.companion, m = DATA.memory, cfg = DATA.config, st = DATA.stats;
+  const used = c.activity.sentToday, limit = c.settings.dailyLimit;
+  const totalBuckets = st.strengthBuckets.strong + st.strengthBuckets.medium + st.strengthBuckets.weak + st.strengthBuckets.fading;
+  const strongPct = totalBuckets ? Math.round(st.strengthBuckets.strong/totalBuckets*100) : 0;
+  return `
+  <div class="card kpi s3"><h3>今日主动</h3><div class="num">${used}<small> / ${limit}</small></div><div class="bar"><i style="width:${pct(used,limit)}%"></i></div><div class="cap">冷却 ${c.settings.cooldownMinutes} 分钟</div></div>
+  <div class="card kpi s3"><h3>长期记忆</h3><div class="num">${m.total}</div><div class="delta up">强记忆 ${strongPct}%</div><div class="cap">${m.engramFiles} 个记忆文件</div></div>
+  <div class="card kpi s3"><h3>未读主动</h3><div class="num">${c.counts.unread}</div><div class="delta ${c.counts.unread?'down':'up'}">${c.counts.unread?'待处理':'已清零'}</div><div class="cap">共 ${c.counts.messages} 条</div></div>
+  <div class="card kpi s3"><h3>日记签到</h3><div class="num">${st.journalTotal}</div><div class="cap">${c.settings.paused ? '已暂停' : (c.settings.enabled ? '运行中' : '已关闭')}</div></div>
+
+  <div class="card s8"><h3>主动消息趋势 <em>最近 14 天</em></h3>${barChart(st.proactiveByDay)}</div>
+  <div class="card s4"><h3>记忆强度分布 <em>${totalBuckets} 条</em></h3>${strengthBars(st.strengthBuckets)}</div>
+
+  <div class="card s6"><h3>运行状态 <em>实时</em></h3>
+    <div class="row"><span class="k">模型</span><span class="v">${esc(cfg.chatModel || '未配置')}</span></div>
+    <div class="row"><span class="k">记忆开关</span><span class="v">${cfg.memoryEnabled ? '<span class="tag ok">开启</span>' : '<span class="tag bad">关闭</span>'}</span></div>
+    <div class="row"><span class="k">免打扰</span><span class="v">${esc(c.settings.quietStart)} – ${esc(c.settings.quietEnd)}</span></div>
+    <div class="row"><span class="k">上次用户活动</span><span class="v">${fmt(c.activity.lastUserAt)}</span></div>
+    <div class="row"><span class="k">上次主动消息</span><span class="v">${fmt(c.activity.lastProactiveAt)}</span></div>
+    <div class="row"><span class="k">日志归档</span><span class="v">${m.archive.days} 天 · ${esc(m.archive.lastDay || '无')}</span></div>
+  </div>
+
+  <div class="card s6"><h3>最近主动消息</h3>
+    ${c.messages.length
+      ? c.messages.slice(-3).reverse().map(x => `<div class="msg"><div class="meta"><span>${fmt(x.createdAt)}</span><span>${esc(x.push?.status || '—')}</span></div>${esc(x.text)}</div>`).join('')
+      : '<div class="empty">还没有主动消息</div>'}
+    <button class="btn ghost" data-jump="companion">调整规则</button>
+  </div>`;
+}
+
+function vCompanion(){
+  const s = DATA.companion.settings;
+  return `
+  <div class="card s6"><h3>陪伴规则 <em>可编辑</em></h3>
+    <label>档位</label>
+    <select id="fMode">
+      <option value="light"${s.mode==='light'?' selected':''}>轻 · 180 分钟 / 每日 3 条</option>
+      <option value="middle"${s.mode==='middle'?' selected':''}>中 · 90 分钟 / 每日 6 条</option>
+      <option value="high"${s.mode==='high'?' selected':''}>高 · 45 分钟 / 每日 12 条</option>
+    </select>
+    <div class="row2">
+      <div><label>冷却（分钟）</label><input id="fCool" type="number" min="1" value="${s.cooldownMinutes}"></div>
+      <div><label>每日上限（条）</label><input id="fLimit" type="number" min="0" value="${s.dailyLimit}"></div>
+    </div>
+    <div class="row2">
+      <div><label>免打扰开始</label><input id="fQS" type="time" value="${esc(s.quietStart)}"></div>
+      <div><label>免打扰结束</label><input id="fQE" type="time" value="${esc(s.quietEnd)}"></div>
+    </div>
+    <label>静默判定（分钟）</label><input id="fIdle" type="number" min="0" value="${s.idleMinutes}">
+    <label class="switch"><input type="checkbox" id="fEnabled"${s.enabled?' checked':''}><span class="sw"></span>启用主动消息</label>
+    <label class="switch"><input type="checkbox" id="fPaused"${s.paused?' checked':''}><span class="sw"></span>暂停发送</label>
+    <button class="btn" id="saveBtn">保存设置</button>
+  </div>
+  <div class="card s6"><h3>额度与活动</h3>
+    <div style="display:flex;align-items:center;gap:18px">
+      ${ringChart(DATA.companion.activity.sentToday, s.dailyLimit)}
+      <div style="flex:1">
+        <div class="row"><span class="k">统计日期</span><span class="v">${esc(DATA.companion.activity.sentDay || '—')}</span></div>
+        <div class="row"><span class="k">上次主动</span><span class="v">${fmt(DATA.companion.activity.lastProactiveAt)}</span></div>
+        <div class="row"><span class="k">上次用户</span><span class="v">${fmt(DATA.companion.activity.lastUserAt)}</span></div>
+        <div class="row"><span class="k">消息 / 未读</span><span class="v">${DATA.companion.counts.messages} / ${DATA.companion.counts.unread}</span></div>
+      </div>
+    </div>
+    <div class="muted" style="margin-top:14px">保存写入 <b>data/companion.json</b> 并自动备份为 <b>.bak</b>。</div>
+  </div>`;
+}
+
+function vMemory(){
+  const m = DATA.memory;
+  let items = m.items;
+  if (memFilter !== 'all') {
+    items = items.filter(i => {
+      const st = i.strength ?? 0;
+      if (memFilter==='strong') return st >= 0.8;
+      if (memFilter==='medium') return st >= 0.5 && st < 0.8;
+      if (memFilter==='weak') return st >= 0.2 && st < 0.5;
+      if (memFilter==='fading') return st < 0.2;
+      return true;
+    });
+  }
+  if (memSearch) items = items.filter(i => (i.text||'').includes(memSearch));
+  const stTag = s => s>=0.8?'strong':(s>=0.5?'medium':(s>=0.2?'weak':'fading'));
+  const stBarColor = s => s>=0.8?'#95ec69':(s>=0.5?'#f0b429':(s>=0.2?'#8b95a1':'#ff7b72'));
+  return `
+  <div class="card s4 kpi"><h3>记忆总量</h3><div class="num">${m.total}</div><div class="cap">${m.engramFiles} 个文件</div></div>
+  <div class="card s4 kpi"><h3>强记忆</h3><div class="num" style="color:#95ec69">${m.strong}</div><div class="cap">强度 ≥ 0.8</div></div>
+  <div class="card s4 kpi"><h3>遗忘中</h3><div class="num" style="color:#ff7b72">${m.weak}</div><div class="cap">强度 ≤ 0.2</div></div>
+
+  <div class="card s12"><h3>记忆条目 <em>${items.length} / ${m.total} 条</em></h3>
+    <div class="filterbar">
+      ${['all','strong','medium','weak','fading'].map(f => `<span class="chip${memFilter===f?' on':''}" data-filter="${f}">${f==='all'?'全部':STR_CN[f]}</span>`).join('')}
+      <input id="memSearch" placeholder="搜索记忆…" style="width:180px;padding:6px 12px" value="${esc(memSearch)}">
+    </div>
+    <div class="list">
+    ${items.length ? items.map(i => {
+      const st = i.strength ?? 0, tag = stTag(st);
+      return `<div class="mem-item">
+        <div class="txt">${esc(i.text)}</div>
+        <div class="strength"><span class="tag ${STR_COLOR[tag]}">${STR_CN[tag]}</span>
+          <div class="bar" style="flex:1;margin-top:0"><i style="width:${Math.round(st*100)}%;background:${stBarColor(st)}"></i></div>
+          <b style="font-size:12px">${st}</b></div>
+        <div class="foot"><span>${fmt(i.createdAt)}</span><span>${esc(i.status || '')}</span></div>
+      </div>`;
+    }).join('') : '<div class="empty">没有符合条件的记忆条目</div>'}
+    </div>
+  </div>`;
+}
+
+function vJournal(){
+  const c = DATA.companion;
+  return `<div class="card s12"><h3>日记与签到 <em>${c.counts.journal} 条</em></h3>
+    ${c.journal.length ? c.journal.slice().reverse().map(j => `
+      <div class="row"><span class="k">${j.kind === 'checkin' ? '<span class="tag ok">签到</span>' : '<span class="tag">日记</span>'} ${esc(j.title)}</span><span class="v">${fmt(j.createdAt)}</span></div>`).join('')
+      : '<div class="empty">还没有日记或签到</div>'}
+    <div class="muted" style="margin-top:12px">只列出标题与时间，不展示日记正文。</div>
+  </div>`;
+}
+
+function vPersona(){
+  const p = DATA.personas, cfg = DATA.config;
+  return `<div class="card s12"><h3>角色配置</h3>
+    <div class="row"><span class="k">webPersona</span><span class="v">${esc(cfg.webPersona || '未设置')}</span></div>
+    <div class="row"><span class="k">defaultPersona</span><span class="v">${esc(cfg.defaultPersona || '未设置')}</span></div>
+    <div class="row"><span class="k">可用人设文件</span><span class="v">${p.length} 个</span></div>
+    ${p.length ? p.map(x => `<div class="row"><span class="k">${esc(x.id)}</span><span class="v"><span class="tag">${esc(x.file)}</span></span></div>`).join('') : '<div class="empty" style="margin-top:10px">personas 目录里没有 .md 人设</div>'}
+    <div class="muted" style="margin-top:12px">不读取、不显示人设正文，只显示文件名。</div>
+  </div>`;
+}
+
+function vBudget(){
+  const b = DATA.budget, cfg = DATA.config;
+  return `
+  <div class="card s6"><h3>搜索预算</h3>
+    <div class="row"><span class="k">本小时已用</span><span class="v">${b.hourUsed}</span></div>
+    <div class="row"><span class="k">本日已用</span><span class="v">${b.dayUsed}</span></div>
+    <div class="row"><span class="k">小时窗口</span><span class="v">${esc(b.hour || '—')}</span></div>
+    <div class="row"><span class="k">日期</span><span class="v">${esc(b.day || '—')}</span></div>
+  </div>
+  <div class="card s6"><h3>限流配置</h3>
+    <div class="row"><span class="k">聊天 / 分钟</span><span class="v">${cfg.limits.chatPerMinute}</span></div>
+    <div class="row"><span class="k">识图 / 分钟</span><span class="v">${cfg.limits.visionPerMinute}</span></div>
+    <div class="row"><span class="k">搜索 / 分钟</span><span class="v">${cfg.limits.searchPerMinute}</span></div>
+    <div class="muted" style="margin-top:12px">限流在 config.json，修改需重启服务。</div>
+  </div>`;
+}
+
+function vLogs(){
+  const m = DATA.memory;
+  return `<div class="card s12"><h3>运行日志 <em>归档</em></h3>
+    <div class="row"><span class="k">归档天数</span><span class="v">${m.archive.days}</span></div>
+    <div class="row"><span class="k">最近 14 天</span><span class="v" style="font-size:12px;max-width:70%;text-align:right">${m.archive.lastDays.length ? esc(m.archive.lastDays.join('  ')) : '无'}</span></div>
+    <div class="row"><span class="k">巩固游标</span><span class="v">${fmt(m.consolidate.cursor)}</span></div>
+    <div class="row"><span class="k">上次巩固</span><span class="v">${fmt(m.consolidate.lastRunAt)}</span></div>
+    <div class="muted" style="margin-top:12px">日志按天存放在 data/memory/archive/，控制台不显示对话正文。</div>
+  </div>`;
+}
+
+/* ---------- 渲染 ---------- */
+
+function vChat(){
+  const up = DATA?.upstream?.url || 'http://127.0.0.1:8787';
+  return `<div class="card s12" style="padding:0;overflow:hidden;height:calc(100dvh - 150px)"><iframe src="${up}/" style="width:100%;height:100%;border:0;border-radius:12px" title="聊天"></iframe></div>`;
+}
+function vCompanionTab(){
+  const up = DATA?.upstream?.url || 'http://127.0.0.1:8787';
+  return `<div class="card s12" style="padding:0;overflow:hidden;height:calc(100dvh - 150px)"><iframe src="${up}/companion" style="width:100%;height:100%;border:0;border-radius:12px" title="陪伴"></iframe></div>`;
+}
+
+const VIEWS = {
+  overview:['概览',vOverview], chat:['聊天',vChat], companionTab:['陪伴',vCompanionTab],
+  companion:['陪伴状态',vCompanion], memory:['记忆库',vMemory],
+  journal:['日记签到',vJournal], persona:['角色',vPersona], budget:['预算安全',vBudget], logs:['运行日志',vLogs]
+};
+
+function render(){
+  if (!DATA) return;
+  const [title, fn] = VIEWS[VIEW] || VIEWS.overview;
+  $('#title').textContent = title;
+  const v = $('#view');
+  v.innerHTML = fn().trim();
+  document.querySelectorAll('nav a').forEach(a => a.classList.toggle('on', a.dataset.view === VIEW));
+  document.querySelectorAll('[data-jump]').forEach(b => b.onclick = () => { VIEW=b.dataset.jump; render(); scrollTo({top:0}); });
+  if (VIEW === 'companion') bindSave();
+  if (VIEW === 'memory') bindMemory();
+}
+
+function bindSave(){
+  const btn = $('#saveBtn'); if (!btn) return;
+  btn.onclick = async () => {
+    btn.disabled = true;
+    try {
+      const body = { mode:$('#fMode').value, cooldownMinutes:+$('#fCool').value, dailyLimit:+$('#fLimit').value,
+        quietStart:$('#fQS').value, quietEnd:$('#fQE').value, idleMinutes:+$('#fIdle').value,
+        enabled:$('#fEnabled').checked, paused:$('#fPaused').checked };
+      const r = await fetch('/api/companion/settings', {method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify(body)});
+      const d = await r.json();
+      if (!d.ok) throw new Error(d.error || '保存失败');
+      toast('已保存');
+      await load(); VIEW='companion'; render();
+    } catch(e){ toast('保存失败：'+e.message, true); }
+    finally { btn.disabled = false; }
+  };
+}
+
+function bindMemory(){
+  document.querySelectorAll('[data-filter]').forEach(chip => chip.onclick = () => { memFilter = chip.dataset.filter; render(); });
+  const s = $('#memSearch');
+  if (s) s.oninput = () => { memSearch = s.value.trim(); };
+
+  // 图表 hover 说明
+  const p = s?.value ?? '';
+}
+
+document.querySelectorAll('nav a[data-view]').forEach(a => {
+  a.onclick = e => { e.preventDefault(); VIEW=a.dataset.view; render(); scrollTo({top:0}); };
+});
+
+load();
+setInterval(load, 15000);
+</script>
+</body>
+</html>

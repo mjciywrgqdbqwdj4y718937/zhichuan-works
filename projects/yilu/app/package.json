@@ -1,0 +1,12 @@
+{
+  "name": "chat-companion-sanitized-source",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "脱敏后的自建网页聊天、记忆与陪伴服务源码。",
+  "scripts": {
+    "start": "node server/web.js",
+    "test": "node --test"
+  },
+  "engines": { "node": ">=18" }
+}

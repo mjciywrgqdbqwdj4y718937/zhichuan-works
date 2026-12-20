@@ -1,0 +1,10 @@
+.env
+data/*
+!data/README.md
+!data/.gitkeep
+personas/*.md
+!personas/README.md
+*.log
+*.db
+*.sqlite*
+node_modules/

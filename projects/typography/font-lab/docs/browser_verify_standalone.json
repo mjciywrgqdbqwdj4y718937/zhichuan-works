@@ -1,0 +1,67 @@
+{
+  "data_verify_attr": "ok",
+  "verify": {
+    "fonts": {
+      "Xiaomian Display": {
+        "check": true,
+        "diff": 100,
+        "total": 100,
+        "same": [],
+        "faces": [
+          "loaded"
+        ]
+      },
+      "Xiaomian Display Color": {
+        "check": true,
+        "diff": 100,
+        "total": 100,
+        "same": [],
+        "faces": [
+          "loaded"
+        ]
+      },
+      "Kele Display": {
+        "check": true,
+        "diff": 100,
+        "total": 100,
+        "same": [],
+        "faces": [
+          "loaded"
+        ]
+      }
+    },
+    "negative": {
+      "Xiaomian Display": {
+        "chars": "永 & @ 汉 州 €",
+        "fallback": 6,
+        "total": 6
+      },
+      "Xiaomian Display Color": {
+        "chars": "永 & @ 汉 州 €",
+        "fallback": 6,
+        "total": 6
+      },
+      "Kele Display": {
+        "chars": "笑 永 & @ 汉 €",
+        "fallback": 6,
+        "total": 6
+      }
+    },
+    "widths": {
+      "sample": "笑面 SMILE FACE",
+      "font": 590.4,
+      "fallback": 600
+    },
+    "computed": {
+      "heroFontFamily": "\"Xiaomian Display\", \"Noto Sans SC\", \"Microsoft YaHei\", system-ui, sans-serif",
+      "heroFontSize": "289.05px"
+    },
+    "scrollHeight": 6505,
+    "error": null,
+    "documentFontsStatus": "loaded",
+    "allOk": true
+  },
+  "live_log": "document.fonts.status = loaded\r\n[Xiaomian Display] check=true · face=loaded · per-char differs from fallback 100/100\r\n[Xiaomian Display Color] check=true · face=loaded · per-char differs from fallback 100/100\r\n[Kele Display] check=true · face=loaded · per-char differs from fallback 100/100\r\n[negative · Xiaomian Display] 未包含字符 永 & @ 汉 州 € → 6/6 回退到后备字体 ✓\r\n[negative · Xiaomian Display Color] 未包含字符 永 & @ 汉 州 € → 6/6 回退到后备字体 ✓\r\n[negative · Kele Display] 未包含字符 笑 永 & @ 汉 € → 6/6 回退到后备字体 ✓\r\n[width] \"笑面 SMILE FACE\" @80px → 字体 590.4 px / 后备 600.0 px\r\n[css] .hero .glyphs computed font-family = \"Xiaomian Display\", \"Noto Sans SC\", \"Microsoft YaHei\", system-ui, sans-serif\r\npage scrollHeight = 6505 px\r\nRESULT: ALL OK",
+  "url": "file:///D:/DSH%E8%A7%86%E9%A2%91/font-lab/specimen/standalone.html",
+  "edge_returncode": 0
+}

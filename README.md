@@ -3,6 +3,8 @@
 > 止川的作品源码与可运行 Demo。  
 > 作品集：<http://101.37.64.151:8090/>  
 > 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [@Andersen216](https://github.com/Andersen216)
+>
+> 仓库当前在 [@mjciywrgqdbqwdj4y718937/zhichuan-works](https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works)；已向 `@Andersen216` 发起转移请求，接受后即迁到个人号。
 
 这是把本机 DSH 里**已完成、可公开**的项目整合成的一个新仓库：作品集本身、心链、百川、祎路、字体，以及行迹 / 野火等已上线项目的入口与说明。  
 不是把每个 1GB 的素材库硬塞进 GitHub；重型素材留在阿里云服务器上，源码与说明按能公开、能运行的方式收进来。
@@ -12,15 +14,25 @@
 | 目录 | 项目 | 形态 | 线上 |
 |---|---|---|---|
 | `portfolio/` | **止川 · 空间档案 2026** | React 19 + Vite + Three.js 作品集（10 个项目，ORBIT / INDEX / STUDIO / CONTACT / 案例 / 命令面板 / 30 秒 brief） | <http://101.37.64.151:8090/> |
-| `projects/heartlink/` | **心链 HeartLink** | 纯前端 PWA：6 角色互动叙事 + 沉默地图 + 情绪工具；e2e 25/25 | <https://huilang-tphqjwewxy2.qoder.website/> |
-| `projects/baichuan/` | **百川动态管理** | 产品官网 + Node 零依赖后端 / 实时演示（详见子目录 README） | 本地 / 可部署 |
-| `projects/yilu/` | **祎路繁花** | AI 陪伴控制台：Node 后端 + 控制台 + C# 桌面壳 + Android APK；脱敏源码与说明 | 本地产品 |
-| `projects/typography/` | **字体系统设计** | 可口可乐 / 汉州面具「笑面」两套手册 + 字形资产 + 可安装展示字体子集 | 本地文件 |
+| `projects/heartlink/` | **心链 HeartLink** | 纯前端 PWA：6 角色互动叙事 + 沉默地图 + 情绪工具；**e2e 25/25 全绿** | <https://huilang-tphqjwewxy2.qoder.website/> |
+| `projects/baichuan/` | **百川动态管理** | 产品官网 + Node 零依赖后端 / 真实 API / 持久化 / 实时演示（演示种子 + 模拟事件） | <http://101.37.64.151:8096/> |
+| `projects/yilu/` | **祎路繁花** | AI 陪伴控制台：Node 后端 + 控制台 + C# 桌面壳 + Android APK；**70/70 测试**；脱敏源码与交接文档 | 本地产品（8788 / 8790） |
+| `projects/typography/` | **字体系统设计** | 两套手册 + **3 个可安装展示字体 TTF**（笑面 Regular / Color、可乐；101 码位/字体，OFL 1.1）+ 构建/验证记录 | 本地文件 |
 | `projects/atlas/` | **行迹 ATLAS** | 153,986 条地理记录、250 国家/地区、4,994 州省、804 篇城市志、1,705 张本地图 | <http://101.37.64.151:9000/> |
 | `projects/wildfire/` | **野火 WILDFIRE 3D** | 2,157 件开源模型 / 15.7GB、WebGL 转台、OBJ/GLB/STL/PLY 导出 | <http://101.37.64.151:8091/> |
 
 > `atlas` / `wildfire` 的完整素材各约 1GB 以上（图片/字体/模型），不放进 Git；它们已经部署在阿里云上在线运行，源码位置见各自目录 README。  
 > `wang`（妄）已在 GitHub：[mjciywrgqdbqwdj4y718937/wang](https://github.com/mjciywrgqdbqwdj4y718937/wang)；`jingyu-site` 等历史仓库也保留在原账号。
+
+## 本轮完成 / 边界
+
+- **心链 e2e**：25/25 全绿（两次复跑一致；`huilang-build/e2e.js`，8899 静态服务）。
+- **百川**：从单文件落地页升级为 Node 零依赖后端 + JSON API + 持久化 + 实时模拟；看板不再写死。仍不连接真实社媒，账号与事件是「演示种子 + 模拟」。
+- **祎路**：70/70 测试；8788 聊天 + 8790 控制台跑通；真实 DeepSeek 聊天 200。正式人设、公网 token、真实 WxPusher 推送仍待确认。
+- **字体**：从“只有手册”推进到 3 个可安装展示字体（101 码位/字体：2 个自绘汉字 + 完整 ASCII），GDI / 浏览器实测通过。**不是完整中文字库**；原始手册里的粗圆/毛笔成品来自 SimHei/行楷派生或栅格，已排除，不冒充自绘。
+- **阿里云**：行迹 `:9000`、野火 `:8091`、鲸屿官网 `:80`、止川 `:8090`、百川 `:8096` 公网 200；无域名的 HTTP 直连 IP。
+- **GitHub**：`zhichuan-works` 新仓库；`@Andersen216` 是个人账号，但当前 gh 登录账号是 `@mjci...`，转移请求已发起，需个人号接受。
+- **交互**：拖拽从 0.0056 降到 0.0030 rad/px（约 220px 一张卡），加释放惯性 + 取消拖拽不误触；按钮加按压 / 抬升 / 箭头位移 / 聚焦反馈。
 
 ## 快速开始
 

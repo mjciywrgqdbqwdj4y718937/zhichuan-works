@@ -1,0 +1,11 @@
+{
+  "chatModel": "replace-with-model-name",
+  "chatBaseUrl": "https://api.example.invalid",
+  "defaultPersona": "",
+  "webPersona": "",
+  "memoryEnabled": true,
+  "companionMode": "middle",
+  "webChatPerMinute": 12,
+  "webVisionPerMinute": 6,
+  "webSearchPerMinute": 6
+}

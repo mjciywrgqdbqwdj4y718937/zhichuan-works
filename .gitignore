@@ -9,3 +9,4 @@ Thumbs.db
 references/
 __pycache__/
 *.pyc
+dev.err

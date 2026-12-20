@@ -1,0 +1,11 @@
+﻿{
+    "chatModel":  "deepseek-chat",
+    "chatBaseUrl":  "https://api.deepseek.com",
+    "defaultPersona":  "xiaoshanshan",
+    "webPersona":  "xiaoshanshan",
+    "memoryEnabled":  true,
+    "companionMode":  "middle",
+    "webChatPerMinute":  12,
+    "webVisionPerMinute":  6,
+    "webSearchPerMinute":  6
+}

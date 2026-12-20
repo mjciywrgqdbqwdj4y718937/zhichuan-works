@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 500" width="560" height="500">
+  <rect width="560" height="500" fill="#FFF8F4"/>
+  <g color="#E4002B">
+    
+  <!-- 可：横（上拱） -->
+  <path d="M96 196 Q262 168 436 196" fill="none" stroke="currentColor"
+        stroke-width="34" stroke-linecap="round"/>
+  <!-- 可：口（圆角方框） -->
+  <rect x="150" y="246" width="196" height="150" rx="26" ry="26"
+        fill="none" stroke="currentColor" stroke-width="34"/>
+  <!-- 可：竖钩 -->
+  <path d="M414 196 L414 404 Q414 436 378 436" fill="none" stroke="currentColor"
+        stroke-width="34" stroke-linecap="round"/>
+
+  </g>
+</svg>

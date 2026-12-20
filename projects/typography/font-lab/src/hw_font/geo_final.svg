@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 540" width="920" height="540">
+<rect width="920" height="540" fill="#111111"/>
+<g stroke="#F5F1E8" fill="none" stroke-width="18" stroke-linecap="square" stroke-linejoin="miter">
+<path d="M146 150 L114 242"/>
+<path d="M122 258 L172 258"/>
+<path d="M250 150 L282 242"/>
+<path d="M226 258 L278 258"/>
+<path d="M124 290 L284 290"/>
+<path d="M116 338 L288 338"/>
+<path d="M238 338 L122 482"/>
+
+<path d="M480 142 L816 142"/>
+<path d="M500 142 L500 450"/>
+<path d="M796 142 L796 450"/>
+<path d="M500 450 L796 450"/>
+<circle cx="572" cy="260" r="36"/>
+<circle cx="724" cy="260" r="36"/>
+<path d="M648 216 L648 398"/>
+</g>
+<!-- 朱红笑弧：笑字的捺，上扬 -->
+<g stroke="#D8322A" fill="none" stroke-width="18" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M238 338 L296 452"/>
+  <path d="M296 452 Q326 442 344 416"/>
+</g>
+<!-- 面具双瞳：朱红 -->
+<g fill="#D8322A">
+  <circle cx="572" cy="260" r="11"/>
+  <circle cx="724" cy="260" r="11"/>
+</g>
+</svg>
