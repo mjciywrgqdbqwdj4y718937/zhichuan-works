@@ -42,3 +42,16 @@
 - Cloudflare Registrar: <https://www.cloudflare.com/zh-cn/learning/dns/what-is-cloudflare-registrar/>
 - 阿里云 ESA ¥1 域名活动: <https://help.aliyun.com/zh/edge-security-acceleration/esa/product-overview/esa-domain-registration-promotion>
 - 阿里云域名: <https://wanwang.aliyun.com/domain/>
+
+## 实测可用性（2026-12-21，DNS + RDAP 初筛）
+
+| 域名 | 初筛结果 | 判断 |
+|---|---|---|
+| `zhichuan.studio` | NXDOMAIN；Identity Digital RDAP 404 | **很可能可注册；学生包可免费 1 年；设计向最推荐** |
+| `zhichuan.me` | NXDOMAIN | **很可能可注册；学生包 Namecheap 免费 1 年** |
+| `zhichuan.design` / `zhichuan.dev` / `zhichuan.top` / `zhichuan.xyz` / `zhichuan.site` / `zhichuan.online` / `zhichuan.art` | NXDOMAIN | 初筛像空着；下单前以注册商查询为准 |
+| `zhichuan.com` | 已有 A 记录（120.53.232.91） | **已被注册，不要等** |
+
+推荐顺序：**学生 → `zhichuan.studio`（Name.com 免费 1 年）或 `zhichuan.me`（Namecheap 免费 1 年）**；非学生 → **`zhichuan.dev`**（Porkbun 约 $8.75 首年 / $12.87 续，长期续费友好）或 `zhichuan.studio`（约 $11.84 首年 / $41.71 续）；`.com` 的 `zhichuan.com` 已被占。
+
+> 我只做了可用性初筛，**没有注册/付款**；域名注册需要你的支付方式或学生认证。买好/领好后 CNAME 到 `mjciywrgqdbqwdj4y718937.github.io` 即可免备案 + 自动 HTTPS；我负责接。
