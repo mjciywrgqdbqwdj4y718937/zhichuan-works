@@ -1,4 +1,4 @@
-# 交给 VSC 继续的细节清单（2026-12-21）
+﻿# 交给 VSC 继续的细节清单（2026-12-21）
 
 > 主代理这轮已经做完的：联系方式、拖拽/按钮、心链 e2e、祎路 B、百川可运行 Demo、字体展示字库、阿里云部署、GitHub 新仓库。
 > 下面这些是**需要 VSC 侧继续写代码 / 有外部依赖**的细节；不是没做完的借口，是接手入口。
@@ -36,7 +36,7 @@
 
 ## 5. GitHub / 部署
 
-- **账号**：当前 gh 登录是 `@mjciywrgqdbqwdj4y718937`（名字「止川」），新仓库在 <https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works>；已向 `@Andersen216` 发起转移请求，**需要个人号接受**（或给 `@Andersen216` 的 token）。作品集联系区 GitHub 仍显示 `@Andersen216`，仓库行指向 mjci。
+- **账号**：对外统一用「止川」`@mjciywrgqdbqwdj4y718937`；`zhichuan-works` 在止川名下。旧号 `@Andersen216` 忘记密码、日志里没有密码/恢复码；它的 3 个公开仓库已 fork 到止川（dsh-bili-whale / dsh-whale-girl-live2d / awesome-dsh-plugin）；私有内容无法迁。个人资料 bio/blog/hireable 需要 `user` scope（当前 token 只有 repo/workflow/gist/read:org），可在 VSC 里 `gh auth refresh -h github.com -s user` 后补。
 - **重资产拆仓**：`travel-site`（1.08GB）/ `wildfire-3d`（1.29GB）完整素材没进 Git；本仓库只有说明 + 线上入口。要 GitHub 源码：按「源码 + Release/外部素材」拆仓，或 `git lfs`。
 - **域名 / HTTPS**：当前是 IP + 端口（8090 / 8096 / 9000 / 8091 / 80），没有域名、没有 TLS；有域名后建议 nginx 反代 + Let's Encrypt。
 - **阿里云安全**：`/opt/atlas` `/opt/wildfire` 之前已部署；本轮只补了 `/opt/zhichuan-works` + `zhichuan-web`（8090）、`baichuan-web`（8096）两个 systemd 服务。旧进程未动。
@@ -56,3 +56,4 @@ cd D:\DSH视频\landing; node server.mjs --port 8796
 cd C:\Users\MN\Documents\deepseek-harness\default-workspace\huilang-build; node e2e.js   # 需 8899 静态服务
 cd C:\Users\MN\Documents\deepseek-harness\default-workspace\chat-companion-console; node --test
 ```
+

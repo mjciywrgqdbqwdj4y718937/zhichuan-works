@@ -486,7 +486,7 @@ function ContactView() {
           </div>
           <div className="brief-actions">
             <button type="button" className="acid-btn" onClick={copy} data-cursor="link">{copied ? '已复制 ✓' : '复制需求摘要'} <span>⧉</span></button>
-            <a className="ghost-btn" href="https://github.com/Andersen216" target="_blank" rel="noopener noreferrer" data-cursor="link">GitHub @Andersen216 <span>↗</span></a>
+            <a className="ghost-btn" href="https://github.com/mjciywrgqdbqwdj4y718937" target="_blank" rel="noopener noreferrer" data-cursor="link">GitHub 止川 <span>↗</span></a>
             <a className="ghost-btn" href="mailto:m18030472539@163.com" data-cursor="link">发邮件 <span>↗</span></a>
           </div>
         </div>
@@ -499,7 +499,7 @@ function ContactView() {
           <h3>可以直接找我聊。</h3>
           <p className="cc-copy">把你的想法、参考、时间与预算发过来；我会先判断这件事值不值得做、该怎么做，再给范围与报价。合作走平台担保或预付定金，需求与修改轮次以文字确认为准。</p>
           <div className="cc-rows">
-            <div><span>GITHUB</span><a href="https://github.com/Andersen216" target="_blank" rel="noopener noreferrer" data-cursor="link">@Andersen216 ↗</a></div>
+            <div><span>GITHUB</span><a href="https://github.com/mjciywrgqdbqwdj4y718937" target="_blank" rel="noopener noreferrer" data-cursor="link">止川 ↗</a></div>
             <div><span>仓库</span><a href="https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works" target="_blank" rel="noopener noreferrer" data-cursor="link">zhichuan-works ↗</a></div>
             <div><span>本站</span><a href="http://101.37.64.151:8090/" target="_blank" rel="noopener noreferrer" data-cursor="link">101.37.64.151:8090 ↗</a></div>
             <div><span>微信</span><a href="tel:18030472539" data-cursor="link">18030472539 ↗</a></div>

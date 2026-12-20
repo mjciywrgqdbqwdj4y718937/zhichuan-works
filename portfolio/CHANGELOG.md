@@ -1,4 +1,13 @@
-# 止川空间档案 · 迭代记录
+﻿# 止川空间档案 · 迭代记录
+
+## v3.5 — 对外统一「止川」账号（2026-12-21）
+
+- **账号决策**：用户确认以后对外统一用「止川」`@mjciywrgqdbqwdj4y718937`；`zhichuan-works` 留在止川名下；不再等 `@Andersen216` 转移。
+- **旧号公开仓库转存**：`@Andersen216` 的 3 个公开仓库已 fork 到止川：`dsh-bili-whale`、`dsh-whale-girl-live2d`、`awesome-dsh-plugin`（旧号密码日志里没有；私有内容无法迁）。
+- **联系区**：GitHub 行改为「止川」→ `github.com/mjciywrgqdbqwdj4y718937`；brief 区按钮改为「GitHub 止川」；仓库行指向 `zhichuan-works`；README / NEXT-STEPS / 仓库说明同步。
+- **GitHub 主页**：账号名已是「止川」；bio/blog/hireable 需 `user` scope，当前 token 未授权，留给 VSC 用 `gh auth refresh -s user` 补。
+- **原因记录**：用户打不开 GitHub 网页，定位为 Steam++ 加速器把 `github.com` 等指到 127.0.0.1 且证书不被信任；本次用本机代理 `127.0.0.1:18888` + 专用 Edge 配置完成设备登录；未改 hosts、未动 Steam 其他加速项。
+
 
 ## v3.4 — 接商单版（2026-12-21）
 
@@ -55,3 +64,4 @@
 - 全新目录 `zhichuan-studio`；React 19 + Vite 8 + Three.js 0.187。
 - ORBIT / INDEX / STUDIO / CONTACT + 案例抽屉 + 命令面板 + 需求构建器；3D 轨道可拖拽/滚轮/键盘/卡片点击；10 项目（v3 起）。
 - 前沿参考：Recent（原 Godly）、Awwwards Portfolio、Antigravity、2026 交互趋势。
+

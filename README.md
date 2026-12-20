@@ -1,10 +1,10 @@
-# 止川 ZHICHUAN · Works
+﻿# 止川 ZHICHUAN · Works
 
 > 止川的作品源码与可运行 Demo。  
 > 作品集：<http://101.37.64.151:8090/>  
-> 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [@Andersen216](https://github.com/Andersen216)
+> 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937)
 >
-> 仓库当前在 [@mjciywrgqdbqwdj4y718937/zhichuan-works](https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works)；已向 `@Andersen216` 发起转移请求，接受后即迁到个人号。
+> 仓库当前在 [@mjciywrgqdbqwdj4y718937/zhichuan-works](https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works)；GitHub 主号就是「止川」`@mjciywrgqdbqwdj4y718937`；旧号 `@Andersen216` 的 3 个公开仓库已 fork 到止川（见下）。
 
 这是把本机 DSH 里**已完成、可公开**的项目整合成的一个新仓库：作品集本身、心链、百川、祎路、字体，以及行迹 / 野火等已上线项目的入口与说明。  
 不是把每个 1GB 的素材库硬塞进 GitHub；重型素材留在阿里云服务器上，源码与说明按能公开、能运行的方式收进来。
@@ -31,7 +31,7 @@
 - **祎路**：70/70 测试；8788 聊天 + 8790 控制台跑通；真实 DeepSeek 聊天 200。正式人设、公网 token、真实 WxPusher 推送仍待确认。
 - **字体**：从“只有手册”推进到 3 个可安装展示字体（101 码位/字体：2 个自绘汉字 + 完整 ASCII），GDI / 浏览器实测通过。**不是完整中文字库**；原始手册里的粗圆/毛笔成品来自 SimHei/行楷派生或栅格，已排除，不冒充自绘。
 - **阿里云**：行迹 `:9000`、野火 `:8091`、鲸屿官网 `:80`、止川 `:8090`、百川 `:8096` 公网 200；无域名的 HTTP 直连 IP。
-- **GitHub**：`zhichuan-works` 新仓库；`@Andersen216` 是个人账号，但当前 gh 登录账号是 `@mjci...`，转移请求已发起，需个人号接受。
+- **GitHub**：对外统一用「止川」`@mjci...`；`zhichuan-works` 新仓库在止川名下；旧号 `@Andersen216` 的 3 个公开仓库已 fork 到止川（dsh-bili-whale / dsh-whale-girl-live2d / awesome-dsh-plugin）；旧号密码日志里没有，私有内容无法迁。
 - **交互**：拖拽从 0.0056 降到 0.0030 rad/px（约 220px 一张卡），加释放惯性 + 取消拖拽不误触；按钮加按压 / 抬升 / 箭头位移 / 聚焦反馈。
 
 ## 商业合作 / 接单
@@ -40,7 +40,7 @@
 
 - **可接**：网页产品 / 官网 / 落地页、品牌视觉 / 包装 / 提案、动态影像 / 短视频、产品 UI / 桌面端、AI 3D / 互动体验。
 - **合作方式**：固定项目价 / 阶段付款 / 平台担保；先范围与报价，再开工；范围、交付物、修改轮次文字确认。
-- **联系**：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [@Andersen216](https://github.com/Andersen216) · 作品集 <http://101.37.64.151:8090/>
+- **联系**：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937) · 作品集 <http://101.37.64.151:8090/>
 - **发邮件请带**：项目类型 + 期望时间 + 预算 + 参考；有参考图/竞品/上线时间更快。
 - **案例口径**：`心链` 是 Qoder Hack4Good 参赛作品；`百川` / `祎路` 是自选概念/演示产品（百川为演示种子 + 模拟，不接真实社媒）；`对望三章` 是课程设计、与同学合作；`字体` 是课程/设计研究、展示子集不用于商业发布；客户项目会单独标注，不把课程/合作/概念/演示包装成商业客户案例。客户项目默认不对外展示，除非客户同意。
 - **待补**：正式接单建议上域名 + HTTPS；当前公网是阿里云 IP + 端口（8090）。HTTPS/域名方案见 `NEXT-STEPS-VSC.md`。
@@ -77,5 +77,6 @@ python -m http.server 8899 --bind 127.0.0.1
 
 - 微信：`18030472539`
 - 邮箱：`m18030472539@163.com`
-- GitHub：[Andersen216](https://github.com/Andersen216)
+- GitHub：[止川](https://github.com/mjciywrgqdbqwdj4y718937)
 - 作品集：<http://101.37.64.151:8090/>
+

@@ -4,8 +4,8 @@
 新目录：`D:\DSH视频\zhichuan-studio`；旧 `D:\DSH视频\项目集`、`D:\GitHub-AIFilm\travel-site` 未改。
 
 - 线上：**<http://101.37.64.151:8090/>**（阿里云 ECS · systemd zhichuan-web）
-- 仓库：**<https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works>**（已向 @Andersen216 发起转移请求，待个人号接受）
-- 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [@Andersen216](https://github.com/Andersen216)
+- 仓库：**<https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works>**（GitHub 主号：止川 @mjciywrgqdbqwdj4y718937；旧号公开项目已 fork 到止川）
+- 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937)
 - 品牌：**止川 / ZHICHUAN**
 - 项目：**10 个**（≤10）
 - 运行：`http://127.0.0.1:5173/`（dev server 运行中；桌面 Edge 已打开）
@@ -29,7 +29,7 @@
 
 - 固定项目价 / 阶段付款 / 平台担保；范围、交付物、修改轮次先文字确认。
 - 流程：需求拆解 → 方向样张 → 制作（阶段可看）→ 验收交付。
-- 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [@Andersen216](https://github.com/Andersen216) · 作品集 <http://101.37.64.151:8090/>
+- 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937) · 作品集 <http://101.37.64.151:8090/>
 - 发邮件请带：**项目类型 + 期望时间 + 预算 + 参考**；有参考图/竞品/上线时间会更快。
 
 **案例口径（重要，不混着说）**
@@ -155,7 +155,7 @@
 - 百川：`node test/smoke.mjs` 79 通过 / 0 失败；真实浏览器完成接入/暂停/接管/日报/下载/重置/重启验证（公网 8096）。`n- 祎路：`node --test` 70/70；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200。`n- 字体：3 个 TTF（101 码位/字体）fontTools 静态校验 + Windows GDI/GDI+ + Edge 实测；来源审计一致。`n- 心链：e2e 25/25 全绿；线上 200。`n- 阿里云：8090 / 8096 / 9000 / 8091 / 80 公网 200；GitHub 新仓库 103.5MB 已推送。
 
 **已知 / 没做**
-- 微信 `18030472539` / 邮箱 `m18030472539@163.com` 已上线；GitHub `@Andersen216`；仓库 `@mjciywrgqdbqwdj4y718937/zhichuan-works`（已向 @Andersen216 发起转移请求）；本站已部署 `101.37.64.151:8090`。
+- 微信 `18030472539` / 邮箱 `m18030472539@163.com` 已上线；GitHub 主号：止川 `@mjciywrgqdbqwdj4y718937`（旧号 @Andersen216 的 3 个公开仓库已 fork 到止川；密码日志里没有，私有内容无法迁）；仓库 `@mjciywrgqdbqwdj4y718937/zhichuan-works`；本站已部署 `101.37.64.151:8090`。
 - 行迹 <http://101.37.64.151:9000/>、野火 <http://101.37.64.151:8091/>、鲸屿官网 <http://101.37.64.151/> 已在阿里云公网可访问（本轮实测 200）；本地 8787 原有进程未动。
 - 百川：已升级为 Node 零依赖后端 + JSON API + data 持久化 + 实时模拟（公网 8096）；看板数字来自 API，刷新/重启不丢状态；仍是「演示种子 + 模拟事件」，不接真实社媒。公开 demo 无鉴权，请勿填敏感信息。
 - 祎路：已从 B 推进到可运行/可演示（70/70 测试；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200）；正式人设与公网 token 待确认，真实 WxPusher 推送未开启。
@@ -186,6 +186,7 @@
 3. 下一批：AI 办公室、Spatial Lab、汉州面具、别墅区。
 4. 3D 场景加 WebGL fallback；项目切换相机推进。
 5. 部署：`npm run build` 后上传 `dist/` 到 GitHub Pages / Vercel / Cloudflare Pages。
+
 
 
 
