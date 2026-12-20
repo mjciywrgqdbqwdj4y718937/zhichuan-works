@@ -1,4 +1,4 @@
-﻿# 止川 ZHICHUAN · Works
+# 止川 ZHICHUAN · Works
 
 > 止川的作品源码与可运行 Demo。  
 > 作品集：<http://101.37.64.151:8090/>  
@@ -31,7 +31,11 @@
 - **祎路**：70/70 测试；8788 聊天 + 8790 控制台跑通；真实 DeepSeek 聊天 200。正式人设、公网 token、真实 WxPusher 推送仍待确认。
 - **字体**：从“只有手册”推进到 3 个可安装展示字体（101 码位/字体：2 个自绘汉字 + 完整 ASCII），GDI / 浏览器实测通过。**不是完整中文字库**；原始手册里的粗圆/毛笔成品来自 SimHei/行楷派生或栅格，已排除，不冒充自绘。
 - **阿里云**：行迹 `:9000`、野火 `:8091`、鲸屿官网 `:80`、止川 `:8090`、百川 `:8096` 公网 200；无域名的 HTTP 直连 IP。
-- **GitHub**：对外统一用「止川」`@mjci...`；`zhichuan-works` 新仓库在止川名下；旧号 `@Andersen216` 的 3 个公开仓库已 fork 到止川（dsh-bili-whale / dsh-whale-girl-live2d / awesome-dsh-plugin）；旧号密码日志里没有，私有内容无法迁。
+- **GitHub**：对外统一用「止川」`@mjci...`；`zhichuan-works` 新仓库在止川名下；旧号 `@Andersen216` 的 3 个公开仓库已 fork 到止川：
+  - <https://github.com/mjciywrgqdbqwdj4y718937/dsh-bili-whale>
+  - <https://github.com/mjciywrgqdbqwdj4y718937/dsh-whale-girl-live2d>
+  - <https://github.com/mjciywrgqdbqwdj4y718937/awesome-dsh-plugin>
+  旧号密码日志里没有，私有内容无法迁；原仓库仍留在 @Andersen216，不影响止川使用。
 - **交互**：拖拽从 0.0056 降到 0.0030 rad/px（约 220px 一张卡），加释放惯性 + 取消拖拽不误触；按钮加按压 / 抬升 / 箭头位移 / 聚焦反馈。
 
 ## 商业合作 / 接单
@@ -79,4 +83,3 @@ python -m http.server 8899 --bind 127.0.0.1
 - 邮箱：`m18030472539@163.com`
 - GitHub：[止川](https://github.com/mjciywrgqdbqwdj4y718937)
 - 作品集：<http://101.37.64.151:8090/>
-

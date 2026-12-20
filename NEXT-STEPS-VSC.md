@@ -41,6 +41,9 @@
 - **域名 / HTTPS**：当前是 IP + 端口（8090 / 8096 / 9000 / 8091 / 80），没有域名、没有 TLS；有域名后建议 nginx 反代 + Let's Encrypt。
 - **阿里云安全**：`/opt/atlas` `/opt/wildfire` 之前已部署；本轮只补了 `/opt/zhichuan-works` + `zhichuan-web`（8090）、`baichuan-web`（8096）两个 systemd 服务。旧进程未动。
 
+- **GitHub 打不开**：Steam++ 加速器把 github.com 指到 127.0.0.1 + 证书不受信。临时方案：专用 Edge 配置 + 本机代理 18888（当前可用）；彻底修：管理员运行 `scripts/fix-github-hosts.ps1`，或 Steam++ 里关掉 GitHub 加速。
+- **个人资料**：账号名已是「止川」；bio/blog/hireable 需 `gh auth refresh -h github.com -s user` 后再 PATCH。
+
 ## 6. 作品集本身（`D:\DSH视频\zhichuan-studio`）
 
 - 已加：滚轮可下滑、ARCHIVE 区、案例画廊/视频/键盘/复制链接、Orbit hover、WebGL fallback、BENCH、联系区、拖拽惯性与按钮反馈。
@@ -56,4 +59,5 @@ cd D:\DSH视频\landing; node server.mjs --port 8796
 cd C:\Users\MN\Documents\deepseek-harness\default-workspace\huilang-build; node e2e.js   # 需 8899 静态服务
 cd C:\Users\MN\Documents\deepseek-harness\default-workspace\chat-companion-console; node --test
 ```
+
 
