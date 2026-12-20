@@ -1,4 +1,12 @@
-﻿# 止川空间档案 · 迭代记录
+# 止川空间档案 · 迭代记录
+
+## v3.4 — 接商单版（2026-12-21）
+
+- **首屏商业 CTA**：新增「聊一个项目 ↗」+「2026 · 开放商业合作」，点入 CONTACT。
+- **联系区商业文案**：lede 改为「开放商业合作：网页产品 / 品牌视觉 / 动态影像 / AI 3D」；新增 `contact-terms`：合作方式（固定项目价 / 阶段付款 / 平台担保）、交付（可上线网页 / 源码 / 源文件 / 成片 / 部署说明）、版权口径（课程/合作/概念仅作能力展示；客户项目按合同授权）。
+- **Studio CTA** 改为 `OPEN FOR PROJECTS / 2026`。
+- **README** 新增「商业合作 / 接单」章节：可接方向、交付、合作方式、发邮件模板、案例口径（课程 / 合作 / 概念 / 演示不冒充商业客户案例）。
+- **GitHub**：仓库仍在 `@mjci.../zhichuan-works`；`@Andersen216` 转移请求已发但个人号尚未接受（`Andersen216/zhichuan-works` 404；再次转移报「Repository has already been taken」，疑似有待接受/占名）；需个人号接受或给 PAT。
 
 ## v3.3 — 多线交付（2026-12-21）
 
@@ -47,4 +55,3 @@
 - 全新目录 `zhichuan-studio`；React 19 + Vite 8 + Three.js 0.187。
 - ORBIT / INDEX / STUDIO / CONTACT + 案例抽屉 + 命令面板 + 需求构建器；3D 轨道可拖拽/滚轮/键盘/卡片点击；10 项目（v3 起）。
 - 前沿参考：Recent（原 Godly）、Awwwards Portfolio、Antigravity、2026 交互趋势。
-

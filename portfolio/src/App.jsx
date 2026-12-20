@@ -157,7 +157,7 @@ function Header({ view, navigate, onPalette, menuOpen, setMenuOpen }) {
   );
 }
 
-function OrbitView({ filter, setFilter, orbitList, counts, openCase }) {
+function OrbitView({ filter, setFilter, orbitList, counts, openCase, navigate }) {
   return (
     <section className="orbit-view view-enter" aria-label="3D 项目轨道">
       <div className="orbit-bg" aria-hidden="true">
@@ -178,6 +178,10 @@ function OrbitView({ filter, setFilter, orbitList, counts, openCase }) {
           <span><b>{String(counts.all).padStart(2, '0')}</b> PROJECTS</span>
           <span><b>2026</b> EDITION</span>
           <span><b>DESIGN × ENGINEERING</b></span>
+        </div>
+        <div className="orbit-cta">
+          <button type="button" className="solid-btn" onClick={() => navigate('contact')} data-cursor="link">聊一个项目 <span>↗</span></button>
+          <span className="orbit-avail"><i />2026 · 开放商业合作</span>
         </div>
       </div>
 
@@ -404,7 +408,7 @@ function StudioView({ navigate }) {
       </div>
 
       <div className="studio-cta">
-        <p className="eyebrow"><span className="pulse" />NEXT / 2026</p>
+        <p className="eyebrow"><span className="pulse" />OPEN FOR PROJECTS / 2026</p>
         <h2>有一个想做的项目？<br /><span className="blue">先把它做出来。</span></h2>
         <button type="button" className="solid-btn big" onClick={() => navigate('contact')} data-cursor="link">开始聊 <span>↗</span></button>
       </div>
@@ -443,7 +447,7 @@ function ContactView() {
       <div className="contact-head">
         <p className="eyebrow light"><span className="pulse acid" />START A PROJECT / 2026</p>
         <h1>把下一个想法，<br />做成<span>会跑的东西</span>。</h1>
-        <p className="contact-lede">网页产品、品牌视觉、动态影像，或者一个还只有一句话的念头——先把范围缩小，再把它做出来。</p>
+        <p className="contact-lede">开放商业合作：网页产品、品牌视觉、动态影像、AI 3D，或者一个还只有一句话的念头——先把范围缩小，再把它做出来。</p>
       </div>
 
       <div className="brief-grid">
@@ -502,8 +506,14 @@ function ContactView() {
             <div><span>邮箱</span><a href="mailto:m18030472539@163.com" data-cursor="link">m18030472539@163.com ↗</a></div>
             <div><span>常驻</span><strong>中国 · UTC+8</strong></div>
           </div>
-          <p className="cc-note">微信同号；发邮件请带上「项目类型 + 期望时间 + 预算」。合作走平台担保或预付定金，需求与修改轮次以文字确认为准。</p>
+          <p className="cc-note">微信同号；发邮件请带上「项目类型 + 期望时间 + 预算」。合作走平台担保或预付定金，需求与修改轮次以文字确认为准。案例中的课程 / 合作 / 概念项目仅作能力展示；客户项目按合同约定归属与授权。</p>
         </aside>
+      </div>
+
+      <div className="contact-terms">
+        <div><span>合作方式</span><strong>固定项目价 · 阶段付款 · 平台担保</strong></div>
+        <div><span>交付</span><strong>可上线网页 / 源码 / 源文件 / 成片 / 部署说明</strong></div>
+        <div><span>版权口径</span><strong>课程、合作与概念案例仅作能力展示；客户项目按合同授权</strong></div>
       </div>
     </section>
   );
@@ -796,7 +806,7 @@ export default function App() {
 
       {view === 'orbit' && (
         <>
-          <OrbitView filter={filter} setFilter={setFilter} orbitList={orbitList} counts={counts} openCase={openCase} />
+          <OrbitView filter={filter} setFilter={setFilter} orbitList={orbitList} counts={counts} openCase={openCase} navigate={navigate} />
           <HomeArchive list={orbitList} openCase={openCase} navigate={navigate} />
         </>
       )}
