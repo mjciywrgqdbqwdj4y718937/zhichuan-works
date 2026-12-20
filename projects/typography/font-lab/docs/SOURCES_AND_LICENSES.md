@@ -40,7 +40,7 @@ D11797DB259ACF6FC46F222CE0E5ACA2B1E5A1928A80A5B70253523777BFE729  src/hw_font/ge
 | `glyph/bold_pack.svg`、`dual_a/b/c.svg`、`final_pack.svg`、`line_orig/str.svg`、`t1_orig/t2_skeleton/t3_final/t4_compare.svg`、`v2_*.svg`、`wire*.svg`、`plan1.svg`、`xiao_grid.svg`、`xiao_mian.svg`、`grid.svg`、`rules3.svg` 等 | 对应脚本 `glyph_bold.py`、`glyph_dual.py`、`glyph_v2.py`、`glyph_wire*.py`、`grid_xiao.py`、`glyph_plan1.py` 均读取 `simsun.ttc`；`geo_a/geo_final` 是例外 | ❌ 宋体派生（`geo_*` 除外） | **未使用**；仅作设计过程参考 |
 | `font_system.html` 里的正文/标题 | Noto Serif SC / Noto Sans SC / KaiTi / Microsoft YaHei 等系统或开源字体 | 非自绘 | 手册排版用；未嵌入本字库 |
 
-**说明**：手册封面/章节里的大字「笑面」是 Noto Serif SC 排版（见 `font_system.html` 的 `font-family:"Noto Serif SC"`），不是自绘字；真正自绘的「笑面」是 `geo_final.svg` 的几何线稿（也是本字库字形来源）。`xtXingkai`（华文行楷）只出现在 coke 项目的 `plan_a/b.svg` 与手写稿里，未用于本字库。
+**说明**：手册封面/章节里的大字「笑面」是 Noto Serif SC 排版（见 `font_system.html` 的 `font-family:"Noto Serif SC"`），不是自绘字；真正自绘的「笑面」是 `geo_final.svg` 的几何线稿（也是本字库字形来源）。`STXingkai`（华文行楷）只出现在 coke 项目的 `plan_a/b.svg` 与手写稿里，未用于本字库。
 
 ## 3. coke_font（可乐）——哪些能转轮廓？
 
@@ -73,11 +73,10 @@ D11797DB259ACF6FC46F222CE0E5ACA2B1E5A1928A80A5B70253523777BFE729  src/hw_font/ge
 ## 6. 复核命令（可复现）
 
 ```powershell
-# 1) 验证 笑_fill / 面_fill 与 SimSun 逐字符一致
-python -c "import re; from fontTools.ttLib import TTFont; from fontTools.pens.svgPathPen import SVGPathPen; ..."   # 见 docs/VERIFICATION.md 第 5 节
-# 2) 验证 svg/gen_red.svg 与 SimHei 一致
-# 3) 验证快照哈希
-Get-FileHash D:\DSH视频\font-lab\src\**\*.svg -Algorithm SHA256
+$py = "C:\Users\MN\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe"
+cd D:\DSH视频\font-lab\build
+& $py provenance_check.py    # 一次跑完：笑_fill/面_fill vs SimSun、svg/gen_red.svg vs SimHei、
+                             # glyph/gen_red.svg 非字体派生、5 个快照 SHA-256 对照
 ```
 
-完整结果与回显见 `docs/VERIFICATION.md`。
+完整结果与回显见 `docs/VERIFICATION.md` §5 与 `docs/provenance_output.txt`。

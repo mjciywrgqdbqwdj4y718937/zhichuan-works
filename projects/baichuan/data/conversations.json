@@ -1,0 +1,1130 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20T17:01:30.631Z",
+  "items": [
+    {
+      "id": "conv_01",
+      "accountId": "acc_01",
+      "peer": {
+        "name": "林间有雾",
+        "verified": true
+      },
+      "auto": true,
+      "unread": 9,
+      "createdAt": "2026-12-20T16:54:05.969Z",
+      "messages": [
+        {
+          "id": "msg_seed_01",
+          "from": "sys",
+          "text": "会话已按规则接管 · 人设：温和克制",
+          "at": "2026-12-20T16:54:05.969Z"
+        },
+        {
+          "id": "msg_seed_02",
+          "from": "them",
+          "text": "那条视频里的猫是布偶吗？",
+          "at": "2026-12-20T16:54:45.969Z",
+          "answered": true
+        },
+        {
+          "id": "msg_seed_03",
+          "from": "me",
+          "text": "是布偶，蓝双色，两岁半。眼线偏深的那只。",
+          "at": "2026-12-20T16:54:49.169Z",
+          "auto": true,
+          "responseMs": 3200
+        },
+        {
+          "id": "msg_seed_04",
+          "from": "them",
+          "text": "你居然记得这么细",
+          "at": "2026-12-20T16:57:05.969Z",
+          "answered": true
+        },
+        {
+          "id": "msg_seed_05",
+          "from": "me",
+          "text": "看过的都记着。想看它小时候的样子吗，我翻一下相册。",
+          "at": "2026-12-20T16:57:09.169Z",
+          "auto": true,
+          "responseMs": 3200
+        },
+        {
+          "id": "msg_0001",
+          "from": "them",
+          "text": "那发我看看呀",
+          "at": "2026-12-20T16:59:06.273Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 1,
+          "repliedBy": "auto",
+          "responseMs": 3012,
+          "repliedAt": "2026-12-20T16:59:09.285Z"
+        },
+        {
+          "id": "msg_0003",
+          "from": "me",
+          "text": "稍等，我翻一下相册，找到就发你。",
+          "at": "2026-12-20T16:59:09.285Z",
+          "auto": true,
+          "responseMs": 3012
+        },
+        {
+          "id": "msg_0008",
+          "from": "them",
+          "text": "求一份完整清单",
+          "at": "2026-12-20T16:59:18.311Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 5,
+          "repliedBy": "auto",
+          "responseMs": 3013,
+          "repliedAt": "2026-12-20T16:59:21.324Z"
+        },
+        {
+          "id": "msg_0011",
+          "from": "me",
+          "text": "清单我整理好了，稍后发你一份，照着买不会踩坑。",
+          "at": "2026-12-20T16:59:21.324Z",
+          "auto": true,
+          "responseMs": 3013
+        },
+        {
+          "id": "msg_0016",
+          "from": "them",
+          "text": "新手入门要先买什么？",
+          "at": "2026-12-20T16:59:30.339Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 9,
+          "repliedBy": "auto",
+          "responseMs": 3003,
+          "repliedAt": "2026-12-20T16:59:33.342Z"
+        },
+        {
+          "id": "msg_0019",
+          "from": "me",
+          "text": "先买机身和一支定焦，别的都能后补，别一次买齐。",
+          "at": "2026-12-20T16:59:33.342Z",
+          "auto": true,
+          "responseMs": 3003
+        },
+        {
+          "id": "msg_0024",
+          "from": "them",
+          "text": "这期用的什么滤镜？",
+          "at": "2026-12-20T16:59:42.370Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 2,
+          "repliedBy": "auto",
+          "responseMs": 3010,
+          "repliedAt": "2026-12-20T16:59:45.380Z"
+        },
+        {
+          "id": "msg_0027",
+          "from": "me",
+          "text": "用的暖调胶片，参数我整理在置顶评论里，直接抄。",
+          "at": "2026-12-20T16:59:45.380Z",
+          "auto": true,
+          "responseMs": 3010
+        },
+        {
+          "id": "msg_0032",
+          "from": "them",
+          "text": "可以合作吗，怎么收费？",
+          "at": "2026-12-20T16:59:54.389Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 6,
+          "repliedBy": "auto",
+          "responseMs": 3010,
+          "repliedAt": "2026-12-20T16:59:57.399Z"
+        },
+        {
+          "id": "msg_0035",
+          "from": "me",
+          "text": "可以合作。报价和档期我发你，方便留个邮箱吗？",
+          "at": "2026-12-20T16:59:57.399Z",
+          "auto": true,
+          "responseMs": 3010
+        },
+        {
+          "id": "msg_0040",
+          "from": "them",
+          "text": "还有库存吗？",
+          "at": "2026-12-20T17:00:06.436Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 10,
+          "repliedBy": "auto",
+          "responseMs": 3002,
+          "repliedAt": "2026-12-20T17:00:09.438Z"
+        },
+        {
+          "id": "msg_0043",
+          "from": "me",
+          "text": "还有少量库存，我让仓库帮你留一份，今天下单能发。",
+          "at": "2026-12-20T17:00:09.438Z",
+          "auto": true,
+          "responseMs": 3002
+        },
+        {
+          "id": "msg_0048",
+          "from": "them",
+          "text": "链接能发我一下吗？",
+          "at": "2026-12-20T17:00:18.455Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 3,
+          "repliedBy": "auto",
+          "responseMs": 3003,
+          "repliedAt": "2026-12-20T17:00:21.458Z"
+        },
+        {
+          "id": "msg_0051",
+          "from": "me",
+          "text": "可以，我放在主页置顶了，点进去就能看到。",
+          "at": "2026-12-20T17:00:21.458Z",
+          "auto": true,
+          "responseMs": 3003
+        },
+        {
+          "id": "msg_0056",
+          "from": "them",
+          "text": "下次更新是什么时候？",
+          "at": "2026-12-20T17:00:30.468Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 7,
+          "repliedBy": "auto",
+          "responseMs": 3009,
+          "repliedAt": "2026-12-20T17:00:33.477Z"
+        },
+        {
+          "id": "msg_0059",
+          "from": "me",
+          "text": "周四晚上八点更新，这期拍的是旧物改造。",
+          "at": "2026-12-20T17:00:33.477Z",
+          "auto": true,
+          "responseMs": 3009
+        },
+        {
+          "id": "msg_0064",
+          "from": "them",
+          "text": "刚看到你的新号，先关注了。平时都发什么？",
+          "at": "2026-12-20T17:00:42.509Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 0,
+          "repliedBy": "auto",
+          "responseMs": 3004,
+          "repliedAt": "2026-12-20T17:00:45.513Z"
+        },
+        {
+          "id": "msg_0067",
+          "from": "me",
+          "text": "谢谢关注～ 这里主要更日常和幕后，每周四晚八点见。",
+          "at": "2026-12-20T17:00:45.513Z",
+          "auto": true,
+          "responseMs": 3004
+        },
+        {
+          "id": "msg_0072",
+          "from": "them",
+          "text": "周末还营业吗？",
+          "at": "2026-12-20T17:00:54.532Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 4,
+          "repliedBy": "auto",
+          "responseMs": 3012,
+          "repliedAt": "2026-12-20T17:00:57.544Z"
+        },
+        {
+          "id": "msg_0075",
+          "from": "me",
+          "text": "周末正常营业，下午两点到晚上九点，来之前不用预约。",
+          "at": "2026-12-20T17:00:57.544Z",
+          "auto": true,
+          "responseMs": 3012
+        },
+        {
+          "id": "msg_0080",
+          "from": "them",
+          "text": "视频里那家店叫什么？",
+          "at": "2026-12-20T17:01:06.550Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 8,
+          "repliedBy": "auto",
+          "responseMs": 3008,
+          "repliedAt": "2026-12-20T17:01:09.558Z"
+        },
+        {
+          "id": "msg_0083",
+          "from": "me",
+          "text": "叫巷口咖啡，地址在视频简介里，报我名字有折扣。",
+          "at": "2026-12-20T17:01:09.558Z",
+          "auto": true,
+          "responseMs": 3008
+        },
+        {
+          "id": "msg_0088",
+          "from": "them",
+          "text": "那发我看看呀",
+          "at": "2026-12-20T17:01:18.590Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 1,
+          "repliedBy": "auto",
+          "responseMs": 3012,
+          "repliedAt": "2026-12-20T17:01:21.602Z"
+        },
+        {
+          "id": "msg_0091",
+          "from": "me",
+          "text": "稍等，我翻一下相册，找到就发你。",
+          "at": "2026-12-20T17:01:21.602Z",
+          "auto": true,
+          "responseMs": 3012
+        },
+        {
+          "id": "msg_0096",
+          "from": "them",
+          "text": "求一份完整清单",
+          "at": "2026-12-20T17:01:30.628Z",
+          "answered": false,
+          "status": "pending",
+          "replyIndex": 5
+        }
+      ],
+      "lastAt": "2026-12-20T17:01:30.628Z"
+    },
+    {
+      "id": "conv_02",
+      "accountId": "acc_01",
+      "peer": {
+        "name": "阿豆不加冰",
+        "verified": false
+      },
+      "auto": true,
+      "unread": 9,
+      "createdAt": "2026-12-20T16:54:45.969Z",
+      "messages": [
+        {
+          "id": "msg_seed_06",
+          "from": "sys",
+          "text": "会话已按规则接管 · 人设：温和克制",
+          "at": "2026-12-20T16:54:45.969Z"
+        },
+        {
+          "id": "msg_seed_07",
+          "from": "them",
+          "text": "合作报价发我一份",
+          "at": "2026-12-20T16:55:55.969Z",
+          "answered": true
+        },
+        {
+          "id": "msg_seed_08",
+          "from": "me",
+          "text": "收到，我把报价单和档期一起发你，稍等。",
+          "at": "2026-12-20T16:55:59.069Z",
+          "auto": true,
+          "responseMs": 3100
+        },
+        {
+          "id": "msg_0002",
+          "from": "them",
+          "text": "这期用的什么滤镜？",
+          "at": "2026-12-20T16:59:09.285Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 2,
+          "repliedBy": "auto",
+          "responseMs": 3006,
+          "repliedAt": "2026-12-20T16:59:12.291Z"
+        },
+        {
+          "id": "msg_0005",
+          "from": "me",
+          "text": "用的暖调胶片，参数我整理在置顶评论里，直接抄。",
+          "at": "2026-12-20T16:59:12.291Z",
+          "auto": true,
+          "responseMs": 3006
+        },
+        {
+          "id": "msg_0010",
+          "from": "them",
+          "text": "可以合作吗，怎么收费？",
+          "at": "2026-12-20T16:59:21.324Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 6,
+          "repliedBy": "auto",
+          "responseMs": 3011,
+          "repliedAt": "2026-12-20T16:59:24.335Z"
+        },
+        {
+          "id": "msg_0013",
+          "from": "me",
+          "text": "可以合作。报价和档期我发你，方便留个邮箱吗？",
+          "at": "2026-12-20T16:59:24.335Z",
+          "auto": true,
+          "responseMs": 3011
+        },
+        {
+          "id": "msg_0018",
+          "from": "them",
+          "text": "还有库存吗？",
+          "at": "2026-12-20T16:59:33.342Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 10,
+          "repliedBy": "auto",
+          "responseMs": 3010,
+          "repliedAt": "2026-12-20T16:59:36.352Z"
+        },
+        {
+          "id": "msg_0021",
+          "from": "me",
+          "text": "还有少量库存，我让仓库帮你留一份，今天下单能发。",
+          "at": "2026-12-20T16:59:36.352Z",
+          "auto": true,
+          "responseMs": 3010
+        },
+        {
+          "id": "msg_0026",
+          "from": "them",
+          "text": "链接能发我一下吗？",
+          "at": "2026-12-20T16:59:45.380Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 3,
+          "repliedBy": "auto",
+          "responseMs": 3006,
+          "repliedAt": "2026-12-20T16:59:48.386Z"
+        },
+        {
+          "id": "msg_0029",
+          "from": "me",
+          "text": "可以，我放在主页置顶了，点进去就能看到。",
+          "at": "2026-12-20T16:59:48.386Z",
+          "auto": true,
+          "responseMs": 3006
+        },
+        {
+          "id": "msg_0034",
+          "from": "them",
+          "text": "下次更新是什么时候？",
+          "at": "2026-12-20T16:59:57.399Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 7,
+          "repliedBy": "auto",
+          "responseMs": 3013,
+          "repliedAt": "2026-12-20T17:00:00.412Z"
+        },
+        {
+          "id": "msg_0037",
+          "from": "me",
+          "text": "周四晚上八点更新，这期拍的是旧物改造。",
+          "at": "2026-12-20T17:00:00.412Z",
+          "auto": true,
+          "responseMs": 3013
+        },
+        {
+          "id": "msg_0042",
+          "from": "them",
+          "text": "刚看到你的新号，先关注了。平时都发什么？",
+          "at": "2026-12-20T17:00:09.438Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 0,
+          "repliedBy": "auto",
+          "responseMs": 3000,
+          "repliedAt": "2026-12-20T17:00:12.438Z"
+        },
+        {
+          "id": "msg_0045",
+          "from": "me",
+          "text": "谢谢关注～ 这里主要更日常和幕后，每周四晚八点见。",
+          "at": "2026-12-20T17:00:12.438Z",
+          "auto": true,
+          "responseMs": 3000
+        },
+        {
+          "id": "msg_0050",
+          "from": "them",
+          "text": "周末还营业吗？",
+          "at": "2026-12-20T17:00:21.458Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 4,
+          "repliedBy": "auto",
+          "responseMs": 3004,
+          "repliedAt": "2026-12-20T17:00:24.462Z"
+        },
+        {
+          "id": "msg_0053",
+          "from": "me",
+          "text": "周末正常营业，下午两点到晚上九点，来之前不用预约。",
+          "at": "2026-12-20T17:00:24.462Z",
+          "auto": true,
+          "responseMs": 3004
+        },
+        {
+          "id": "msg_0058",
+          "from": "them",
+          "text": "视频里那家店叫什么？",
+          "at": "2026-12-20T17:00:33.477Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 8,
+          "repliedBy": "auto",
+          "responseMs": 3015,
+          "repliedAt": "2026-12-20T17:00:36.492Z"
+        },
+        {
+          "id": "msg_0061",
+          "from": "me",
+          "text": "叫巷口咖啡，地址在视频简介里，报我名字有折扣。",
+          "at": "2026-12-20T17:00:36.492Z",
+          "auto": true,
+          "responseMs": 3015
+        },
+        {
+          "id": "msg_0066",
+          "from": "them",
+          "text": "那发我看看呀",
+          "at": "2026-12-20T17:00:45.513Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 1,
+          "repliedBy": "auto",
+          "responseMs": 3007,
+          "repliedAt": "2026-12-20T17:00:48.520Z"
+        },
+        {
+          "id": "msg_0069",
+          "from": "me",
+          "text": "稍等，我翻一下相册，找到就发你。",
+          "at": "2026-12-20T17:00:48.520Z",
+          "auto": true,
+          "responseMs": 3007
+        },
+        {
+          "id": "msg_0074",
+          "from": "them",
+          "text": "求一份完整清单",
+          "at": "2026-12-20T17:00:57.544Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 5,
+          "repliedBy": "auto",
+          "responseMs": 3001,
+          "repliedAt": "2026-12-20T17:01:00.545Z"
+        },
+        {
+          "id": "msg_0077",
+          "from": "me",
+          "text": "清单我整理好了，稍后发你一份，照着买不会踩坑。",
+          "at": "2026-12-20T17:01:00.545Z",
+          "auto": true,
+          "responseMs": 3001
+        },
+        {
+          "id": "msg_0082",
+          "from": "them",
+          "text": "新手入门要先买什么？",
+          "at": "2026-12-20T17:01:09.558Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 9,
+          "repliedBy": "auto",
+          "responseMs": 3012,
+          "repliedAt": "2026-12-20T17:01:12.570Z"
+        },
+        {
+          "id": "msg_0085",
+          "from": "me",
+          "text": "先买机身和一支定焦，别的都能后补，别一次买齐。",
+          "at": "2026-12-20T17:01:12.570Z",
+          "auto": true,
+          "responseMs": 3012
+        },
+        {
+          "id": "msg_0090",
+          "from": "them",
+          "text": "这期用的什么滤镜？",
+          "at": "2026-12-20T17:01:21.602Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 2,
+          "repliedBy": "auto",
+          "responseMs": 3009,
+          "repliedAt": "2026-12-20T17:01:24.611Z"
+        },
+        {
+          "id": "msg_0093",
+          "from": "me",
+          "text": "用的暖调胶片，参数我整理在置顶评论里，直接抄。",
+          "at": "2026-12-20T17:01:24.611Z",
+          "auto": true,
+          "responseMs": 3009
+        }
+      ],
+      "lastAt": "2026-12-20T17:01:24.611Z"
+    },
+    {
+      "id": "conv_03",
+      "accountId": "acc_02",
+      "peer": {
+        "name": "夜里三点睡",
+        "verified": false
+      },
+      "auto": true,
+      "unread": 9,
+      "createdAt": "2026-12-20T16:53:05.969Z",
+      "messages": [
+        {
+          "id": "msg_seed_09",
+          "from": "sys",
+          "text": "会话已按规则接管 · 人设：理性松弛",
+          "at": "2026-12-20T16:53:05.969Z"
+        },
+        {
+          "id": "msg_seed_10",
+          "from": "them",
+          "text": "第三期的分镜有吗",
+          "at": "2026-12-20T16:54:25.969Z",
+          "answered": true
+        },
+        {
+          "id": "msg_seed_11",
+          "from": "me",
+          "text": "有，第三期分镜昨晚定稿，我发你确认。",
+          "at": "2026-12-20T16:54:29.069Z",
+          "auto": true,
+          "responseMs": 3100
+        },
+        {
+          "id": "msg_0004",
+          "from": "them",
+          "text": "链接能发我一下吗？",
+          "at": "2026-12-20T16:59:12.291Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 3,
+          "repliedBy": "auto",
+          "responseMs": 3006,
+          "repliedAt": "2026-12-20T16:59:15.297Z"
+        },
+        {
+          "id": "msg_0007",
+          "from": "me",
+          "text": "可以，我放在主页置顶了，点进去就能看到。",
+          "at": "2026-12-20T16:59:15.297Z",
+          "auto": true,
+          "responseMs": 3006
+        },
+        {
+          "id": "msg_0012",
+          "from": "them",
+          "text": "下次更新是什么时候？",
+          "at": "2026-12-20T16:59:24.335Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 7,
+          "repliedBy": "auto",
+          "responseMs": 3004,
+          "repliedAt": "2026-12-20T16:59:27.339Z"
+        },
+        {
+          "id": "msg_0015",
+          "from": "me",
+          "text": "周四晚上八点更新，这期拍的是旧物改造。",
+          "at": "2026-12-20T16:59:27.339Z",
+          "auto": true,
+          "responseMs": 3004
+        },
+        {
+          "id": "msg_0020",
+          "from": "them",
+          "text": "刚看到你的新号，先关注了。平时都发什么？",
+          "at": "2026-12-20T16:59:36.352Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 0,
+          "repliedBy": "auto",
+          "responseMs": 3013,
+          "repliedAt": "2026-12-20T16:59:39.365Z"
+        },
+        {
+          "id": "msg_0023",
+          "from": "me",
+          "text": "谢谢关注～ 这里主要更日常和幕后，每周四晚八点见。",
+          "at": "2026-12-20T16:59:39.365Z",
+          "auto": true,
+          "responseMs": 3013
+        },
+        {
+          "id": "msg_0028",
+          "from": "them",
+          "text": "周末还营业吗？",
+          "at": "2026-12-20T16:59:48.386Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 4,
+          "repliedBy": "auto",
+          "responseMs": 3002,
+          "repliedAt": "2026-12-20T16:59:51.388Z"
+        },
+        {
+          "id": "msg_0031",
+          "from": "me",
+          "text": "周末正常营业，下午两点到晚上九点，来之前不用预约。",
+          "at": "2026-12-20T16:59:51.388Z",
+          "auto": true,
+          "responseMs": 3002
+        },
+        {
+          "id": "msg_0036",
+          "from": "them",
+          "text": "视频里那家店叫什么？",
+          "at": "2026-12-20T17:00:00.412Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 8,
+          "repliedBy": "auto",
+          "responseMs": 3015,
+          "repliedAt": "2026-12-20T17:00:03.427Z"
+        },
+        {
+          "id": "msg_0039",
+          "from": "me",
+          "text": "叫巷口咖啡，地址在视频简介里，报我名字有折扣。",
+          "at": "2026-12-20T17:00:03.427Z",
+          "auto": true,
+          "responseMs": 3015
+        },
+        {
+          "id": "msg_0044",
+          "from": "them",
+          "text": "那发我看看呀",
+          "at": "2026-12-20T17:00:12.438Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 1,
+          "repliedBy": "auto",
+          "responseMs": 3008,
+          "repliedAt": "2026-12-20T17:00:15.446Z"
+        },
+        {
+          "id": "msg_0047",
+          "from": "me",
+          "text": "稍等，我翻一下相册，找到就发你。",
+          "at": "2026-12-20T17:00:15.446Z",
+          "auto": true,
+          "responseMs": 3008
+        },
+        {
+          "id": "msg_0052",
+          "from": "them",
+          "text": "求一份完整清单",
+          "at": "2026-12-20T17:00:24.462Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 5,
+          "repliedBy": "auto",
+          "responseMs": 3005,
+          "repliedAt": "2026-12-20T17:00:27.467Z"
+        },
+        {
+          "id": "msg_0055",
+          "from": "me",
+          "text": "清单我整理好了，稍后发你一份，照着买不会踩坑。",
+          "at": "2026-12-20T17:00:27.467Z",
+          "auto": true,
+          "responseMs": 3005
+        },
+        {
+          "id": "msg_0060",
+          "from": "them",
+          "text": "新手入门要先买什么？",
+          "at": "2026-12-20T17:00:36.492Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 9,
+          "repliedBy": "auto",
+          "responseMs": 3014,
+          "repliedAt": "2026-12-20T17:00:39.506Z"
+        },
+        {
+          "id": "msg_0063",
+          "from": "me",
+          "text": "先买机身和一支定焦，别的都能后补，别一次买齐。",
+          "at": "2026-12-20T17:00:39.506Z",
+          "auto": true,
+          "responseMs": 3014
+        },
+        {
+          "id": "msg_0068",
+          "from": "them",
+          "text": "这期用的什么滤镜？",
+          "at": "2026-12-20T17:00:48.520Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 2,
+          "repliedBy": "auto",
+          "responseMs": 3002,
+          "repliedAt": "2026-12-20T17:00:51.522Z"
+        },
+        {
+          "id": "msg_0071",
+          "from": "me",
+          "text": "用的暖调胶片，参数我整理在置顶评论里，直接抄。",
+          "at": "2026-12-20T17:00:51.522Z",
+          "auto": true,
+          "responseMs": 3002
+        },
+        {
+          "id": "msg_0076",
+          "from": "them",
+          "text": "可以合作吗，怎么收费？",
+          "at": "2026-12-20T17:01:00.545Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 6,
+          "repliedBy": "auto",
+          "responseMs": 3001,
+          "repliedAt": "2026-12-20T17:01:03.546Z"
+        },
+        {
+          "id": "msg_0079",
+          "from": "me",
+          "text": "可以合作。报价和档期我发你，方便留个邮箱吗？",
+          "at": "2026-12-20T17:01:03.546Z",
+          "auto": true,
+          "responseMs": 3001
+        },
+        {
+          "id": "msg_0084",
+          "from": "them",
+          "text": "还有库存吗？",
+          "at": "2026-12-20T17:01:12.570Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 10,
+          "repliedBy": "auto",
+          "responseMs": 3015,
+          "repliedAt": "2026-12-20T17:01:15.585Z"
+        },
+        {
+          "id": "msg_0087",
+          "from": "me",
+          "text": "还有少量库存，我让仓库帮你留一份，今天下单能发。",
+          "at": "2026-12-20T17:01:15.585Z",
+          "auto": true,
+          "responseMs": 3015
+        },
+        {
+          "id": "msg_0092",
+          "from": "them",
+          "text": "链接能发我一下吗？",
+          "at": "2026-12-20T17:01:24.611Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 3,
+          "repliedBy": "auto",
+          "responseMs": 3010,
+          "repliedAt": "2026-12-20T17:01:27.621Z"
+        },
+        {
+          "id": "msg_0095",
+          "from": "me",
+          "text": "可以，我放在主页置顶了，点进去就能看到。",
+          "at": "2026-12-20T17:01:27.621Z",
+          "auto": true,
+          "responseMs": 3010
+        }
+      ],
+      "lastAt": "2026-12-20T17:01:27.621Z"
+    },
+    {
+      "id": "conv_04",
+      "accountId": "acc_02",
+      "peer": {
+        "name": "旧书店的猫",
+        "verified": false
+      },
+      "auto": true,
+      "unread": 9,
+      "createdAt": "2026-12-20T16:51:45.969Z",
+      "messages": [
+        {
+          "id": "msg_seed_12",
+          "from": "sys",
+          "text": "会话已按规则接管 · 人设：理性松弛",
+          "at": "2026-12-20T16:51:45.969Z"
+        },
+        {
+          "id": "msg_seed_13",
+          "from": "them",
+          "text": "明天几点发比较好",
+          "at": "2026-12-20T16:53:05.969Z",
+          "answered": true
+        },
+        {
+          "id": "msg_seed_14",
+          "from": "me",
+          "text": "按最近的数据，明晚 21:00 后起量更稳。",
+          "at": "2026-12-20T16:53:09.069Z",
+          "auto": true,
+          "responseMs": 3100
+        },
+        {
+          "id": "msg_0006",
+          "from": "them",
+          "text": "周末还营业吗？",
+          "at": "2026-12-20T16:59:15.297Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 4,
+          "repliedBy": "auto",
+          "responseMs": 3014,
+          "repliedAt": "2026-12-20T16:59:18.311Z"
+        },
+        {
+          "id": "msg_0009",
+          "from": "me",
+          "text": "周末正常营业，下午两点到晚上九点，来之前不用预约。",
+          "at": "2026-12-20T16:59:18.311Z",
+          "auto": true,
+          "responseMs": 3014
+        },
+        {
+          "id": "msg_0014",
+          "from": "them",
+          "text": "视频里那家店叫什么？",
+          "at": "2026-12-20T16:59:27.339Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 8,
+          "repliedBy": "auto",
+          "responseMs": 3000,
+          "repliedAt": "2026-12-20T16:59:30.339Z"
+        },
+        {
+          "id": "msg_0017",
+          "from": "me",
+          "text": "叫巷口咖啡，地址在视频简介里，报我名字有折扣。",
+          "at": "2026-12-20T16:59:30.339Z",
+          "auto": true,
+          "responseMs": 3000
+        },
+        {
+          "id": "msg_0022",
+          "from": "them",
+          "text": "那发我看看呀",
+          "at": "2026-12-20T16:59:39.365Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 1,
+          "repliedBy": "auto",
+          "responseMs": 3005,
+          "repliedAt": "2026-12-20T16:59:42.370Z"
+        },
+        {
+          "id": "msg_0025",
+          "from": "me",
+          "text": "稍等，我翻一下相册，找到就发你。",
+          "at": "2026-12-20T16:59:42.370Z",
+          "auto": true,
+          "responseMs": 3005
+        },
+        {
+          "id": "msg_0030",
+          "from": "them",
+          "text": "求一份完整清单",
+          "at": "2026-12-20T16:59:51.388Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 5,
+          "repliedBy": "auto",
+          "responseMs": 3001,
+          "repliedAt": "2026-12-20T16:59:54.389Z"
+        },
+        {
+          "id": "msg_0033",
+          "from": "me",
+          "text": "清单我整理好了，稍后发你一份，照着买不会踩坑。",
+          "at": "2026-12-20T16:59:54.389Z",
+          "auto": true,
+          "responseMs": 3001
+        },
+        {
+          "id": "msg_0038",
+          "from": "them",
+          "text": "新手入门要先买什么？",
+          "at": "2026-12-20T17:00:03.427Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 9,
+          "repliedBy": "auto",
+          "responseMs": 3009,
+          "repliedAt": "2026-12-20T17:00:06.436Z"
+        },
+        {
+          "id": "msg_0041",
+          "from": "me",
+          "text": "先买机身和一支定焦，别的都能后补，别一次买齐。",
+          "at": "2026-12-20T17:00:06.436Z",
+          "auto": true,
+          "responseMs": 3009
+        },
+        {
+          "id": "msg_0046",
+          "from": "them",
+          "text": "这期用的什么滤镜？",
+          "at": "2026-12-20T17:00:15.446Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 2,
+          "repliedBy": "auto",
+          "responseMs": 3009,
+          "repliedAt": "2026-12-20T17:00:18.455Z"
+        },
+        {
+          "id": "msg_0049",
+          "from": "me",
+          "text": "用的暖调胶片，参数我整理在置顶评论里，直接抄。",
+          "at": "2026-12-20T17:00:18.455Z",
+          "auto": true,
+          "responseMs": 3009
+        },
+        {
+          "id": "msg_0054",
+          "from": "them",
+          "text": "可以合作吗，怎么收费？",
+          "at": "2026-12-20T17:00:27.467Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 6,
+          "repliedBy": "auto",
+          "responseMs": 3001,
+          "repliedAt": "2026-12-20T17:00:30.468Z"
+        },
+        {
+          "id": "msg_0057",
+          "from": "me",
+          "text": "可以合作。报价和档期我发你，方便留个邮箱吗？",
+          "at": "2026-12-20T17:00:30.468Z",
+          "auto": true,
+          "responseMs": 3001
+        },
+        {
+          "id": "msg_0062",
+          "from": "them",
+          "text": "还有库存吗？",
+          "at": "2026-12-20T17:00:39.506Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 10,
+          "repliedBy": "auto",
+          "responseMs": 3003,
+          "repliedAt": "2026-12-20T17:00:42.509Z"
+        },
+        {
+          "id": "msg_0065",
+          "from": "me",
+          "text": "还有少量库存，我让仓库帮你留一份，今天下单能发。",
+          "at": "2026-12-20T17:00:42.509Z",
+          "auto": true,
+          "responseMs": 3003
+        },
+        {
+          "id": "msg_0070",
+          "from": "them",
+          "text": "链接能发我一下吗？",
+          "at": "2026-12-20T17:00:51.522Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 3,
+          "repliedBy": "auto",
+          "responseMs": 3010,
+          "repliedAt": "2026-12-20T17:00:54.532Z"
+        },
+        {
+          "id": "msg_0073",
+          "from": "me",
+          "text": "可以，我放在主页置顶了，点进去就能看到。",
+          "at": "2026-12-20T17:00:54.532Z",
+          "auto": true,
+          "responseMs": 3010
+        },
+        {
+          "id": "msg_0078",
+          "from": "them",
+          "text": "下次更新是什么时候？",
+          "at": "2026-12-20T17:01:03.546Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 7,
+          "repliedBy": "auto",
+          "responseMs": 3004,
+          "repliedAt": "2026-12-20T17:01:06.550Z"
+        },
+        {
+          "id": "msg_0081",
+          "from": "me",
+          "text": "周四晚上八点更新，这期拍的是旧物改造。",
+          "at": "2026-12-20T17:01:06.550Z",
+          "auto": true,
+          "responseMs": 3004
+        },
+        {
+          "id": "msg_0086",
+          "from": "them",
+          "text": "刚看到你的新号，先关注了。平时都发什么？",
+          "at": "2026-12-20T17:01:15.585Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 0,
+          "repliedBy": "auto",
+          "responseMs": 3005,
+          "repliedAt": "2026-12-20T17:01:18.590Z"
+        },
+        {
+          "id": "msg_0089",
+          "from": "me",
+          "text": "谢谢关注～ 这里主要更日常和幕后，每周四晚八点见。",
+          "at": "2026-12-20T17:01:18.590Z",
+          "auto": true,
+          "responseMs": 3005
+        },
+        {
+          "id": "msg_0094",
+          "from": "them",
+          "text": "周末还营业吗？",
+          "at": "2026-12-20T17:01:27.621Z",
+          "answered": true,
+          "status": "answered",
+          "replyIndex": 4,
+          "repliedBy": "auto",
+          "responseMs": 3007,
+          "repliedAt": "2026-12-20T17:01:30.628Z"
+        },
+        {
+          "id": "msg_0097",
+          "from": "me",
+          "text": "周末正常营业，下午两点到晚上九点，来之前不用预约。",
+          "at": "2026-12-20T17:01:30.628Z",
+          "auto": true,
+          "responseMs": 3007
+        }
+      ],
+      "lastAt": "2026-12-20T17:01:30.628Z"
+    }
+  ]
+}

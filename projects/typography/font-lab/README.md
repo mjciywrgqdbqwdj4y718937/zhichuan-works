@@ -22,7 +22,7 @@ D:\DSH视频\font-lab\
 ├─ specimen\
 │   ├─ standalone.html             单文件样张（字体 base64 内嵌，双击即开，已实测）
 │   ├─ index.html                  样张（@font-face 引 ../fonts/*.ttf，需本地 HTTP）
-│   ├─ xiaomian-specimen.png       1440×6379 完整样张截图（Edge headless）
+│   ├─ xiaomian-specimen.png       1440×6401 完整样张截图（Edge headless）
 │   ├─ xiaomian-hero.png           1440×840 首屏（单色/彩色「笑面」+ SMILE FACE）
 │   └─ kele-block.png              1440×533 可乐红色区块（源 SVG ↔ 字库输出）
 ├─ build\                          可复现构建/校验脚本（见 §5）
@@ -94,6 +94,7 @@ cd D:\DSH视频\font-lab\build
 & $py build_xiaomian.py       # 2 个 Xiaomian TTF
 & $py build_kele.py           # 1 个 Kele TTF
 & $py verify.py               # 静态 + GDI/GDI+ → docs/verify_report.json
+& $py gdi_enum.py             # GDI 族名枚举：验证正常族名 + @竖排别名
 & $py provenance_check.py     # 来源审计 → docs/provenance_report.json
 & $py coverage.py             # 字符清单 → docs/COVERAGE.md + coverage.json
 & $py make_specimen.py        # specimen/index.html + standalone.html

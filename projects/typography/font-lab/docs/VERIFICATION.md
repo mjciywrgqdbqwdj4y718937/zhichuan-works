@@ -22,7 +22,7 @@
 | `fonts/XiaomianDisplay-Color.ttf` | 38,708 B | 106 glyphs / 101 cmap + COLR v0/CPAL | ✅ 全通过 | ✅ GDI 加载 + GDI+ 族名 `Xiaomian Display Color` | ✅ 100/100；Edge 正确渲染朱红笑弧与双瞳 |
 | `fonts/KeleDisplay-Regular.ttf` | 36,708 B | 102 glyphs / 101 cmap | ✅ 全通过 | ✅ GDI 加载 + GDI+ 族名 `Kele Display` | ✅ 100/100 |
 
-**“可安装”的证据边界**：未写入系统字体目录/注册表（遵守只写新目录）。已用 **GDI `AddFontResourceExW`（进程私有）+ GDI+ `PrivateFontCollection` 读取族名 + 浏览器 `@font-face` 实际渲染** 验证字体文件可被 Windows 字体栈与浏览器正确解析和加载；系统级安装步骤见 README，未执行。
+**“可安装”的证据边界**：未写入系统字体目录/注册表（遵守只写新目录）。已用 **GDI `AddFontResourceExW`（进程私有）+ GDI 族名枚举 + GDI+ `PrivateFontCollection` 读取族名 + 浏览器 `@font-face` 实际渲染** 验证字体文件可被 Windows 字体栈与浏览器正确解析和加载；系统级安装步骤见 README，未执行。
 
 ## 2. 静态校验（fontTools）
 
@@ -67,7 +67,15 @@ RESULT: ALL OK
 FA437D0D97B0FFA4BE84EC6AC86C99C7C95D723DF4DACE544F41E2DEBB04F84E  XiaomianDisplay-Regular.ttf
 ```
 
-> `AddFontResourceExW` 返回 2（>0 即加载成功；该 API 的返回值按 Windows 文档是加入的字体数，本机对三个 TTF 均返回 2，`RemoveFontResourceExW` 返回 1）。GDI+ 在独立 `powershell.exe` 进程中用 `PrivateFontCollection.AddFontFile` 读取，返回的族名与 name 表一致。
+> `AddFontResourceExW` 对三个 TTF 均返回 2、`RemoveFontResourceExW` 返回 1。**返回 2 不是异常**：`build/gdi_enum.py` 用 `EnumFontFamiliesExW` 枚举证实，Windows 把每个字体注册为两个族名——正常族名 + `@` 开头的竖排别名（CJK 字体的标准行为）：
+>
+> ```
+> XiaomianDisplay-Regular.ttf      AddFontResourceExW→2 | new GDI families: ['@Xiaomian Display', 'Xiaomian Display']
+> XiaomianDisplay-Color.ttf        AddFontResourceExW→2 | new GDI families: ['@Xiaomian Display Color', 'Xiaomian Display Color']
+> KeleDisplay-Regular.ttf          AddFontResourceExW→2 | new GDI families: ['@Kele Display', 'Kele Display']
+> ```
+>
+> `RemoveFontResourceExW` 之后三个族名均从 GDI 消失（`still visible: []`），没有持久化。GDI+ 在独立 `powershell.exe` 进程中用 `PrivateFontCollection.AddFontFile` 读取，返回的族名与 name 表一致。
 
 ## 3. 浏览器实测（Edge headless）
 
@@ -106,7 +114,7 @@ RESULT: ALL OK
 
 | 文件 | 尺寸 | 说明 |
 |---|---|---|
-| `specimen/xiaomian-specimen.png` | 1440×6379 | 完整样张（自动裁掉底部空白；来自 `standalone.html`，Edge headless 1440×6700 视口） |
+| `specimen/xiaomian-specimen.png` | 1440×6401 | 完整样张（自动裁掉底部空白；来自 `standalone.html`，Edge headless 1440×6700 视口） |
 | `specimen/xiaomian-hero.png` | 1440×840 | 首屏裁切：单色 + 彩色「笑面」、SMILE FACE、统计条 |
 | `specimen/kele-block.png` | 1440×533 | 可乐红色区块：源 SVG 与字库输出并排 |
 
@@ -168,6 +176,7 @@ cd D:\DSH视频\font-lab\build
 & $py build_xiaomian.py      # -> fonts/XiaomianDisplay-Regular.ttf, XiaomianDisplay-Color.ttf
 & $py build_kele.py          # -> fonts/KeleDisplay-Regular.ttf
 & $py verify.py              # 静态校验 + GDI/GDI+；写 docs/verify_report.json
+& $py gdi_enum.py            # GDI 族名枚举（解释 AddFontResourceExW 返回 2）
 & $py provenance_check.py    # 来源审计；写 docs/provenance_report.json
 & $py coverage.py            # 字符清单；写 docs/COVERAGE.md / coverage.json
 & $py make_specimen.py       # 写 specimen/index.html + standalone.html

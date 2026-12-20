@@ -1,0 +1,52 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-20T17:01:30.628Z",
+  "scanned": 13049,
+  "items": [
+    {
+      "rank": 1,
+      "topic": "城市夜骑",
+      "heat": 93,
+      "baseHeat": 92,
+      "changePct": 313,
+      "direction": "up",
+      "advice": "21:00 后起量，明日主推后移一小时"
+    },
+    {
+      "rank": 2,
+      "topic": "旧物改造",
+      "heat": 74,
+      "baseHeat": 74,
+      "changePct": 187,
+      "direction": "up",
+      "advice": "改造前后对比封面点击更高"
+    },
+    {
+      "rank": 3,
+      "topic": "一人食",
+      "heat": 57,
+      "baseHeat": 58,
+      "changePct": 96,
+      "direction": "up",
+      "advice": "工作日晚间 19:00 前后发布更稳"
+    },
+    {
+      "rank": 4,
+      "topic": "通勤穿搭",
+      "heat": 34,
+      "baseHeat": 36,
+      "changePct": 0,
+      "direction": "flat",
+      "advice": "热度持平，维持常规排期"
+    },
+    {
+      "rank": 5,
+      "topic": "老相机测评",
+      "heat": 23,
+      "baseHeat": 21,
+      "changePct": 12,
+      "direction": "down",
+      "advice": "热度回落，建议减少同类排期"
+    }
+  ]
+}
