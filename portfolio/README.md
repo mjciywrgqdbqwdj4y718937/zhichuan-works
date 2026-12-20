@@ -3,7 +3,7 @@
 一个**可交互的作品集产品**：React + Vite + Three.js；不是 PPT，不是长滚动静态页。
 新目录：`D:\DSH视频\zhichuan-studio`；旧 `D:\DSH视频\项目集`、`D:\GitHub-AIFilm\travel-site` 未改。
 
-- 品牌：**止川 / ZHICHUAN**
+- 线上：**<http://101.37.64.151:8090/>**（阿里云 ECS · systemd `zhichuan-web`）`n- 仓库：**<https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works>**`n- 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [@Andersen216](https://github.com/Andersen216)`n- 品牌：**止川 / ZHICHUAN**
 - 项目：**10 个**（≤10）
 - 运行：`http://127.0.0.1:5173/`（dev server 运行中；桌面 Edge 已打开）
 - VSC：新窗口打开 `zhichuan-studio`（当前 `src/App.jsx`）；旧窗口/旧项目未动
@@ -122,10 +122,10 @@
 - 百川/鲸屿本地站点、祎路预览、字体 shots 已实机/实文件查看。
 
 **已知 / 没做**
-- 联系区微信/邮箱仍「待补充」；GitHub `@Andersen216`。
-- 行迹/野火本地项目，未部署公网；临时服务已停（8788/8795；8787 原有进程未动）。
+- 微信 `18030472539` / 邮箱 `m18030472539@163.com` 已上线；GitHub `@Andersen216`；仓库 `@mjciywrgqdbqwdj4y718937/zhichuan-works`（已向 @Andersen216 发起转移请求）；本站已部署 `101.37.64.151:8090`。
+- 行迹 <http://101.37.64.151:9000/>、野火 <http://101.37.64.151:8091/>、鲸屿官网 <http://101.37.64.151/> 已在阿里云公网可访问（本轮实测 200）；本地 8787 原有进程未动。
 - 百川是单文件落地页，看板数字是**演示数据**，不含后端。
-- 祎路 B 状态：`data/` 与 `.env` 占位、SSH 授权过期；页内写明。
+- 祎路：已从 B 推进到可运行/可演示（70/70 测试；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200）；正式人设与公网 token 待确认，真实 WxPusher 推送未开启。
 - 字体是两本手册 + 自绘 2 个字形，不是完整 .otf 字库。
 - 心链 e2e 25/25 这轮未复跑，仅实机验证可用。
 - 3D WebGL 在禁用 WebGL 的极端环境无静态 fallback。
@@ -153,5 +153,6 @@
 3. 下一批：AI 办公室、Spatial Lab、汉州面具、别墅区。
 4. 3D 场景加 WebGL fallback；项目切换相机推进。
 5. 部署：`npm run build` 后上传 `dist/` 到 GitHub Pages / Vercel / Cloudflare Pages。
+
 
 

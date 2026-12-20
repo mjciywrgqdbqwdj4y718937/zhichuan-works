@@ -496,6 +496,8 @@ function ContactView() {
           <p className="cc-copy">把你的想法、参考、时间与预算发过来；我会先判断这件事值不值得做、该怎么做，再给范围与报价。合作走平台担保或预付定金，需求与修改轮次以文字确认为准。</p>
           <div className="cc-rows">
             <div><span>GITHUB</span><a href="https://github.com/Andersen216" target="_blank" rel="noopener noreferrer" data-cursor="link">@Andersen216 ↗</a></div>
+            <div><span>仓库</span><a href="https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works" target="_blank" rel="noopener noreferrer" data-cursor="link">zhichuan-works ↗</a></div>
+            <div><span>本站</span><a href="http://101.37.64.151:8090/" target="_blank" rel="noopener noreferrer" data-cursor="link">101.37.64.151:8090 ↗</a></div>
             <div><span>微信</span><a href="tel:18030472539" data-cursor="link">18030472539 ↗</a></div>
             <div><span>邮箱</span><a href="mailto:m18030472539@163.com" data-cursor="link">m18030472539@163.com ↗</a></div>
             <div><span>常驻</span><strong>中国 · UTC+8</strong></div>
