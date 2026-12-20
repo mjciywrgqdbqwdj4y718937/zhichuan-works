@@ -36,6 +36,11 @@
 
 ## 5. GitHub / 部署
 
+- **免费 HTTPS 主入口**：GitHub Pages https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/（main /docs，Enforce HTTPS，已验证 200 / 字体 / 图片 / WebGL）；构建已改 ase: './' + 媒体相对路径，阿里云镜像继续用同一份 dist。
+- **自定义域名（免备案）**：买 .com（Spaceship 首年约 .68 / Cloudflare 成本价约 –11/年）或学生 .me/.studio，CNAME 到 mjciywrgqdbqwdj4y718937.github.io，GitHub Pages 自动 HTTPS；**不要**把未备案域名直接挂阿里云 80/443。
+- **待补**：GitHub user scope（bio/blog/hireable）、头像上传 ssets/avatar.png；GitHub 置顶只能网页操作（GraphQL 无 pinRepository）。
+- **旧号**：@Andersen216 密码日志里没有；3 个公开仓库已 fork 到止川，私有内容无法迁。
+
 - **账号**：对外统一用「止川」`@mjciywrgqdbqwdj4y718937`；`zhichuan-works` 在止川名下。旧号 `@Andersen216` 忘记密码、日志里没有密码/恢复码；它的 3 个公开仓库已 fork 到止川（dsh-bili-whale / dsh-whale-girl-live2d / awesome-dsh-plugin）；私有内容无法迁。个人资料 bio/blog/hireable 需要 `user` scope（当前 token 只有 repo/workflow/gist/read:org），可在 VSC 里 `gh auth refresh -h github.com -s user` 后补。
 - **重资产拆仓**：`travel-site`（1.08GB）/ `wildfire-3d`（1.29GB）完整素材没进 Git；本仓库只有说明 + 线上入口。要 GitHub 源码：按「源码 + Release/外部素材」拆仓，或 `git lfs`。
 - **域名 / HTTPS**：当前是 IP + 端口（8090 / 8096 / 9000 / 8091 / 80），没有域名、没有 TLS；有域名后建议 nginx 反代 + Let's Encrypt。
@@ -59,5 +64,6 @@ cd D:\DSH视频\landing; node server.mjs --port 8796
 cd C:\Users\MN\Documents\deepseek-harness\default-workspace\huilang-build; node e2e.js   # 需 8899 静态服务
 cd C:\Users\MN\Documents\deepseek-harness\default-workspace\chat-companion-console; node --test
 ```
+
 
 

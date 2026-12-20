@@ -3,7 +3,8 @@
 一个**可交互的作品集产品**：React + Vite + Three.js；不是 PPT，不是长滚动静态页。
 新目录：`D:\DSH视频\zhichuan-studio`；旧 `D:\DSH视频\项目集`、`D:\GitHub-AIFilm\travel-site` 未改。
 
-- 线上：**<http://101.37.64.151:8090/>**（阿里云 ECS · systemd zhichuan-web）
+- 线上（主）：**<https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/>**（GitHub Pages · 免费 HTTPS · **免备案**）
+- 镜像：**<http://101.37.64.151:8090/>**（阿里云 ECS · systemd zhichuan-web）
 - 仓库：**<https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works>**（GitHub 主号：止川 @mjciywrgqdbqwdj4y718937；旧号公开项目已 fork 到止川）
 - 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937)
 - 品牌：**止川 / ZHICHUAN**
@@ -29,7 +30,7 @@
 
 - 固定项目价 / 阶段付款 / 平台担保；范围、交付物、修改轮次先文字确认。
 - 流程：需求拆解 → 方向样张 → 制作（阶段可看）→ 验收交付。
-- 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937) · 作品集 <http://101.37.64.151:8090/>
+- 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937) · 作品集 <https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/>
 - 发邮件请带：**项目类型 + 期望时间 + 预算 + 参考**；有参考图/竞品/上线时间会更快。
 
 **案例口径（重要，不混着说）**
@@ -39,7 +40,7 @@
 - 商业合作中交付的客户项目：按合同约定归属与授权；默认不对外展示，除非客户同意。
 - 参考图 / 竞品只作方向沟通，不直接复制；字体 / 第三方素材按各自许可使用。
 
-> 当前作品集公网是阿里云 IP + 端口（`8090`）；正式接单前建议上**域名 + HTTPS**（见 `NEXT-STEPS-VSC.md` 的部署项）。
+> 现在主入口是 **GitHub Pages（免费 HTTPS、免备案）**，阿里云 IP 作镜像。要自有品牌域名：学生可薅 Namecheap `.me` / Name.com `.studio` 首年免费；非学生首年便宜选 Spaceship `.com`（约 $9.68）或 Cloudflare `.com`（成本价约 $10–11/年），把域名 CNAME 到 GitHub Pages 即可**免 ICP 备案**；`.top/.xyz` 只适合测试，别当长期主域。详见 `DOMAIN-NOTES.md`。
 
 ---
 
@@ -152,10 +153,11 @@
 - 交互：筛选 WEB → 3；下一个 → 野火；打开案例 → 1080px 面板；ESC 关闭；点击 3D 卡片 → 行迹；拖拽 → 行迹到对望；滚轮 400px → 页面 y=400；滚动 cue → ARCHIVE 顶部 64px；归档行 → 行迹案例；关闭 → y=936 回到原位；命令面板；移动菜单；brief 更新；构建通过。
 - 字体加载：`document.fonts.check('Smiley Sans')=true`、`MiSans=true`；导航/筛选按钮实测 44px 高（部分 38–40px 的旧记录已调大）。
 - 心链线上：`https://huilang-tphqjwewxy2.qoder.website/` 返回 200；实机点开六幕训练场截图。
-- 百川：`node test/smoke.mjs` 79 通过 / 0 失败；真实浏览器完成接入/暂停/接管/日报/下载/重置/重启验证（公网 8096）。`n- 祎路：`node --test` 70/70；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200。`n- 字体：3 个 TTF（101 码位/字体）fontTools 静态校验 + Windows GDI/GDI+ + Edge 实测；来源审计一致。`n- 心链：e2e 25/25 全绿；线上 200。`n- 阿里云：8090 / 8096 / 9000 / 8091 / 80 公网 200；GitHub 新仓库 103.5MB 已推送。
+- 百川：`node test/smoke.mjs` 79 通过 / 0 失败；真实浏览器完成接入/暂停/接管/日报/下载/重置/重启验证（公网 8096）。
+- 祎路：`node --test` 70/70；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200。`n- 字体：3 个 TTF（101 码位/字体）fontTools 静态校验 + Windows GDI/GDI+ + Edge 实测；来源审计一致。`n- 心链：e2e 25/25 全绿；线上 200。`n- 阿里云：8090 / 8096 / 9000 / 8091 / 80 公网 200；GitHub 新仓库 103.5MB 已推送。
 
 **已知 / 没做**
-- 微信 `18030472539` / 邮箱 `m18030472539@163.com` 已上线；GitHub 主号：止川 `@mjciywrgqdbqwdj4y718937`（旧号 @Andersen216 的 3 个公开仓库已 fork 到止川；密码日志里没有，私有内容无法迁）；仓库 `@mjciywrgqdbqwdj4y718937/zhichuan-works`；本站已部署 `101.37.64.151:8090`。
+- 微信 `18030472539` / 邮箱 `m18030472539@163.com` 已上线；GitHub 主号：止川 `@mjciywrgqdbqwdj4y718937`（旧号 @Andersen216 的 3 个公开仓库已 fork 到止川；密码日志里没有，私有内容无法迁）；仓库 `@mjciywrgqdbqwdj4y718937/zhichuan-works`；主站 `https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/`（GitHub Pages · 免费 HTTPS · 免备案），镜像 `101.37.64.151:8090`。
 - 行迹 <http://101.37.64.151:9000/>、野火 <http://101.37.64.151:8091/>、鲸屿官网 <http://101.37.64.151/> 已在阿里云公网可访问（本轮实测 200）；本地 8787 原有进程未动。
 - 百川：已升级为 Node 零依赖后端 + JSON API + data 持久化 + 实时模拟（公网 8096）；看板数字来自 API，刷新/重启不丢状态；仍是「演示种子 + 模拟事件」，不接真实社媒。公开 demo 无鉴权，请勿填敏感信息。
 - 祎路：已从 B 推进到可运行/可演示（70/70 测试；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200）；正式人设与公网 token 待确认，真实 WxPusher 推送未开启。
@@ -185,7 +187,8 @@
 2. 行迹/野火若要可点 demo：部署或加公网地址。
 3. 下一批：AI 办公室、Spatial Lab、汉州面具、别墅区。
 4. 3D 场景加 WebGL fallback；项目切换相机推进。
-5. 部署：`npm run build` 后上传 `dist/` 到 GitHub Pages / Vercel / Cloudflare Pages。
+5. 部署：已上线 GitHub Pages（main `/docs`，`npm run build` 后同步 `docs/`）+ 阿里云镜像；自定义域名 CNAME 到 GitHub Pages 即可免备案。
+
 
 
 

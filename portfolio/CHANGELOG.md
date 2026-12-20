@@ -1,5 +1,14 @@
 ﻿# 止川空间档案 · 迭代记录
 
+## v3.6 — 免费 HTTPS 主入口 + GitHub 主页强化（2026-12-21）
+
+- **可移植构建**：`vite base: './'`；媒体/字体改相对路径；同一份 `dist` 同时跑 GitHub Pages 子路径与阿里云根路径。
+- **GitHub Pages 上线**：<https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/>（main `/docs`；HTTPS；实测 200、字体 loaded、图片/WebGL 正常；免备案）。
+- **镜像**：阿里云 `101.37.64.151:8090` 继续保留；联系区新增「本站 = GitHub Pages」「镜像 = 阿里云」。
+- **GitHub 主页**：Profile README（banner / 商业合作 / 作品图 / 10 项目 / 联系）+ 10 个仓库 description/homepage/topics；`zhichuan-works` 与 Profile 主页都指向 Pages；旧号 3 个公开仓库 fork 到止川；旧号 2 个 README 改为止川安装地址。头像建议稿 `zhichuan-profile/assets/avatar.png`；bio/blog/hireable 需 user scope，置顶只能网页操作。
+- **域名结论**：`is-a.dev` 条款不允许接商单，已从推荐中剔除；0 元过渡用 GitHub Pages/Cloudflare Pages；学生 `.me`/`.studio` 首年免费；长期 `.com`（Spaceship ~$9.68 首年 / Cloudflare 成本价）；`.top/.xyz/.icu/.tech` 不适合长期；详见 `DOMAIN-NOTES.md`。
+
+
 ## v3.5 — 对外统一「止川」账号（2026-12-21）
 
 - **账号决策**：用户确认以后对外统一用「止川」`@mjciywrgqdbqwdj4y718937`；`zhichuan-works` 留在止川名下；不再等 `@Andersen216` 转移。
@@ -64,4 +73,5 @@
 - 全新目录 `zhichuan-studio`；React 19 + Vite 8 + Three.js 0.187。
 - ORBIT / INDEX / STUDIO / CONTACT + 案例抽屉 + 命令面板 + 需求构建器；3D 轨道可拖拽/滚轮/键盘/卡片点击；10 项目（v3 起）。
 - 前沿参考：Recent（原 Godly）、Awwwards Portfolio、Antigravity、2026 交互趋势。
+
 

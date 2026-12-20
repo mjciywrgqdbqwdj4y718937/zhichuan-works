@@ -1,7 +1,7 @@
-# 止川 ZHICHUAN · Works
+﻿# 止川 ZHICHUAN · Works
 
 > 止川的作品源码与可运行 Demo。  
-> 作品集：<http://101.37.64.151:8090/>  
+> 作品集：<https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/>（GitHub Pages · 免费 HTTPS · 免备案）`n> 阿里云镜像：<http://101.37.64.151:8090/>  
 > 联系：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937)
 >
 > 仓库当前在 [@mjciywrgqdbqwdj4y718937/zhichuan-works](https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works)；GitHub 主号就是「止川」`@mjciywrgqdbqwdj4y718937`；旧号 `@Andersen216` 的 3 个公开仓库已 fork 到止川（见下）。
@@ -44,7 +44,7 @@
 
 - **可接**：网页产品 / 官网 / 落地页、品牌视觉 / 包装 / 提案、动态影像 / 短视频、产品 UI / 桌面端、AI 3D / 互动体验。
 - **合作方式**：固定项目价 / 阶段付款 / 平台担保；先范围与报价，再开工；范围、交付物、修改轮次文字确认。
-- **联系**：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937) · 作品集 <http://101.37.64.151:8090/>
+- **联系**：微信 `18030472539` · 邮箱 `m18030472539@163.com` · GitHub [止川](https://github.com/mjciywrgqdbqwdj4y718937) · 作品集 <https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/>
 - **发邮件请带**：项目类型 + 期望时间 + 预算 + 参考；有参考图/竞品/上线时间更快。
 - **案例口径**：`心链` 是 Qoder Hack4Good 参赛作品；`百川` / `祎路` 是自选概念/演示产品（百川为演示种子 + 模拟，不接真实社媒）；`对望三章` 是课程设计、与同学合作；`字体` 是课程/设计研究、展示子集不用于商业发布；客户项目会单独标注，不把课程/合作/概念/演示包装成商业客户案例。客户项目默认不对外展示，除非客户同意。
 - **待补**：正式接单建议上域名 + HTTPS；当前公网是阿里云 IP + 端口（8090）。HTTPS/域名方案见 `NEXT-STEPS-VSC.md`。
@@ -82,4 +82,5 @@ python -m http.server 8899 --bind 127.0.0.1
 - 微信：`18030472539`
 - 邮箱：`m18030472539@163.com`
 - GitHub：[止川](https://github.com/mjciywrgqdbqwdj4y718937)
-- 作品集：<http://101.37.64.151:8090/>
+- 作品集：<https://mjciywrgqdbqwdj4y718937.github.io/zhichuan-works/>（GitHub Pages · 免费 HTTPS · 免备案）`n> 阿里云镜像：<http://101.37.64.151:8090/>
+
