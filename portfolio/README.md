@@ -33,7 +33,7 @@
 | 07 | **对望三章** | 品牌 / 包装 / 提案 | 12 页提案、3 款 SKU、瓶贴/盒面/刀版、A4 300dpi 印刷稿 | `D:\DSH视频\对望三章` |
 | 08 | **妄** | Web / 互动叙事 | 12 场景、70 可交互点、8 人物、12 真相碎片；单文件可离线；线上可玩 | `D:\DSH视频\publish`、`day0` |
 | 09 | **三笔税** | 动态影像 / 分镜 | 19 格分镜、1 分 46 秒、1080p 60fps、纯动画 + 女声 + 男声 | `D:\DSH视频\output` |
-| 10 | **字体系统设计** | 字体 / 品牌 / 版式 | 可口可乐（8 页）+ 汉州面具「笑面」（7 页）两套 A4 字体系统手册 | `default-workspace\coke_font`、`hw_font` |
+| 10 | **字体系统设计** | 字体 / 品牌 / 版式 | 两套 A4 手册 + 3 个可安装展示字体 TTF（101 码位/字体，OFL 1.1） | `default-workspace\coke_font`、`hw_font` |
 
 ---
 
@@ -119,16 +119,16 @@
 - 交互：筛选 WEB → 3；下一个 → 野火；打开案例 → 1080px 面板；ESC 关闭；点击 3D 卡片 → 行迹；拖拽 → 行迹到对望；滚轮 400px → 页面 y=400；滚动 cue → ARCHIVE 顶部 64px；归档行 → 行迹案例；关闭 → y=936 回到原位；命令面板；移动菜单；brief 更新；构建通过。
 - 字体加载：`document.fonts.check('Smiley Sans')=true`、`MiSans=true`；导航/筛选按钮实测 44px 高（部分 38–40px 的旧记录已调大）。
 - 心链线上：`https://huilang-tphqjwewxy2.qoder.website/` 返回 200；实机点开六幕训练场截图。
-- 百川/鲸屿本地站点、祎路预览、字体 shots 已实机/实文件查看。
+- 百川：`node test/smoke.mjs` 79 通过 / 0 失败；真实浏览器完成接入/暂停/接管/日报/下载/重置/重启验证（公网 8096）。`n- 祎路：`node --test` 70/70；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200。`n- 字体：3 个 TTF（101 码位/字体）fontTools 静态校验 + Windows GDI/GDI+ + Edge 实测；来源审计一致。`n- 心链：e2e 25/25 全绿；线上 200。`n- 阿里云：8090 / 8096 / 9000 / 8091 / 80 公网 200；GitHub 新仓库 103.5MB 已推送。
 
 **已知 / 没做**
 - 微信 `18030472539` / 邮箱 `m18030472539@163.com` 已上线；GitHub `@Andersen216`；仓库 `@mjciywrgqdbqwdj4y718937/zhichuan-works`（已向 @Andersen216 发起转移请求）；本站已部署 `101.37.64.151:8090`。
 - 行迹 <http://101.37.64.151:9000/>、野火 <http://101.37.64.151:8091/>、鲸屿官网 <http://101.37.64.151/> 已在阿里云公网可访问（本轮实测 200）；本地 8787 原有进程未动。
-- 百川是单文件落地页，看板数字是**演示数据**，不含后端。
+- 百川：已升级为 Node 零依赖后端 + JSON API + data 持久化 + 实时模拟（公网 8096）；看板数字来自 API，刷新/重启不丢状态；仍是「演示种子 + 模拟事件」，不接真实社媒。公开 demo 无鉴权，请勿填敏感信息。
 - 祎路：已从 B 推进到可运行/可演示（70/70 测试；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200）；正式人设与公网 token 待确认，真实 WxPusher 推送未开启。
-- 字体是两本手册 + 自绘 2 个字形，不是完整 .otf 字库。
-- 心链 e2e 25/25 这轮未复跑，仅实机验证可用。
-- 3D WebGL 在禁用 WebGL 的极端环境无静态 fallback。
+- 字体：已交付 3 个可安装 TTF（笑面 Regular / Color、可乐；101 码位/字体：2 个自绘汉字 + 完整 ASCII，OFL 1.1），经 fontTools / GDI / GDI+ / Edge 实测；仍是展示用子集，不是完整中文字库。
+- 心链 e2e：25/25 全绿（两轮复跑一致）；`integration.js` 14/14 未复跑。
+- 3D WebGL 已加静态 fallback（`WEBGL OFF / STATIC ARCHIVE`）；极端环境未实机断网测试。
 - 没有 PDF/PPT（产品形态）；要可下载 deck 可另加 route。
 
 ---
@@ -136,10 +136,10 @@
 ## 8. 来源
 
 - 心链：`心链_作品帖.md`、`心链_用户指令记录.md`、`huilang\`；线上实测。
-- 百川：`D:\DSH视频\landing\index.html`（title/meta/文案/看板）。
+- 百川：`D:\DSH视频\landing\`（index.html / server.mjs / data / test / verify / README）；公网 8096。
 - 鲸屿：`项目总整理`（33 API/26 页/3.0）、`jingyu-3.0-dev\README.md`、`jingyu-site-v2\index.html`。
 - 祎路：`项目总整理`、`chat-companion-console\previews\01-overview.png`、`yilufanhua-handoff`。
-- 字体：`coke_font\shots\p5_now.png`、`hw_font\shots\geo_final.png` + 两本 PDF。
+- 字体：`D:\DSH视频\font-lab`（3 TTF + 样张 + docs）、`coke_font`、`hw_font` + 两本 PDF。
 - 行迹/野火/对望/妄/三笔税：各自 README / 交付说明 / 文件实测（1:45.90 / 1920×1080 / 60fps）。
 - 字体许可：Smiley Sans OFL <https://github.com/atelier-anchor/smiley-sans>；MiSans 本机字体。
 - 参考图：`references/`。
@@ -153,6 +153,8 @@
 3. 下一批：AI 办公室、Spatial Lab、汉州面具、别墅区。
 4. 3D 场景加 WebGL fallback；项目切换相机推进。
 5. 部署：`npm run build` 后上传 `dist/` 到 GitHub Pages / Vercel / Cloudflare Pages。
+
+
 
 
 

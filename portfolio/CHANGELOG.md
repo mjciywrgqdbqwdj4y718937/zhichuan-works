@@ -1,4 +1,17 @@
-# 止川空间档案 · 迭代记录
+﻿# 止川空间档案 · 迭代记录
+
+## v3.3 — 多线交付（2026-12-21）
+
+- **联系区**：微信 `18030472539` / 邮箱 `m18030472539@163.com` 上线；新增「仓库」「本站」行；brief 区加「发邮件」。
+- **GitHub**：新仓库 <https://github.com/mjciywrgqdbqwdj4y718937/zhichuan-works>（portfolio、heartlink、baichuan、yilu、typography、atlas/wildfire README），103.5MB；已向 `@Andersen216` 发起转移请求。
+- **阿里云**：止川 `:8090`（systemd `zhichuan-web`）、百川 `:8096`（systemd `baichuan-web`）；行迹 `:9000`、野火 `:8091`、鲸屿 `:80` 实测 200。
+- **心链**：e2e 25/25 两轮复跑全绿。
+- **祎路**：B → 可运行/可演示：70/70 测试；8788 聊天 + 8790 控制台；真实 DeepSeek 聊天 200。
+- **百川**：单文件落地页 → Node 零依赖后端 + JSON API + data 持久化 + 实时模拟；79/79 冒烟；真实浏览器接入/暂停/接管/日报/下载/重置/重启通过。
+- **字体**：3 个可安装展示 TTF（笑面 Regular / Color、可乐；101 码位/字体，OFL 1.1）；fontTools/GDI/GDI+/Edge 通过；仍是展示子集。
+- **交互**：拖拽 0.0056 → 0.0030 rad/px（≈220px/卡）+ 释放惯性 + pointercancel 不误触；按钮加按压/抬升/箭头位移/聚焦反馈；联系链接 hover。
+- **待 VSC 接手**：`NEXT-STEPS-VSC.md`（百川真实平台接入/鉴权、祎路品牌与 APK、字体扩字表、心链 integration、重资产拆仓、域名/HTTPS）。
+
 
 ## v3.2 — 主页可下滑 + 细节修复（2026-12-21）
 
@@ -34,3 +47,4 @@
 - 全新目录 `zhichuan-studio`；React 19 + Vite 8 + Three.js 0.187。
 - ORBIT / INDEX / STUDIO / CONTACT + 案例抽屉 + 命令面板 + 需求构建器；3D 轨道可拖拽/滚轮/键盘/卡片点击；10 项目（v3 起）。
 - 前沿参考：Recent（原 Godly）、Awwwards Portfolio、Antigravity、2026 交互趋势。
+

@@ -1,4 +1,4 @@
-# 止川 ZHICHUAN · Works
+﻿# 止川 ZHICHUAN · Works
 
 > 止川的作品源码与可运行 Demo。  
 > 作品集：<http://101.37.64.151:8090/>  
@@ -58,9 +58,14 @@ python -m http.server 8899 --bind 127.0.0.1
 - 字体：自绘「笑」「面」与手册为原创；Smiley Sans 使用 OFL，MiSans 为本机字体；详见 `projects/typography/`。
 - 心链 / 百川 / 祎路 / 行迹 / 野火为课程、自选或实验项目；案例数据以各自 README 的口径为准。
 
+## 交接给 VSC 的细节
+
+剩余的代码细节（百川真实平台/鉴权、祎路品牌与 APK、字体扩字表、心链 integration、重资产拆仓、域名/HTTPS）已写进 [`NEXT-STEPS-VSC.md`](NEXT-STEPS-VSC.md)。
+
 ## 联系
 
 - 微信：`18030472539`
 - 邮箱：`m18030472539@163.com`
 - GitHub：[Andersen216](https://github.com/Andersen216)
 - 作品集：<http://101.37.64.151:8090/>
+
