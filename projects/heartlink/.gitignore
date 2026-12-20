@@ -1,0 +1,20 @@
+# 构建产物与临时文件
+dist/
+node_modules/
+_prepare*.json
+_pub*.json
+_mig*.json
+_apply*.json
+_schema*.json
+_site*.json
+_access*.json
+_setaccess*.json
+_status*.json
+_backend*.json
+_op*.json
+_refresh*.json
+_logs*.json
+*.log
+*.tmp
+.DS_Store
+Thumbs.db

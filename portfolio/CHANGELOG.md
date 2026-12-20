@@ -1,0 +1,36 @@
+# 止川空间档案 · 迭代记录
+
+## v3.2 — 主页可下滑 + 细节修复（2026-12-21）
+
+- **修掉滚轮劫持**：ORBIT 不再 `preventDefault` 滚轮；滚轮 / 触控板 / 滚动条正常滚动页面。轨道旋转改由拖拽、`← →`、进度刻度、自动轮播负责；提示改为 `DRAG / ← → / ENTER / SCROLL ↓`。
+- **主页下方新增 ARCHIVE 区**：当前筛选的 10 行项目索引 + `OPEN INDEX`；滚动 / `SCROLL TO ARCHIVE ↓` 都能到达；归档行直接开案例，关闭后保留原滚动位置。
+- **移动端**：归档标题改为上下堆叠（不再被挤成竖排）；`touch-action: pan-y` 让手机在 3D 轨道上纵向滑动也能滚动页面，横向拖动仍可切项目。
+- **验证**：`mouse wheel 400` → `y=400`；滚动 cue → ARCHIVE 顶部 64px；归档行 → 行迹案例（`#case/atlas`）；关闭 → `y=936` 回原位；移动端 `scroll down 500` → `y=500`；`npm run build` exit 0。
+
+## v3.1 — 继续强化（2026-12-21）
+
+- **案例画廊**：5 个项目有第二张 detail 图（ATLAS / WILDFIRE / 对望三章 / 祎路 / 字体）；`media.gallery`，案例正文下 `MORE FRAMES`。
+- **三笔税视频内嵌**：案例里直接 `<video controls>` 播放（poster + 01:46 / 1080p60）。
+- **案例键盘**：`←` / `→` 切换上一/下一案例；`ESC` 关闭；焦点在关闭按钮。
+- **复制链接**：案例栏新增「复制链接」（`navigator.clipboard`，成功显示「已复制链接 ✓」）。
+- **Orbit 悬停**：Raycaster 检测鼠标下的卡片；hover 放大 3.5% + 酸绿描边；当前项目仍蓝框。
+- **WebGL fallback**：WebGL 不可用时显示静态封面 + `WEBGL OFF / STATIC ARCHIVE`；HUD 仍可用。
+- **Studio BENCH / NEXT**：新增下一批清单——AI 办公室 · 七人、Spatial Lab、汉州面具公众号、别墅区 3D 重建。
+
+### 实测
+- `#case/kaizhi`：video=true；`ArrowRight` → 字体系统设计（gallery=1）；`#studio`：bench=4；Orbit 控制台 0 错误。
+- `npm run build` 退出码 0（dist CSS 39.36KB / JS 817.19KB gzip 222.30KB）。
+
+## v3.0 — 按反馈调整（2026-12-21）
+
+- 去掉 StableGen × 苏晚、鲸鱼娘桌宠、Campus 校园 App。
+- 加入心链 HeartLink、百川动态管理、鲸屿 JINGYU 3.0、祎路繁花、字体系统设计；共 10 个项目。
+- 标题换得意黑 Smiley Sans；正文换 MiSans；标签 Cascadia Mono。
+- 导航/筛选/主按钮/箭头/联系 chips/案例链接统一到 44px；说明字号整体上调。
+- 保留浅色空间档案 + 3D 轨道 + 铬合金扭结的审美。
+
+## v2.0 — 空间档案（2026-12-20）
+
+- 全新目录 `zhichuan-studio`；React 19 + Vite 8 + Three.js 0.187。
+- ORBIT / INDEX / STUDIO / CONTACT + 案例抽屉 + 命令面板 + 需求构建器；3D 轨道可拖拽/滚轮/键盘/卡片点击；10 项目（v3 起）。
+- 前沿参考：Recent（原 Godly）、Awwwards Portfolio、Antigravity、2026 交互趋势。

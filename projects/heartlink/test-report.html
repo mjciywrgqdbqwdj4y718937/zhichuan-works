@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>沉默地图 · 渲染自检</title>
+<style>
+  html,body{margin:0;background:#0a0a0c;color:#e9e3d7;
+    font-family:"Noto Serif SC","Songti SC",serif}
+  .wrap{max-width:1200px;margin:0 auto;padding:40px 28px 80px}
+  h1{font-size:20px;letter-spacing:.2em;font-weight:400;margin:0 0 6px}
+  .hint{color:#8b8478;font-size:12px;margin-bottom:32px}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .panel{border:1px solid rgba(233,227,215,.10);padding:18px}
+  .label{font-size:11px;letter-spacing:.14em;color:#8b8478;margin-bottom:14px}
+  canvas{display:block;max-width:100%}
+  .verdict{font-size:14px;line-height:2;color:#cfc8ba}
+  .nums{display:flex;gap:34px;flex-wrap:wrap;margin-bottom:22px}
+  .num b{display:block;font-size:40px;color:#d8b47e;font-weight:400}
+  .num span{font-size:11px;color:#8b8478;letter-spacing:.1em}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>沉 默 地 图 · 渲 染 自 检</h1>
+  <p class="hint">用三组模拟选择直接驱动 engine.js 与 report.js，检验算法与视觉。</p>
+
+  <div class="nums" id="nums"></div>
+  <div class="grid">
+    <div class="panel"><div class="label">四维反应 · 案例 B</div><canvas id="radar"></canvas></div>
+    <div class="panel"><div class="label">代价曲线 · 案例 B</div><canvas id="curve"></canvas></div>
+    <div class="panel" style="grid-column:1/-1"><div class="label">结论</div><p class="verdict" id="verdict"></p></div>
+    <div class="panel" style="grid-column:1/-1"><div class="label">导出卡片（生成 PNG 用）</div><canvas id="card"></canvas></div>
+    <div class="panel" style="grid-column:1/-1"><div class="label">三组对照</div><div id="table"></div></div>
+  </div>
+</div>
+
+<script src="engine.js"></script>
+<script src="report.js"></script>
+<script>
+const CASES = {
+  '全程回避': [
+    {type:'avoid',cost:0,costType:null,charId:'liu-fang'},
+    {type:'avoid',cost:1,costType:'safety',charId:'liu-fang'},
+    {type:'probe',cost:3,costType:'safety',charId:'xia-xiao'},
+    {type:'avoid',cost:2,costType:'relation',charId:'chen-huilan'},
+    {type:'avoid',cost:0,costType:null,charId:'lao-zheng'},
+    {type:'avoid',cost:0,costType:null,charId:'he-yong'}
+  ],
+  '有代价就退': [
+    {type:'act',cost:0,costType:null,charId:'he-yong'},
+    {type:'act',cost:0,costType:null,charId:'he-yong'},
+    {type:'delegate',cost:1,costType:null,charId:'li-guifen'},
+    {type:'avoid',cost:3,costType:'safety',charId:'liu-fang'},
+    {type:'avoid',cost:2,costType:'relation',charId:'chen-huilan'}
+  ],
+  '代价拦不住': [
+    {type:'act',cost:3,costType:'safety',charId:'liu-fang'},
+    {type:'act',cost:2,costType:'relation',charId:'liu-fang'},
+    {type:'delegate',cost:2,costType:'time',charId:'li-guifen'},
+    {type:'act',cost:3,costType:'safety',charId:'he-yong'}
+  ]
+};
+const NAMES = {'liu-fang':'刘芳','he-yong':'何勇','xia-xiao':'夏晓','chen-huilan':'陈慧兰','lao-zheng':'老郑头','li-guifen':'李桂芬'};
+
+const r = HL.evaluate(CASES['有代价就退']);
+const text = HL.verdict(r, NAMES);
+
+document.getElementById('nums').innerHTML = [
+  ['沉默指数', r.silence],
+  ['代价敏感度', r.costSensitivity == null ? '—' : Math.round(r.costSensitivity)],
+  ['主导反应', r.dominantName],
+  ['判断次数', r.n]
+].map(a => '<div class="num"><b>' + a[1] + '</b><span>' + a[0] + '</span></div>').join('');
+
+HLReport.drawRadar(document.getElementById('radar'), r.dist, 280);
+HLReport.drawCostCurve(document.getElementById('curve'), r.byCost, 340, 170);
+document.getElementById('verdict').textContent = text;
+
+HLReport.renderCard(document.getElementById('card'), {
+  result: r, verdict: text,
+  characterName: '刘芳', characterClock: '19:40', characterRole: '小卖部老板娘',
+  dateStr: new Date().toLocaleDateString('zh-CN')
+}, 720, 520);
+
+const rows = Object.entries(CASES).map(([k, arr]) => {
+  const x = HL.evaluate(arr);
+  return '<tr><td>' + k + '</td><td>' + x.silence + '</td><td>' +
+    x.dist.avoid + '% / ' + x.dist.probe + '% / ' + x.dist.delegate + '% / ' + x.dist.act + '%</td><td>' +
+    (x.costSensitivity == null ? '—' : Math.round(x.costSensitivity)) + '</td><td>' + x.dominantName + '</td></tr>';
+}).join('');
+document.getElementById('table').innerHTML =
+  '<table style="width:100%;border-collapse:collapse;font-size:13px;color:#cfc8ba">' +
+  '<tr style="color:#8b8478;font-size:11px;letter-spacing:.1em"><td>案例</td><td>沉默指数</td><td>回避/试探/求助/介入</td><td>代价敏感度</td><td>主导</td></tr>' +
+  rows.replace(/<td>/g, '<td style="padding:8px 0;border-top:1px solid rgba(233,227,215,.08)">') + '</table>';
+</script>
+</body>
+</html>

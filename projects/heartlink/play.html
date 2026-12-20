@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#000000">
+<title>心链 · 那一夜</title>
+<link rel="icon" type="image/svg+xml" href="brand/logo.svg">
+<link rel="stylesheet" href="style.css?v=20261127a">
+</head>
+<body>
+<div id="viewport">
+  <main id="stage" aria-label="心链 · 点击画框推进剧情">
+
+    <div id="shots" aria-hidden="true">
+      <div class="slide" data-i="0">
+        <img class="base" alt="">
+        <img class="light" alt="">
+      </div>
+      <div class="slide" data-i="1">
+        <img class="base" alt="">
+        <img class="light" alt="">
+      </div>
+    </div>
+
+    <img id="portrait" alt="" aria-hidden="true">
+    <div class="grade" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header id="hud" aria-hidden="true">
+      <div id="who">
+        <span id="hudName"></span>
+        <span id="hudRole"></span>
+      </div>
+      <div id="hudClock"></div>
+    </header>
+
+    <section id="play" aria-label="台词">
+      <p id="line" aria-live="polite"></p>
+      <p id="meta" aria-live="polite"></p>
+      <div id="choices" role="group" aria-label="选择" hidden></div>
+    </section>
+
+    <section id="ending" aria-hidden="true">
+      <div id="endingInner">
+        <div id="endingLines"></div>
+        <div id="cards">
+          <p id="afterword"></p>
+          <div class="rule" aria-hidden="true"></div>
+          <p id="cardFront"></p>
+          <p id="cardBack"></p>
+        </div>
+      </div>
+    </section>
+
+    <div id="loader">
+      <p class="loader-title">心链</p>
+      <p class="loader-sub">望安公寓 · 那一夜</p>
+    </div>
+
+  </main>
+</div>
+<script src="engine.js?v=20261127a"></script>
+<script src="report.js?v=20261127a"></script>
+<script src="net.js?v=20261127a"></script>
+<script src="cine.js?v=20261127a"></script>
+<script src="app.js?v=20261127a"></script>
+</body>
+</html>
